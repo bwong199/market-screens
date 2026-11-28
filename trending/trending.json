@@ -5220,7 +5220,7 @@
     {
      "title": "Canadian CTA / trend / long-short ETFs",
      "currency": "CAD",
-     "universe": 11,
+     "universe": 13,
      "rows": [
       {
        "symbol": "FCMO.TO",
@@ -5496,11 +5496,63 @@
        "aumf": "C$28M",
        "hv9": 52.8,
        "avgvol": 5830
+      },
+      {
+       "symbol": "FCIM.TO",
+       "name": "Fidelity International Momentum Idx ETF",
+       "category": "",
+       "aum": null,
+       "score": null,
+       "medrank": null,
+       "close": 12.16,
+       "chg": 0.5,
+       "unscored": true,
+       "rsi100": 62.41,
+       "rsi50": 68.03,
+       "idx3m": null,
+       "ma200": 16.92,
+       "h3m": null,
+       "ma6m": null,
+       "h52": null,
+       "rsi20": 74.54,
+       "idx1m": null,
+       "ma10": null,
+       "ma5": null,
+       "rank": 12,
+       "aumf": "n/a",
+       "hv9": null,
+       "avgvol": null
+      },
+      {
+       "symbol": "ZCOM.TO",
+       "name": "",
+       "category": "",
+       "aum": null,
+       "score": null,
+       "medrank": null,
+       "close": null,
+       "chg": null,
+       "unscored": true,
+       "rsi100": null,
+       "rsi50": null,
+       "idx3m": null,
+       "ma200": null,
+       "h3m": null,
+       "ma6m": null,
+       "h52": null,
+       "rsi20": null,
+       "idx1m": null,
+       "ma10": null,
+       "ma5": null,
+       "rank": 13,
+       "aumf": "n/a",
+       "hv9": null,
+       "avgvol": null
       }
      ]
     }
    ],
-   "count": 30,
+   "count": 32,
    "cols": [
     {
      "k": "rank",
@@ -5735,7 +5787,7 @@
     {
      "title": "RBC iShares Canadian ETFs",
      "currency": "CAD",
-     "universe": 37,
+     "universe": 38,
      "rows": [
       {
        "symbol": "XUT.TO",
@@ -6661,11 +6713,37 @@
        "aumf": "C$296M",
        "hv9": 76.1,
        "avgvol": 111280
+      },
+      {
+       "symbol": "XGGB.TO",
+       "name": "",
+       "category": "",
+       "aum": null,
+       "score": null,
+       "medrank": null,
+       "close": null,
+       "chg": null,
+       "unscored": true,
+       "rsi100": null,
+       "rsi50": null,
+       "idx3m": null,
+       "ma200": null,
+       "h3m": null,
+       "ma6m": null,
+       "h52": null,
+       "rsi20": null,
+       "idx1m": null,
+       "ma10": null,
+       "ma5": null,
+       "rank": 38,
+       "aumf": "n/a",
+       "hv9": null,
+       "avgvol": null
       }
      ]
     }
    ],
-   "count": 37,
+   "count": 38,
    "cols": [
     {
      "k": "rank",
@@ -6791,7 +6869,7 @@
     "title": "How the Trending RBC ETFs tab works",
     "logic": [
      "A hardcoded list of 38 iShares ETFs listed in Canada. Edit CUSTOM in .tools/trending_etf_top.py to change it.",
-     "Scored with exactly the same 11 indicators, vote weights, score and median rank as the US ETFs and Canada ETFs tabs. The AUM floor and volume gate do not apply to these names, so bond funds and small funds appear. Median rank is measured against the same market-wide ETF universe as the main tabs."
+     "Scored with exactly the same 11 indicators, vote weights, score and median rank as the US ETFs and Canada ETFs tabs. The AUM floor and volume gate do not apply to these names, so bond funds and small funds appear; every hardcoded name is listed, and those Barchart cannot score show n/a at the bottom. Median rank is measured against the same market-wide ETF universe as the main tabs."
     ],
     "steps": [
      "Start from every ETF listed in the market (US exchanges, or TSX / NEO / CSE for Canada) above the $10M asset floor (C$10M for Canada), plus a 10-day average volume gate of 6,500.",
@@ -6891,7 +6969,7 @@
     }
    },
    "sub": "The 38 hardcoded RBC / iShares Canada ETFs, ranked by the same 11-indicator score.",
-   "foot": "Indicators from Barchart; score is relative to the watchlist distribution, median rank against the whole market ETF universe. AUM in the listing currency. Funds Barchart returns fewer than 6 indicators for are left out."
+   "foot": "Indicators from Barchart; score is relative to the watchlist distribution, median rank against the whole market ETF universe. AUM in the listing currency. Funds Barchart has no data for, or fewer than 6 indicators, are listed last with n/a."
   },
   {
    "name": "Trending Broad Market ETF",
@@ -7082,7 +7160,7 @@
     {
      "title": "Canadian broad market ETFs",
      "currency": "CAD",
-     "universe": 86,
+     "universe": 89,
      "rows": [
       {
        "symbol": "XUT.TO",
@@ -9233,11 +9311,89 @@
        "aumf": "C$296M",
        "hv9": 76.1,
        "avgvol": 111280
+      },
+      {
+       "symbol": "CLU.TO",
+       "name": "Ishares US Fundamental I",
+       "category": "",
+       "aum": null,
+       "score": null,
+       "medrank": null,
+       "close": null,
+       "chg": null,
+       "unscored": true,
+       "rsi100": null,
+       "rsi50": null,
+       "idx3m": null,
+       "ma200": null,
+       "h3m": null,
+       "ma6m": null,
+       "h52": null,
+       "rsi20": null,
+       "idx1m": null,
+       "ma10": null,
+       "ma5": null,
+       "rank": 87,
+       "aumf": "n/a",
+       "hv9": null,
+       "avgvol": null
+      },
+      {
+       "symbol": "FINN.TO",
+       "name": "",
+       "category": "",
+       "aum": null,
+       "score": null,
+       "medrank": null,
+       "close": null,
+       "chg": null,
+       "unscored": true,
+       "rsi100": null,
+       "rsi50": null,
+       "idx3m": null,
+       "ma200": null,
+       "h3m": null,
+       "ma6m": null,
+       "h52": null,
+       "rsi20": null,
+       "idx1m": null,
+       "ma10": null,
+       "ma5": null,
+       "rank": 88,
+       "aumf": "n/a",
+       "hv9": null,
+       "avgvol": null
+      },
+      {
+       "symbol": "ZGIN.TO",
+       "name": "",
+       "category": "",
+       "aum": null,
+       "score": null,
+       "medrank": null,
+       "close": null,
+       "chg": null,
+       "unscored": true,
+       "rsi100": null,
+       "rsi50": null,
+       "idx3m": null,
+       "ma200": null,
+       "h3m": null,
+       "ma6m": null,
+       "h52": null,
+       "rsi20": null,
+       "idx1m": null,
+       "ma10": null,
+       "ma5": null,
+       "rank": 89,
+       "aumf": "n/a",
+       "hv9": null,
+       "avgvol": null
       }
      ]
     }
    ],
-   "count": 93,
+   "count": 96,
    "cols": [
     {
      "k": "rank",
@@ -9363,7 +9519,7 @@
     "title": "How the Trending Broad Market ETF tab works",
     "logic": [
      "A hardcoded list of US and Canadian ETFs. Edit CUSTOM in .tools/trending_etf_top.py to change it.",
-     "Scored with exactly the same 11 indicators, vote weights, score and median rank as the US ETFs and Canada ETFs tabs. The AUM floor and volume gate do not apply to these names, so bond funds and small funds appear. Median rank is measured against the same market-wide ETF universe as the main tabs."
+     "Scored with exactly the same 11 indicators, vote weights, score and median rank as the US ETFs and Canada ETFs tabs. The AUM floor and volume gate do not apply to these names, so bond funds and small funds appear; every hardcoded name is listed, and those Barchart cannot score show n/a at the bottom. Median rank is measured against the same market-wide ETF universe as the main tabs."
     ],
     "steps": [
      "Start from every ETF listed in the market (US exchanges, or TSX / NEO / CSE for Canada) above the $10M asset floor (C$10M for Canada), plus a 10-day average volume gate of 6,500.",
@@ -9463,7 +9619,7 @@
     }
    },
    "sub": "Hardcoded US and Canadian broad-market, sector, dividend and portfolio ETFs, ranked by the same 11-indicator score.",
-   "foot": "Indicators from Barchart; score is relative to the watchlist distribution, median rank against the whole market ETF universe. AUM in the listing currency. Funds Barchart returns fewer than 6 indicators for are left out."
+   "foot": "Indicators from Barchart; score is relative to the watchlist distribution, median rank against the whole market ETF universe. AUM in the listing currency. Funds Barchart has no data for, or fewer than 6 indicators, are listed last with n/a."
   },
   {
    "name": "Mean reversion",
