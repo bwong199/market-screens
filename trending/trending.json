@@ -4738,7 +4738,7 @@
     {
      "title": "US CTA / trend / long-short ETFs",
      "currency": "USD",
-     "universe": 19,
+     "universe": 22,
      "rows": [
       {
        "symbol": "XBOX",
@@ -4766,6 +4766,31 @@
        "avgvol": 48010
       },
       {
+       "symbol": "MKTN",
+       "name": "Federated Hermes Mdt Market Neutral ETF",
+       "category": "Equity Market Neutral",
+       "aum": 241595200,
+       "score": 35.07,
+       "close": 28.51,
+       "chg": -0.52,
+       "rsi100": 57.61,
+       "rsi50": 56.62,
+       "idx3m": 9.19,
+       "ma200": 6.46,
+       "h3m": -2.73,
+       "ma6m": 0.08,
+       "h52": -2.73,
+       "rsi20": 51.57,
+       "idx1m": 5.22,
+       "ma10": -0.04,
+       "ma5": -0.15,
+       "medrank": 77,
+       "rank": 2,
+       "aumf": "$242M",
+       "hv9": 10.2,
+       "avgvol": 180900
+      },
+      {
        "symbol": "ORR",
        "name": "Militia Long/Short Equity ETF",
        "category": "Long-Short Equity",
@@ -4785,7 +4810,7 @@
        "ma10": -0.07,
        "ma5": 0.46,
        "medrank": 124,
-       "rank": 2,
+       "rank": 3,
        "aumf": "$365M",
        "hv9": 21.9,
        "avgvol": 106110
@@ -4810,10 +4835,35 @@
        "ma10": 0.33,
        "ma5": 0.2,
        "medrank": 75,
-       "rank": 3,
+       "rank": 4,
        "aumf": "$448M",
        "hv9": 25.3,
        "avgvol": 2351630
+      },
+      {
+       "symbol": "LBAY",
+       "name": "Leatherback Long/Short Alternative Yield ETF",
+       "category": "Long-Short Equity",
+       "aum": 17115062,
+       "score": 26.77,
+       "close": 27.91,
+       "chg": 0.08,
+       "rsi100": 52.82,
+       "rsi50": 53.92,
+       "idx3m": 5.24,
+       "ma200": 4.91,
+       "h3m": -4.24,
+       "ma6m": 0.07,
+       "h52": -4.24,
+       "rsi20": 55.51,
+       "idx1m": 8.49,
+       "ma10": 0.18,
+       "ma5": 0.86,
+       "medrank": 296,
+       "rank": 5,
+       "aumf": "$17M",
+       "hv9": 23.6,
+       "avgvol": 2310
       },
       {
        "symbol": "CAOS",
@@ -4835,7 +4885,7 @@
        "ma10": 0.04,
        "ma5": -0.13,
        "medrank": 227,
-       "rank": 4,
+       "rank": 6,
        "aumf": "$779M",
        "hv9": 14.3,
        "avgvol": 138700
@@ -4860,7 +4910,7 @@
        "ma10": -0.21,
        "ma5": -0.09,
        "medrank": 493,
-       "rank": 5,
+       "rank": 7,
        "aumf": "$5.09B",
        "hv9": 8.3,
        "avgvol": 1606170
@@ -4885,7 +4935,7 @@
        "ma10": -0.14,
        "ma5": 0.06,
        "medrank": 485,
-       "rank": 6,
+       "rank": 8,
        "aumf": "$398M",
        "hv9": 13.8,
        "avgvol": 52630
@@ -4910,7 +4960,7 @@
        "ma10": -0.06,
        "ma5": 0.08,
        "medrank": 894.0,
-       "rank": 7,
+       "rank": 9,
        "aumf": "$309M",
        "hv9": 8.2,
        "avgvol": 22690
@@ -4935,10 +4985,35 @@
        "ma10": -0.28,
        "ma5": -0.41,
        "medrank": 715,
-       "rank": 8,
+       "rank": 10,
        "aumf": "$169M",
        "hv9": 12.0,
        "avgvol": 9770
+      },
+      {
+       "symbol": "FTLS",
+       "name": "FT Long/Short Equity",
+       "category": "Long-Short Equity",
+       "aum": 2581425200,
+       "score": -0.21,
+       "close": 74.33,
+       "chg": 0.62,
+       "rsi100": 50.05,
+       "rsi50": 46.75,
+       "idx3m": 2.42,
+       "ma200": 0.13,
+       "h3m": -4.84,
+       "ma6m": 0.0,
+       "h52": -4.84,
+       "rsi20": 44.04,
+       "idx1m": 1.66,
+       "ma10": -0.19,
+       "ma5": 0.29,
+       "medrank": 905,
+       "rank": 11,
+       "aumf": "$2.58B",
+       "hv9": 14.8,
+       "avgvol": 269120
       },
       {
        "symbol": "HTUS",
@@ -4960,7 +5035,7 @@
        "ma10": -0.32,
        "ma5": 0.6,
        "medrank": 974,
-       "rank": 9,
+       "rank": 12,
        "aumf": "$180M",
        "hv9": 63.9,
        "avgvol": 16290
@@ -4985,7 +5060,7 @@
        "ma10": -0.26,
        "ma5": -0.17,
        "medrank": 1028,
-       "rank": 10,
+       "rank": 13,
        "aumf": "$478M",
        "hv9": 8.1,
        "avgvol": 293000
@@ -5010,7 +5085,7 @@
        "ma10": -0.01,
        "ma5": 0.25,
        "medrank": 1469,
-       "rank": 11,
+       "rank": 14,
        "aumf": "$190M",
        "hv9": 7.1,
        "avgvol": 34020
@@ -5035,7 +5110,7 @@
        "ma10": -0.08,
        "ma5": 0.65,
        "medrank": 1401,
-       "rank": 12,
+       "rank": 15,
        "aumf": "$253M",
        "hv9": 22.3,
        "avgvol": 198760
@@ -5060,7 +5135,7 @@
        "ma10": -0.42,
        "ma5": -0.34,
        "medrank": 1517,
-       "rank": 13,
+       "rank": 16,
        "aumf": "$303M",
        "hv9": 9.2,
        "avgvol": 5270
@@ -5085,7 +5160,7 @@
        "ma10": -0.34,
        "ma5": 0.07,
        "medrank": 1978.0,
-       "rank": 14,
+       "rank": 17,
        "aumf": "$72M",
        "hv9": 14.7,
        "avgvol": 8590
@@ -5110,7 +5185,7 @@
        "ma10": -0.4,
        "ma5": -0.16,
        "medrank": 2218,
-       "rank": 15,
+       "rank": 18,
        "aumf": "$150M",
        "hv9": 21.0,
        "avgvol": 11960
@@ -5135,7 +5210,7 @@
        "ma10": -0.06,
        "ma5": 0.18,
        "medrank": 2438,
-       "rank": 16,
+       "rank": 19,
        "aumf": "$253M",
        "hv9": 7.5,
        "avgvol": 37390
@@ -5160,7 +5235,7 @@
        "ma10": -0.55,
        "ma5": -0.3,
        "medrank": 2264,
-       "rank": 17,
+       "rank": 20,
        "aumf": "$895M",
        "hv9": 19.7,
        "avgvol": 478010
@@ -5185,7 +5260,7 @@
        "ma10": -0.62,
        "ma5": -0.32,
        "medrank": 2587,
-       "rank": 18,
+       "rank": 21,
        "aumf": "$1.07B",
        "hv9": 26.9,
        "avgvol": 543000
@@ -5210,7 +5285,7 @@
        "ma10": -0.83,
        "ma5": -0.01,
        "medrank": 2648,
-       "rank": 19,
+       "rank": 22,
        "aumf": "$19.09B",
        "hv9": 50.8,
        "avgvol": 2255500
@@ -5220,7 +5295,7 @@
     {
      "title": "Canadian CTA / trend / long-short ETFs",
      "currency": "CAD",
-     "universe": 13,
+     "universe": 18,
      "rows": [
       {
        "symbol": "FCMO.TO",
@@ -5248,6 +5323,31 @@
        "avgvol": null
       },
       {
+       "symbol": "FCIM.TO",
+       "name": "Fidelity International Momentum Idx ETF",
+       "category": "",
+       "aum": null,
+       "score": 48.23,
+       "close": 12.16,
+       "chg": 0.5,
+       "rsi100": 62.41,
+       "rsi50": 68.03,
+       "idx3m": null,
+       "ma200": 16.92,
+       "h3m": null,
+       "ma6m": null,
+       "h52": null,
+       "rsi20": 74.54,
+       "idx1m": null,
+       "ma10": null,
+       "ma5": null,
+       "medrank": 2,
+       "rank": 2,
+       "aumf": "n/a",
+       "hv9": null,
+       "avgvol": null
+      },
+      {
        "symbol": "FGLS.NE",
        "name": "Fidelity Global Value Long/Short Fund",
        "category": "Long/Short",
@@ -5267,10 +5367,110 @@
        "ma10": 0.51,
        "ma5": 0.19,
        "medrank": 3,
-       "rank": 2,
+       "rank": 3,
        "aumf": "C$68M",
        "hv9": 23.3,
        "avgvol": 105760
+      },
+      {
+       "symbol": "FMAE.TO",
+       "name": "Fidelity Multi-Alt Equity Fund",
+       "category": "Multi-strategy",
+       "aum": 48629220,
+       "score": 35.22,
+       "close": 11.69,
+       "chg": -0.26,
+       "rsi100": 56.7,
+       "rsi50": 56.69,
+       "idx3m": 8.86,
+       "ma200": 6.52,
+       "h3m": -2.91,
+       "ma6m": 0.08,
+       "h52": -2.91,
+       "rsi20": 55.4,
+       "idx1m": 5.07,
+       "ma10": -0.17,
+       "ma5": 0.64,
+       "medrank": 24,
+       "rank": 4,
+       "aumf": "C$49M",
+       "hv9": 18.7,
+       "avgvol": 10820
+      },
+      {
+       "symbol": "ZLSU.TO",
+       "name": "BMO Long Short US Equity ETF",
+       "category": "Long/Short",
+       "aum": 222189970,
+       "score": 24.71,
+       "close": 47.77,
+       "chg": 3.96,
+       "rsi100": 53.29,
+       "rsi50": 51.96,
+       "idx3m": 7.07,
+       "ma200": 5.52,
+       "h3m": -4.42,
+       "ma6m": 0.05,
+       "h52": -4.42,
+       "rsi20": 50.97,
+       "idx1m": 2.93,
+       "ma10": -0.08,
+       "ma5": 0.53,
+       "medrank": 55,
+       "rank": 5,
+       "aumf": "C$222M",
+       "hv9": 24.2,
+       "avgvol": 950
+      },
+      {
+       "symbol": "QBTL.TO",
+       "name": "AGF US Mkt Neut Antibeta CAD Hdg ETF",
+       "category": "Long/Short",
+       "aum": 218565440,
+       "score": 24.54,
+       "close": 14.27,
+       "chg": -0.76,
+       "rsi100": 50.89,
+       "rsi50": 55.15,
+       "idx3m": 18.75,
+       "ma200": 5.02,
+       "h3m": -2.19,
+       "ma6m": 0.14,
+       "h52": -7.64,
+       "rsi20": 58.83,
+       "idx1m": 6.79,
+       "ma10": 0.3,
+       "ma5": -0.45,
+       "medrank": 40,
+       "rank": 6,
+       "aumf": "C$219M",
+       "hv9": 30.0,
+       "avgvol": 2230
+      },
+      {
+       "symbol": "ACAA.TO",
+       "name": "Arrow Long Short Alternative Fund ETF",
+       "category": "Long/Short",
+       "aum": 4932728,
+       "score": 24.43,
+       "close": 26.2,
+       "chg": 2.75,
+       "rsi100": 56.29,
+       "rsi50": 54.36,
+       "idx3m": 6.02,
+       "ma200": null,
+       "h3m": -2.38,
+       "ma6m": -0.11,
+       "h52": -5.38,
+       "rsi20": 50.57,
+       "idx1m": 3.13,
+       "ma10": -0.22,
+       "ma5": 0.25,
+       "medrank": 71,
+       "rank": 7,
+       "aumf": "C$5M",
+       "hv9": 11.7,
+       "avgvol": 70
       },
       {
        "symbol": "FLSA.NE",
@@ -5292,7 +5492,7 @@
        "ma10": -0.32,
        "ma5": 0.83,
        "medrank": 83,
-       "rank": 3,
+       "rank": 8,
        "aumf": "C$290M",
        "hv9": 11.7,
        "avgvol": 31033
@@ -5317,7 +5517,7 @@
        "ma10": -0.08,
        "ma5": 0.39,
        "medrank": 182,
-       "rank": 4,
+       "rank": 9,
        "aumf": "C$169M",
        "hv9": 18.3,
        "avgvol": 10570
@@ -5342,7 +5542,7 @@
        "ma10": -0.33,
        "ma5": 0.85,
        "medrank": 275,
-       "rank": 5,
+       "rank": 10,
        "aumf": "C$56M",
        "hv9": 26.5,
        "avgvol": 9000
@@ -5367,10 +5567,35 @@
        "ma10": 0.04,
        "ma5": 0.0,
        "medrank": 317,
-       "rank": 6,
+       "rank": 11,
        "aumf": "C$699M",
        "hv9": 8.7,
        "avgvol": 14730
+      },
+      {
+       "symbol": "DANC.TO",
+       "name": "Desjardins Market Neutral ETF",
+       "category": "Long/Short",
+       "aum": 199311900,
+       "score": -16.23,
+       "close": 21.88,
+       "chg": 0.32,
+       "rsi100": 45.29,
+       "rsi50": 43.57,
+       "idx3m": 4.24,
+       "ma200": -1.81,
+       "h3m": -1.31,
+       "ma6m": -0.04,
+       "h52": -2.76,
+       "rsi20": 41.21,
+       "idx1m": 3.5,
+       "ma10": -0.04,
+       "ma5": -0.23,
+       "medrank": 443,
+       "rank": 12,
+       "aumf": "C$199M",
+       "hv9": 2.6,
+       "avgvol": 27600
       },
       {
        "symbol": "ZXM.TO",
@@ -5392,7 +5617,7 @@
        "ma10": -0.49,
        "ma5": -1.14,
        "medrank": 469,
-       "rank": 7,
+       "rank": 13,
        "aumf": "C$143M",
        "hv9": 32.9,
        "avgvol": 770
@@ -5417,7 +5642,7 @@
        "ma10": -0.46,
        "ma5": 0.92,
        "medrank": 490,
-       "rank": 8,
+       "rank": 14,
        "aumf": "C$1.04B",
        "hv9": 27.6,
        "avgvol": 39980
@@ -5442,7 +5667,7 @@
        "ma10": -0.07,
        "ma5": 0.18,
        "medrank": 507,
-       "rank": 9,
+       "rank": 15,
        "aumf": "C$357M",
        "hv9": 6.5,
        "avgvol": 13820
@@ -5467,7 +5692,7 @@
        "ma10": -0.65,
        "ma5": 0.83,
        "medrank": 534,
-       "rank": 10,
+       "rank": 16,
        "aumf": "C$440M",
        "hv9": 64.1,
        "avgvol": 15458
@@ -5492,36 +5717,10 @@
        "ma10": -0.75,
        "ma5": 0.74,
        "medrank": 529,
-       "rank": 11,
+       "rank": 17,
        "aumf": "C$28M",
        "hv9": 52.8,
        "avgvol": 5830
-      },
-      {
-       "symbol": "FCIM.TO",
-       "name": "Fidelity International Momentum Idx ETF",
-       "category": "",
-       "aum": null,
-       "score": null,
-       "medrank": null,
-       "close": 12.16,
-       "chg": 0.5,
-       "unscored": true,
-       "rsi100": 62.41,
-       "rsi50": 68.03,
-       "idx3m": null,
-       "ma200": 16.92,
-       "h3m": null,
-       "ma6m": null,
-       "h52": null,
-       "rsi20": 74.54,
-       "idx1m": null,
-       "ma10": null,
-       "ma5": null,
-       "rank": 12,
-       "aumf": "n/a",
-       "hv9": null,
-       "avgvol": null
       },
       {
        "symbol": "ZCOM.TO",
@@ -5544,7 +5743,7 @@
        "idx1m": null,
        "ma10": null,
        "ma5": null,
-       "rank": 13,
+       "rank": 18,
        "aumf": "n/a",
        "hv9": null,
        "avgvol": null
@@ -5552,7 +5751,7 @@
      ]
     }
    ],
-   "count": 32,
+   "count": 40,
    "cols": [
     {
      "k": "rank",
@@ -6869,7 +7068,7 @@
     "title": "How the Trending RBC ETFs tab works",
     "logic": [
      "A hardcoded list of 38 iShares ETFs listed in Canada. Edit CUSTOM in .tools/trending_etf_top.py to change it.",
-     "Scored with exactly the same 11 indicators, vote weights, score and median rank as the US ETFs and Canada ETFs tabs. The AUM floor and volume gate do not apply to these names, so bond funds and small funds appear; every hardcoded name is listed, and those Barchart cannot score show n/a at the bottom. Median rank is measured against the same market-wide ETF universe as the main tabs."
+     "Scored with exactly the same 11 indicators, vote weights, score and median rank as the US ETFs and Canada ETFs tabs. The AUM floor and volume gate do not apply to these names, so bond funds and small funds appear; every hardcoded name is listed, funds with fewer than 6 indicators are scored on the ones available (missing indicators dropped), and funds with no Barchart data show n/a at the bottom. Median rank is measured against the same market-wide ETF universe as the main tabs."
     ],
     "steps": [
      "Start from every ETF listed in the market (US exchanges, or TSX / NEO / CSE for Canada) above the $10M asset floor (C$10M for Canada), plus a 10-day average volume gate of 6,500.",
@@ -6969,7 +7168,7 @@
     }
    },
    "sub": "The 38 hardcoded RBC / iShares Canada ETFs, ranked by the same 11-indicator score.",
-   "foot": "Indicators from Barchart; score is relative to the watchlist distribution, median rank against the whole market ETF universe. AUM in the listing currency. Funds Barchart has no data for, or fewer than 6 indicators, are listed last with n/a."
+   "foot": "Indicators from Barchart; score is relative to the watchlist distribution, median rank against the whole market ETF universe. AUM in the listing currency. Funds with fewer than 6 indicators are scored on the indicators available (missing ones dropped); funds Barchart has no data for at all are listed last with n/a."
   },
   {
    "name": "Trending Broad Market ETF",
@@ -9519,7 +9718,7 @@
     "title": "How the Trending Broad Market ETF tab works",
     "logic": [
      "A hardcoded list of US and Canadian ETFs. Edit CUSTOM in .tools/trending_etf_top.py to change it.",
-     "Scored with exactly the same 11 indicators, vote weights, score and median rank as the US ETFs and Canada ETFs tabs. The AUM floor and volume gate do not apply to these names, so bond funds and small funds appear; every hardcoded name is listed, and those Barchart cannot score show n/a at the bottom. Median rank is measured against the same market-wide ETF universe as the main tabs."
+     "Scored with exactly the same 11 indicators, vote weights, score and median rank as the US ETFs and Canada ETFs tabs. The AUM floor and volume gate do not apply to these names, so bond funds and small funds appear; every hardcoded name is listed, funds with fewer than 6 indicators are scored on the ones available (missing indicators dropped), and funds with no Barchart data show n/a at the bottom. Median rank is measured against the same market-wide ETF universe as the main tabs."
     ],
     "steps": [
      "Start from every ETF listed in the market (US exchanges, or TSX / NEO / CSE for Canada) above the $10M asset floor (C$10M for Canada), plus a 10-day average volume gate of 6,500.",
@@ -9619,7 +9818,7 @@
     }
    },
    "sub": "Hardcoded US and Canadian broad-market, sector, dividend and portfolio ETFs, ranked by the same 11-indicator score.",
-   "foot": "Indicators from Barchart; score is relative to the watchlist distribution, median rank against the whole market ETF universe. AUM in the listing currency. Funds Barchart has no data for, or fewer than 6 indicators, are listed last with n/a."
+   "foot": "Indicators from Barchart; score is relative to the watchlist distribution, median rank against the whole market ETF universe. AUM in the listing currency. Funds with fewer than 6 indicators are scored on the indicators available (missing ones dropped); funds Barchart has no data for at all are listed last with n/a."
   },
   {
    "name": "Mean reversion",
