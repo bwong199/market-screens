@@ -10866,19 +10866,6 @@
        "avgvol": 5575380
       },
       {
-       "symbol": "DIR-UN.TO",
-       "price": 13.04,
-       "chg": -0.99,
-       "vs_avg": -3.01,
-       "z": -0.61,
-       "high40": 12.79,
-       "vs_high": 1.95,
-       "name": "Dream Industrial Real Estate Investment Trust",
-       "rank": 10,
-       "hv9": 18.6,
-       "avgvol": 606601
-      },
-      {
        "symbol": "KEY.TO",
        "price": 53.22,
        "chg": 1.35,
@@ -10887,9 +10874,22 @@
        "high40": 52.36,
        "vs_high": 1.64,
        "name": "Keyera Corp.",
-       "rank": 11,
+       "rank": 10,
        "hv9": 22.8,
        "avgvol": 1119780
+      },
+      {
+       "symbol": "DIR-UN.TO",
+       "price": 13.04,
+       "chg": -0.99,
+       "vs_avg": -3.01,
+       "z": -0.61,
+       "high40": 12.79,
+       "vs_high": 1.95,
+       "name": "Dream Industrial Real Estate Investment Trust",
+       "rank": 11,
+       "hv9": 18.6,
+       "avgvol": 606601
       },
       {
        "symbol": "FRU.TO",
@@ -13259,6 +13259,208 @@
     ]
    },
    "foot": "Yahoo Finance daily prices as of 2026-11-27 (unadjusted for distributions). Distribution-paying funds drop on ex-dates, which can pull them below their average without a price move in the holdings."
+  },
+  {
+   "name": "Mean-Reversion Country",
+   "rows": [],
+   "sections": [
+    {
+     "title": "Mean-Reversion Country Slow",
+     "universe": 39,
+     "avg_days": 200,
+     "lag_days": 40,
+     "rows": [
+      {
+       "country": "Mexico",
+       "funds": "2 of 2",
+       "passing": 2,
+       "total": 2,
+       "vs_avg": -2.94,
+       "z": -0.89,
+       "vs_high": 4.54,
+       "members": "FLMX (-2.9%), EWW (-2.9%)",
+       "rank": 1
+      },
+      {
+       "country": "China",
+       "funds": "1 of 17",
+       "passing": 1,
+       "total": 17,
+       "vs_avg": -1.32,
+       "z": -0.37,
+       "vs_high": 0.63,
+       "members": "EWH (-1.3%)",
+       "rank": 2
+      },
+      {
+       "country": "Canada",
+       "funds": "1 of 38",
+       "passing": 1,
+       "total": 38,
+       "vs_avg": -1.25,
+       "z": -0.27,
+       "vs_high": 3.19,
+       "members": "PPLN.TO (-1.3%)",
+       "rank": 3
+      },
+      {
+       "country": "Qatar",
+       "funds": "1 of 1",
+       "passing": 1,
+       "total": 1,
+       "vs_avg": -1.01,
+       "z": -0.17,
+       "vs_high": 9.35,
+       "members": "QAT (-1.0%)",
+       "rank": 4
+      },
+      {
+       "country": "Sweden",
+       "funds": "1 of 1",
+       "passing": 1,
+       "total": 1,
+       "vs_avg": -0.43,
+       "z": -0.14,
+       "vs_high": 2.89,
+       "members": "EWD (-0.4%)",
+       "rank": 5
+      },
+      {
+       "country": "United Kingdom",
+       "funds": "2 of 4",
+       "passing": 2,
+       "total": 4,
+       "vs_avg": -0.29,
+       "z": -0.13,
+       "vs_high": 1.61,
+       "members": "EWU (-0.5%), FLGB (-0.1%)",
+       "rank": 6
+      }
+     ]
+    },
+    {
+     "title": "Mean-Reversion Country Fast",
+     "universe": 39,
+     "avg_days": 50,
+     "lag_days": 20,
+     "rows": [
+      {
+       "country": "Brazil",
+       "funds": "2 of 4",
+       "passing": 2,
+       "total": 4,
+       "vs_avg": -7.95,
+       "z": -0.42,
+       "vs_high": 6.5,
+       "members": "BRF (-9.1%), EWZS (-6.8%)",
+       "rank": 1
+      },
+      {
+       "country": "Indonesia",
+       "funds": "2 of 2",
+       "passing": 2,
+       "total": 2,
+       "vs_avg": -3.63,
+       "z": -0.41,
+       "vs_high": 4.03,
+       "members": "IDX (-5.8%), EIDO (-1.4%)",
+       "rank": 2
+      },
+      {
+       "country": "China",
+       "funds": "3 of 17",
+       "passing": 3,
+       "total": 17,
+       "vs_avg": -2.31,
+       "z": -0.48,
+       "vs_high": 0.89,
+       "members": "CNYA (-2.8%), KBA (-2.3%), ASHR (-1.9%)",
+       "rank": 3
+      },
+      {
+       "country": "Saudi Arabia",
+       "funds": "1 of 1",
+       "passing": 1,
+       "total": 1,
+       "vs_avg": -1.86,
+       "z": -0.67,
+       "vs_high": 1.31,
+       "members": "KSA (-1.9%)",
+       "rank": 4
+      },
+      {
+       "country": "Spain",
+       "funds": "1 of 1",
+       "passing": 1,
+       "total": 1,
+       "vs_avg": -1.47,
+       "z": -0.58,
+       "vs_high": 0.82,
+       "members": "EWP (-1.5%)",
+       "rank": 5
+      }
+     ]
+    }
+   ],
+   "count": 11,
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "country",
+     "t": "Country",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "funds",
+     "t": "Funds passing",
+     "type": "text"
+    },
+    {
+     "k": "vs_avg",
+     "t": "Avg vs average",
+     "type": "pct"
+    },
+    {
+     "k": "z",
+     "t": "Avg z-score",
+     "type": "z"
+    },
+    {
+     "k": "vs_high",
+     "t": "Avg vs that high",
+     "type": "pct"
+    },
+    {
+     "k": "members",
+     "t": "Funds (vs average)",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    }
+   ],
+   "defaultSort": "rank",
+   "defaultDir": 1,
+   "sub": "Countries with at least one single-country ETF below its average but above the high it set a set number of sessions ago. Slow uses a 200-day average and the high 40 sessions ago; Fast uses 50 and 20.",
+   "method": {
+    "title": "How countries are selected",
+    "logic": [
+     "A fund passes when its latest close is below the mean of the last N daily closes, its z-score over the same window is below 0, and the close is above the intraday High of the bar LAG sessions ago. Slow: N = 200, LAG = 40. Fast: N = 50, LAG = 20.",
+     "A country fits when at least one of its single-country ETFs passes. The table shows how many of the funds of the country pass, the average distance below the average and below that high, and the funds. Sorted by distance below the average, deepest first."
+    ],
+    "steps": [
+     "Take every long-only single-country ETF (US and Canadian listings, AUM at least $10M, 10-day average volume at least 6,500; no bond, single-stock or leveraged funds). The United States is left out.",
+     "Apply the rule above to each fund on Yahoo daily closes.",
+     "Group the funds that pass by country."
+    ]
+   },
+   "foot": "Yahoo Finance daily prices as of 2026-11-27 (unadjusted for dividends). 214 country funds screened. A country with one passing fund out of many is a weak signal; check the Funds passing column. Not imported to any watchlist."
   }
  ],
  "title": "Trending"
