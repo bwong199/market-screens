@@ -4958,7 +4958,7 @@
     {
      "title": "US CTA / trend / long-short ETFs",
      "currency": "USD",
-     "universe": 22,
+     "universe": 24,
      "rows": [
       {
        "symbol": "XBOX",
@@ -4987,6 +4987,58 @@
        "avgvol": 48010
       },
       {
+       "symbol": "CBOX",
+       "name": "Calamos Tax-Aware Collateral ETF",
+       "category": "Relative Value Arbitrage",
+       "aum": 1699645600,
+       "score": 40.27,
+       "close": 102.54,
+       "chg": 0.01,
+       "rsi100": 61.59,
+       "rsi50": 65.61,
+       "idx3m": 6.65,
+       "ma200": null,
+       "h3m": -0.02,
+       "ma6m": 0.02,
+       "h52": -0.97,
+       "rsi20": 70.98,
+       "idx1m": 5.84,
+       "ma10": 0.02,
+       "ma5": 0.03,
+       "medrank": 5,
+       "medpct": 0.16,
+       "rank": 2,
+       "aumf": "$1.70B",
+       "hv9": 1.0,
+       "avgvol": 244540
+      },
+      {
+       "symbol": "MRGR",
+       "name": "Merger ETF",
+       "category": "Event Driven",
+       "aum": 18556360,
+       "score": 38.19,
+       "close": 46.74,
+       "chg": 1.09,
+       "rsi100": 57.37,
+       "rsi50": 60.37,
+       "idx3m": 8.71,
+       "ma200": 3.23,
+       "h3m": -0.12,
+       "ma6m": 0.02,
+       "h52": -0.12,
+       "rsi20": 66.27,
+       "idx1m": 8.49,
+       "ma10": 0.21,
+       "ma5": 0.22,
+       "medrank": 18,
+       "medpct": 0.58,
+       "rank": 3,
+       "aumf": "$19M",
+       "hv9": 8.2,
+       "avgvol": 10130
+      },
+      {
        "symbol": "MKTN",
        "name": "Federated Hermes Mdt Market Neutral ETF",
        "category": "Equity Market Neutral",
@@ -5007,7 +5059,7 @@
        "ma5": -0.15,
        "medrank": 77,
        "medpct": 2.48,
-       "rank": 2,
+       "rank": 4,
        "aumf": "$242M",
        "hv9": 10.2,
        "avgvol": 180900
@@ -5033,7 +5085,7 @@
        "ma5": 0.46,
        "medrank": 124,
        "medpct": 3.99,
-       "rank": 3,
+       "rank": 5,
        "aumf": "$365M",
        "hv9": 21.9,
        "avgvol": 106110
@@ -5059,7 +5111,7 @@
        "ma5": 0.2,
        "medrank": 75,
        "medpct": 2.42,
-       "rank": 4,
+       "rank": 6,
        "aumf": "$448M",
        "hv9": 25.3,
        "avgvol": 2351630
@@ -5085,7 +5137,7 @@
        "ma5": 0.86,
        "medrank": 296,
        "medpct": 9.54,
-       "rank": 5,
+       "rank": 7,
        "aumf": "$17M",
        "hv9": 23.6,
        "avgvol": 2310
@@ -5111,7 +5163,7 @@
        "ma5": -0.13,
        "medrank": 227,
        "medpct": 7.31,
-       "rank": 6,
+       "rank": 8,
        "aumf": "$779M",
        "hv9": 14.3,
        "avgvol": 138700
@@ -5137,7 +5189,7 @@
        "ma5": -0.09,
        "medrank": 493,
        "medpct": 15.88,
-       "rank": 7,
+       "rank": 9,
        "aumf": "$5.09B",
        "hv9": 8.3,
        "avgvol": 1606170
@@ -5163,7 +5215,7 @@
        "ma5": 0.06,
        "medrank": 485,
        "medpct": 15.62,
-       "rank": 8,
+       "rank": 10,
        "aumf": "$398M",
        "hv9": 13.8,
        "avgvol": 52630
@@ -5189,7 +5241,7 @@
        "ma5": 0.08,
        "medrank": 894.0,
        "medpct": 28.8,
-       "rank": 9,
+       "rank": 11,
        "aumf": "$309M",
        "hv9": 8.2,
        "avgvol": 22690
@@ -5215,7 +5267,7 @@
        "ma5": -0.41,
        "medrank": 715,
        "medpct": 23.03,
-       "rank": 10,
+       "rank": 12,
        "aumf": "$169M",
        "hv9": 12.0,
        "avgvol": 9770
@@ -5241,7 +5293,7 @@
        "ma5": 0.29,
        "medrank": 905,
        "medpct": 29.16,
-       "rank": 11,
+       "rank": 13,
        "aumf": "$2.58B",
        "hv9": 14.8,
        "avgvol": 269120
@@ -5267,7 +5319,7 @@
        "ma5": 0.6,
        "medrank": 974,
        "medpct": 31.38,
-       "rank": 12,
+       "rank": 14,
        "aumf": "$180M",
        "hv9": 63.9,
        "avgvol": 16290
@@ -5293,7 +5345,7 @@
        "ma5": -0.17,
        "medrank": 1028,
        "medpct": 33.12,
-       "rank": 13,
+       "rank": 15,
        "aumf": "$478M",
        "hv9": 8.1,
        "avgvol": 293000
@@ -5319,7 +5371,7 @@
        "ma5": 0.25,
        "medrank": 1469,
        "medpct": 47.33,
-       "rank": 14,
+       "rank": 16,
        "aumf": "$190M",
        "hv9": 7.1,
        "avgvol": 34020
@@ -5345,7 +5397,7 @@
        "ma5": 0.65,
        "medrank": 1401,
        "medpct": 45.14,
-       "rank": 15,
+       "rank": 17,
        "aumf": "$253M",
        "hv9": 22.3,
        "avgvol": 198760
@@ -5371,7 +5423,7 @@
        "ma5": -0.34,
        "medrank": 1517,
        "medpct": 48.87,
-       "rank": 16,
+       "rank": 18,
        "aumf": "$303M",
        "hv9": 9.2,
        "avgvol": 5270
@@ -5397,7 +5449,7 @@
        "ma5": 0.07,
        "medrank": 1978.0,
        "medpct": 63.72,
-       "rank": 17,
+       "rank": 19,
        "aumf": "$72M",
        "hv9": 14.7,
        "avgvol": 8590
@@ -5423,7 +5475,7 @@
        "ma5": -0.16,
        "medrank": 2218,
        "medpct": 71.46,
-       "rank": 18,
+       "rank": 20,
        "aumf": "$150M",
        "hv9": 21.0,
        "avgvol": 11960
@@ -5449,7 +5501,7 @@
        "ma5": 0.18,
        "medrank": 2438,
        "medpct": 78.54,
-       "rank": 19,
+       "rank": 21,
        "aumf": "$253M",
        "hv9": 7.5,
        "avgvol": 37390
@@ -5475,7 +5527,7 @@
        "ma5": -0.3,
        "medrank": 2264,
        "medpct": 72.94,
-       "rank": 20,
+       "rank": 22,
        "aumf": "$895M",
        "hv9": 19.7,
        "avgvol": 478010
@@ -5501,7 +5553,7 @@
        "ma5": -0.32,
        "medrank": 2587,
        "medpct": 83.34,
-       "rank": 21,
+       "rank": 23,
        "aumf": "$1.07B",
        "hv9": 26.9,
        "avgvol": 543000
@@ -5527,7 +5579,7 @@
        "ma5": -0.01,
        "medrank": 2648,
        "medpct": 85.31,
-       "rank": 22,
+       "rank": 24,
        "aumf": "$19.09B",
        "hv9": 50.8,
        "avgvol": 2255500
@@ -6010,7 +6062,7 @@
      ]
     }
    ],
-   "count": 40,
+   "count": 42,
    "cols": [
     {
      "k": "rank",
