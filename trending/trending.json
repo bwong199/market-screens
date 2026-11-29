@@ -10698,25 +10698,6 @@
    "rows": [],
    "sections": [
     {
-     "title": "Mean-Reversion Country Slow",
-     "universe": 39,
-     "avg_days": 200,
-     "lag_days": 50,
-     "rows": [
-      {
-       "country": "Qatar",
-       "funds": "1 of 1",
-       "passing": 1,
-       "total": 1,
-       "vs_avg": -1.01,
-       "z": -0.17,
-       "vs_high": 4.47,
-       "members": "QAT (-1.0%)",
-       "rank": 1
-      }
-     ]
-    },
-    {
      "title": "Mean-Reversion Country Fast",
      "universe": 39,
      "avg_days": 50,
@@ -10780,7 +10761,7 @@
      ]
     }
    ],
-   "count": 6,
+   "count": 5,
    "cols": [
     {
      "k": "rank",
@@ -10825,11 +10806,11 @@
    ],
    "defaultSort": "rank",
    "defaultDir": 1,
-   "sub": "Countries with at least one single-country ETF below its average but above the high it set a set number of sessions ago. Slow uses a 200-day average and the high 50 sessions ago; Fast uses 50 and 20.",
+   "sub": "Countries with at least one single-country ETF below its average but above the high it set a set number of sessions ago. Rule: 50-day average and the high 20 sessions ago.",
    "method": {
     "title": "How countries are selected",
     "logic": [
-     "A fund passes when its latest close is below the mean of the last N daily closes, its z-score over the same window is below 0, and the close is above the intraday High of the bar LAG sessions ago. Slow: N = 200, LAG = 50. Fast: N = 50, LAG = 20.",
+     "A fund passes when its latest close is below the mean of the last N daily closes, its z-score over the same window is below 0, and the close is above the intraday High of the bar LAG sessions ago. N = 50, LAG = 20.",
      "A country fits when at least one of its single-country ETFs passes. The table shows how many of the funds of the country pass, the average distance below the average and below that high, and the funds. Sorted by distance below the average, deepest first."
     ],
     "steps": [
@@ -10845,7 +10826,7 @@
    "rows": [],
    "sections": [
     {
-     "title": "TSX 60: Slow (200 / 50)",
+     "title": "TSX 60: 200 / 50",
      "rule": "slow",
      "avg_days": 200,
      "lag_days": 50,
@@ -10868,7 +10849,7 @@
      ]
     },
     {
-     "title": "TSX Composite: Slow (200 / 50)",
+     "title": "TSX Composite: 200 / 50",
      "rule": "slow",
      "avg_days": 200,
      "lag_days": 50,
@@ -11008,7 +10989,7 @@
      ]
     },
     {
-     "title": "Dow 30: Slow (200 / 50)",
+     "title": "Dow 30: 200 / 50",
      "rule": "slow",
      "avg_days": 200,
      "lag_days": 50,
@@ -11044,7 +11025,7 @@
      ]
     },
     {
-     "title": "S&P 100: Slow (200 / 50)",
+     "title": "S&P 100: 200 / 50",
      "rule": "slow",
      "avg_days": 200,
      "lag_days": 50,
@@ -11093,7 +11074,7 @@
      ]
     },
     {
-     "title": "Nasdaq-100: Slow (200 / 50)",
+     "title": "Nasdaq-100: 200 / 50",
      "rule": "slow",
      "avg_days": 200,
      "lag_days": 50,
@@ -11231,306 +11212,9 @@
        "avgvol": 9092480
       }
      ]
-    },
-    {
-     "title": "TSX 60: Fast (50 / 20)",
-     "rule": "fast",
-     "avg_days": 50,
-     "lag_days": 20,
-     "currency": "CAD",
-     "universe": 59,
-     "rows": [
-      {
-       "symbol": "AEM.TO",
-       "price": 245.85,
-       "chg": 5.15,
-       "vs_avg": -3.74,
-       "z": -0.58,
-       "high_ref": 236.84,
-       "vs_high": 3.8,
-       "name": "Agnico Eagle Mines Limited",
-       "rank": 1,
-       "hv9": 68.8,
-       "avgvol": 851910
-      }
-     ]
-    },
-    {
-     "title": "TSX Composite: Fast (50 / 20)",
-     "rule": "fast",
-     "avg_days": 50,
-     "lag_days": 20,
-     "currency": "CAD",
-     "universe": 215,
-     "rows": [
-      {
-       "symbol": "WDO.TO",
-       "price": 26.55,
-       "chg": 5.52,
-       "vs_avg": -11.33,
-       "z": -0.82,
-       "high_ref": 26.34,
-       "vs_high": 0.8,
-       "name": "Wesdome Gold Mines Ltd.",
-       "rank": 1,
-       "hv9": 69.1,
-       "avgvol": 530330
-      },
-      {
-       "symbol": "AGI.TO",
-       "price": 39.77,
-       "chg": 4.49,
-       "vs_avg": -8.23,
-       "z": -0.92,
-       "high_ref": 38.76,
-       "vs_high": 2.61,
-       "name": "Alamos Gold Inc.",
-       "rank": 2,
-       "hv9": 64.4,
-       "avgvol": 1288200
-      },
-      {
-       "symbol": "AC.TO",
-       "price": 21.61,
-       "chg": -1.55,
-       "vs_avg": -7.99,
-       "z": -0.8,
-       "high_ref": 20.89,
-       "vs_high": 3.45,
-       "name": "Air Canada",
-       "rank": 3,
-       "hv9": 31.5,
-       "avgvol": 1546780
-      },
-      {
-       "symbol": "EQX.TO",
-       "price": 14.01,
-       "chg": 6.06,
-       "vs_avg": -7.26,
-       "z": -0.8,
-       "high_ref": 13.74,
-       "vs_high": 1.97,
-       "name": "Equinox Gold Corp.",
-       "rank": 4,
-       "hv9": 79.6,
-       "avgvol": 3128620
-      },
-      {
-       "symbol": "SII.TO",
-       "price": 147.24,
-       "chg": 3.84,
-       "vs_avg": -6.05,
-       "z": -0.75,
-       "high_ref": 146.5,
-       "vs_high": 0.51,
-       "name": "Sprott Inc.",
-       "rank": 5,
-       "hv9": 46.3,
-       "avgvol": 48680
-      },
-      {
-       "symbol": "VZLA.TO",
-       "price": 4.45,
-       "chg": 6.97,
-       "vs_avg": -5.63,
-       "z": -0.49,
-       "high_ref": 4.43,
-       "vs_high": 0.45,
-       "name": "Vizsla Silver Corp.",
-       "rank": 6,
-       "hv9": 96.0,
-       "avgvol": 1797850
-      },
-      {
-       "symbol": "LIF.TO",
-       "price": 20.76,
-       "chg": 2.57,
-       "vs_avg": -5.1,
-       "z": -0.62,
-       "high_ref": 20.4,
-       "vs_high": 1.76,
-       "name": "Labrador Iron Ore Royalty Corporation",
-       "rank": 7,
-       "hv9": 27.6,
-       "avgvol": 199510
-      },
-      {
-       "symbol": "AEM.TO",
-       "price": 245.85,
-       "chg": 5.15,
-       "vs_avg": -3.74,
-       "z": -0.58,
-       "high_ref": 236.84,
-       "vs_high": 3.8,
-       "name": "Agnico Eagle Mines Limited",
-       "rank": 8,
-       "hv9": 68.8,
-       "avgvol": 851910
-      },
-      {
-       "symbol": "BTO.TO",
-       "price": 6.96,
-       "chg": 7.57,
-       "vs_avg": -2.15,
-       "z": -0.32,
-       "high_ref": 6.67,
-       "vs_high": 4.35,
-       "name": "B2Gold Corp.",
-       "rank": 9,
-       "hv9": 82.3,
-       "avgvol": 3946210
-      },
-      {
-       "symbol": "IMG.TO",
-       "price": 24.64,
-       "chg": 6.07,
-       "vs_avg": -1.34,
-       "z": -0.16,
-       "high_ref": 22.29,
-       "vs_high": 10.54,
-       "name": "IAMGOLD Corporation",
-       "rank": 10,
-       "hv9": 81.7,
-       "avgvol": 1271810
-      },
-      {
-       "symbol": "SKE.TO",
-       "price": 41.58,
-       "chg": 9.51,
-       "vs_avg": -0.6,
-       "z": -0.08,
-       "high_ref": 38.2,
-       "vs_high": 8.85,
-       "name": "Skeena Resources Limited",
-       "rank": 11,
-       "hv9": 102.9,
-       "avgvol": 642230
-      }
-     ]
-    },
-    {
-     "title": "Dow 30: Fast (50 / 20)",
-     "rule": "fast",
-     "avg_days": 50,
-     "lag_days": 20,
-     "currency": "USD",
-     "universe": 30,
-     "rows": [
-      {
-       "symbol": "AMZN",
-       "price": 254.12,
-       "chg": 3.96,
-       "vs_avg": -0.41,
-       "z": -0.15,
-       "high_ref": 249.14,
-       "vs_high": 2.0,
-       "name": "Amazon.com, Inc.",
-       "rank": 1,
-       "hv9": 54.5,
-       "avgvol": 46359860
-      }
-     ]
-    },
-    {
-     "title": "S&P 100: Fast (50 / 20)",
-     "rule": "fast",
-     "avg_days": 50,
-     "lag_days": 20,
-     "currency": "USD",
-     "universe": 101,
-     "rows": [
-      {
-       "symbol": "UBER",
-       "price": 66.63,
-       "chg": 0.42,
-       "vs_avg": -2.7,
-       "z": -0.9,
-       "high_ref": 65.8,
-       "vs_high": 1.26,
-       "name": "Uber Technologies, Inc.",
-       "rank": 1,
-       "hv9": 36.5,
-       "avgvol": 18295860
-      },
-      {
-       "symbol": "AMZN",
-       "price": 254.12,
-       "chg": 3.96,
-       "vs_avg": -0.41,
-       "z": -0.15,
-       "high_ref": 249.14,
-       "vs_high": 2.0,
-       "name": "Amazon.com, Inc.",
-       "rank": 2,
-       "hv9": 54.5,
-       "avgvol": 46359860
-      },
-      {
-       "symbol": "SCHW",
-       "price": 94.06,
-       "chg": 0.65,
-       "vs_avg": -0.19,
-       "z": -0.04,
-       "high_ref": 89.96,
-       "vs_high": 4.56,
-       "name": "The Charles Schwab Corporation",
-       "rank": 3,
-       "hv9": 22.4,
-       "avgvol": 10197260
-      }
-     ]
-    },
-    {
-     "title": "Nasdaq-100: Fast (50 / 20)",
-     "rule": "fast",
-     "avg_days": 50,
-     "lag_days": 20,
-     "currency": "USD",
-     "universe": 101,
-     "rows": [
-      {
-       "symbol": "FTNT",
-       "price": 139.48,
-       "chg": 3.35,
-       "vs_avg": -12.0,
-       "z": -0.72,
-       "high_ref": 139.44,
-       "vs_high": 0.03,
-       "name": "Fortinet, Inc.",
-       "rank": 1,
-       "hv9": 57.4,
-       "avgvol": 4795380
-      },
-      {
-       "symbol": "MPWR",
-       "price": 1265.02,
-       "chg": 5.89,
-       "vs_avg": -2.61,
-       "z": -0.36,
-       "high_ref": 1209.86,
-       "vs_high": 4.56,
-       "name": "Monolithic Power Systems, Inc.",
-       "rank": 2,
-       "hv9": 136.0,
-       "avgvol": 1002600
-      },
-      {
-       "symbol": "AMZN",
-       "price": 254.12,
-       "chg": 3.96,
-       "vs_avg": -0.41,
-       "z": -0.15,
-       "high_ref": 249.14,
-       "vs_high": 2.0,
-       "name": "Amazon.com, Inc.",
-       "rank": 3,
-       "hv9": 54.5,
-       "avgvol": 46359860
-      }
-     ]
     }
    ],
-   "count": 38,
+   "count": 23,
    "cols": [
     {
      "k": "rank",
@@ -11590,11 +11274,11 @@
    ],
    "defaultSort": "vs_avg",
    "defaultDir": 1,
-   "sub": "Names that sit below their average but have closed above the high they set some sessions ago: a base that is lifting inside a longer downtrend. Slow = 200-day average and the high 50 sessions ago; Fast = 50-day average and the high 20 sessions ago. One table per index and rule.",
+   "sub": "Names that sit below their average but have closed above the high they set some sessions ago: a base that is lifting inside a longer downtrend. Rule: 200-day average and the high 50 sessions ago. One table per index.",
    "method": {
     "title": "How names are selected",
     "logic": [
-     "A name qualifies when all three hold on the latest close: (1) the close is below the N-day average, the mean of the last N daily closes; (2) its z-score against that same window is below 0 (the distance from the average in standard deviations; it follows from the first test and shows how stretched the name is); (3) the close is above the intraday high of the bar LAG trading sessions ago. Slow: N = 200, LAG = 50. Fast: N = 50, LAG = 20.",
+     "A name qualifies when all three hold on the latest close: (1) the close is below the N-day average, the mean of the last N daily closes; (2) its z-score against that same window is below 0 (the distance from the average in standard deviations; it follows from the first test and shows how stretched the name is); (3) the close is above the intraday high of the bar LAG trading sessions ago. N = 200, LAG = 50.",
      "Each index is screened on its own and tables are sorted by how far the close sits below the average. A name can appear in more than one table (for example in the Dow 30 and the S&P 100). TSX prices are in CAD, US prices in USD. Click any column header to re-sort."
     ]
    },
@@ -11605,224 +11289,7 @@
    "rows": [],
    "sections": [
     {
-     "title": "Slow (200 / 50)",
-     "currency": "CAD",
-     "universe": 944,
-     "rows": [
-      {
-       "symbol": "YTSL.NE",
-       "name": "Tesla (TSLA) Yield Shares Purpose ETF",
-       "category": "Consumer Discretionary",
-       "aum": 402754080,
-       "price": 16.91,
-       "chg": 4.45,
-       "vs_avg": -7.23,
-       "z": -0.53,
-       "high_ref": 16.38,
-       "vs_high": 3.24,
-       "rank": 1,
-       "hv9": 27.5,
-       "avgvol": 259646
-      },
-      {
-       "symbol": "VOLX.TO",
-       "name": "BetaPro S&P 500 VIX Short-Term Futures ETF",
-       "category": "Volatility",
-       "aum": 16657125,
-       "price": 15.27,
-       "chg": -6.09,
-       "vs_avg": -7.2,
-       "z": -0.3,
-       "high_ref": 12.15,
-       "vs_high": 25.68,
-       "rank": 2,
-       "hv9": 148.4,
-       "avgvol": 137570
-      },
-      {
-       "symbol": "RNCC.TO",
-       "name": "Global X Equal Weight Canadian Telecommunications Covered Call ETF",
-       "category": "Communication Services",
-       "aum": 28872020,
-       "price": 17.68,
-       "chg": 0.11,
-       "vs_avg": -4.9,
-       "z": -0.52,
-       "high_ref": 17.45,
-       "vs_high": 1.32,
-       "rank": 3,
-       "hv9": 17.1,
-       "avgvol": 6640
-      },
-      {
-       "symbol": "SHPY.NE",
-       "name": "Purpose Shopify SHOP Yield Shares ETF CAD Income",
-       "category": "Information Technology",
-       "aum": 13554538,
-       "price": 6.96,
-       "chg": 4.5,
-       "vs_avg": -4.42,
-       "z": -0.42,
-       "high_ref": 6.95,
-       "vs_high": 0.14,
-       "rank": 4,
-       "hv9": 88.5,
-       "avgvol": 22901
-      },
-      {
-       "symbol": "ZRE.TO",
-       "name": "BMO Equal Weight REITs Index ETF",
-       "category": "Real Estate",
-       "aum": 588438660,
-       "price": 22.36,
-       "chg": -0.45,
-       "vs_avg": -3.71,
-       "z": -0.92,
-       "high_ref": 22.26,
-       "vs_high": 0.45,
-       "rank": 5,
-       "hv9": 12.0,
-       "avgvol": 30300
-      },
-      {
-       "symbol": "RMAX.TO",
-       "name": "Hamilton REITs YIELD MAXIMIZER ETF",
-       "category": "Real Estate",
-       "aum": 171996750,
-       "price": 15.8,
-       "chg": 0.83,
-       "vs_avg": -2.91,
-       "z": -0.74,
-       "high_ref": 15.65,
-       "vs_high": 0.96,
-       "rank": 6,
-       "hv9": 11.9,
-       "avgvol": 13520
-      },
-      {
-       "symbol": "ZWU.TO",
-       "name": "BMO Covered Call Utilities Fund",
-       "category": "Utilities",
-       "aum": 2215753200,
-       "price": 11.44,
-       "chg": -0.69,
-       "vs_avg": -2.0,
-       "z": -0.58,
-       "high_ref": 11.23,
-       "vs_high": 1.87,
-       "rank": 7,
-       "hv9": 8.5,
-       "avgvol": 285850
-      },
-      {
-       "symbol": "XRE.TO",
-       "name": "iShares S&P/TSX Capped REIT Index ETF",
-       "category": "Real Estate",
-       "aum": 1053669950,
-       "price": 16.01,
-       "chg": 0.0,
-       "vs_avg": -1.54,
-       "z": -0.4,
-       "high_ref": 15.55,
-       "vs_high": 2.96,
-       "rank": 8,
-       "hv9": 14.7,
-       "avgvol": 367600
-      },
-      {
-       "symbol": "XLB.TO",
-       "name": "iShares Core Canadian Long Term Bond Index ETF",
-       "category": "Investment Grade",
-       "aum": 853885100,
-       "price": 17.99,
-       "chg": -0.66,
-       "vs_avg": -1.43,
-       "z": -0.62,
-       "high_ref": 17.81,
-       "vs_high": 1.01,
-       "rank": 9,
-       "hv9": 7.6,
-       "avgvol": 37880
-      },
-      {
-       "symbol": "XBB.TO",
-       "name": "iShares Core Canadian Universe Bond Index ETF",
-       "category": "Investment Grade",
-       "aum": 10911205000,
-       "price": 27.6,
-       "chg": -0.33,
-       "vs_avg": -0.94,
-       "z": -0.76,
-       "high_ref": 27.48,
-       "vs_high": 0.44,
-       "rank": 10,
-       "hv9": 4.3,
-       "avgvol": 213000
-      },
-      {
-       "symbol": "HIND.TO",
-       "name": "Harvest Industrial Leaders Income ETF",
-       "category": "Industrials",
-       "aum": 113778584,
-       "price": 13.21,
-       "chg": 2.01,
-       "vs_avg": -0.9,
-       "z": -0.28,
-       "high_ref": 13.17,
-       "vs_high": 0.3,
-       "rank": 11,
-       "hv9": 36.6,
-       "avgvol": 11720
-      },
-      {
-       "symbol": "TINF.TO",
-       "name": "TD Active Global Infrastructure Equity ETF",
-       "category": "Theme",
-       "aum": 488340770,
-       "price": 25.48,
-       "chg": 0.47,
-       "vs_avg": -0.86,
-       "z": -0.34,
-       "high_ref": 24.87,
-       "vs_high": 2.45,
-       "rank": 12,
-       "hv9": 14.6,
-       "avgvol": 39600
-      },
-      {
-       "symbol": "HUTL.TO",
-       "name": "Harvest Utilities Leaders Income ETF",
-       "category": "Utilities",
-       "aum": 573242200,
-       "price": 19.35,
-       "chg": -0.36,
-       "vs_avg": -0.66,
-       "z": -0.22,
-       "high_ref": 19.14,
-       "vs_high": 1.1,
-       "rank": 13,
-       "hv9": 15.1,
-       "avgvol": 28050
-      },
-      {
-       "symbol": "CLF.TO",
-       "name": "iShares 1-5 Year Laddered Government Bond Index ETF",
-       "category": "Investment Grade",
-       "aum": 780546050,
-       "price": 17.43,
-       "chg": 0.0,
-       "vs_avg": -0.42,
-       "z": -0.75,
-       "high_ref": 17.38,
-       "vs_high": 0.29,
-       "rank": 14,
-       "hv9": 2.2,
-       "avgvol": 16110
-      }
-     ]
-    },
-    {
-     "title": "Fast (50 / 20)",
+     "title": "50 / 20",
      "currency": "CAD",
      "universe": 944,
      "rows": [
@@ -12024,7 +11491,7 @@
      ]
     }
    ],
-   "count": 27,
+   "count": 13,
    "cols": [
     {
      "k": "rank",
@@ -12101,11 +11568,11 @@
    ],
    "defaultSort": "vs_avg",
    "defaultDir": 1,
-   "sub": "Canadian-listed equity-type ETFs (no bond funds) that sit below their average but have closed above the high they set some sessions ago. Same test and the same two rules as the Mean reversion tab: Slow (200-day average, high 50 sessions ago) and Fast (50-day average, high 20 sessions ago).",
+   "sub": "Canadian-listed equity-type ETFs (no bond funds) that sit below their average but have closed above the high they set some sessions ago. Same test as the Mean reversion tab but with the 50-day average and the high 20 sessions ago (stocks use 200 / 50).",
    "method": {
     "title": "How funds are selected",
     "logic": [
-     "A fund qualifies when all three hold on the latest close: (1) the close is below the N-day average, the mean of the last N daily closes; (2) its z-score against that same window is below 0 (it follows from the first test and shows how stretched the fund is); (3) the close is above the intraday high of the bar LAG trading sessions ago. Slow: N = 200, LAG = 50. Fast: N = 50, LAG = 20.",
+     "A fund qualifies when all three hold on the latest close: (1) the close is below the N-day average, the mean of the last N daily closes; (2) its z-score against that same window is below 0 (it follows from the first test and shows how stretched the fund is); (3) the close is above the intraday high of the bar LAG trading sessions ago. N = 50, LAG = 20.",
      "Universe: the 944 TSX, NEO or CSE ETFs with at least C$10M of assets (country funds in the US list are included at any size), long-only (no leveraged, inverse, single-stock or single-commodity funds) and 10-day average volume of at least 6,500. Bond funds are left out (420 excluded: any fund Barchart classes as fixed income, or whose name says bond, treasury, T-bill, TIPS, debenture, money market or aggregate). Each table is sorted by how far the close sits below the average."
     ]
    },
@@ -12116,389 +11583,7 @@
    "rows": [],
    "sections": [
     {
-     "title": "Slow (200 / 50)",
-     "currency": "USD",
-     "universe": 3137,
-     "rows": [
-      {
-       "symbol": "TSLP",
-       "name": "Kurv Yield Premium Strategy Tesla ETF",
-       "category": "Derivative Income",
-       "aum": 16005702,
-       "price": 15.683,
-       "chg": 4.59,
-       "vs_avg": -7.35,
-       "z": -0.55,
-       "high_ref": 15.25,
-       "vs_high": 2.84,
-       "rank": 1,
-       "hv9": 84.2,
-       "avgvol": 6580
-      },
-      {
-       "symbol": "VIXY",
-       "name": "ProShares VIX Short-Term Futures ETF",
-       "category": "Trading--Miscellaneous",
-       "aum": 103511920,
-       "price": 21.47,
-       "chg": -7.77,
-       "vs_avg": -7.14,
-       "z": -0.3,
-       "high_ref": 17.14,
-       "vs_high": 25.26,
-       "rank": 2,
-       "hv9": 145.1,
-       "avgvol": 6819850
-      },
-      {
-       "symbol": "VXX",
-       "name": "iPath Series B S&P 500 VIX Short-Term Futures ETN",
-       "category": "Trading--Miscellaneous",
-       "aum": 303193470,
-       "price": 22.4,
-       "chg": -7.93,
-       "vs_avg": -6.66,
-       "z": -0.28,
-       "high_ref": 17.855,
-       "vs_high": 25.46,
-       "rank": 3,
-       "hv9": 151.7,
-       "avgvol": 22738990
-      },
-      {
-       "symbol": "UTES",
-       "name": "Virtus Reaves Utilities ETF",
-       "category": "Utilities",
-       "aum": 1087261700,
-       "price": 75.6,
-       "chg": 0.49,
-       "vs_avg": -3.9,
-       "z": -0.82,
-       "high_ref": 73.286,
-       "vs_high": 3.16,
-       "rank": 4,
-       "hv9": 27.9,
-       "avgvol": 195290
-      },
-      {
-       "symbol": "XLUI",
-       "name": "State Street Utilities Select Sector SPDR Premium Income ETF",
-       "category": "Derivative Income",
-       "aum": 75589460,
-       "price": 23.09,
-       "chg": 0.3,
-       "vs_avg": -3.43,
-       "z": -0.76,
-       "high_ref": 22.55,
-       "vs_high": 2.39,
-       "rank": 5,
-       "hv9": 11.2,
-       "avgvol": 81180
-      },
-      {
-       "symbol": "XLYI",
-       "name": "State Street Consumer Discretionary Select Sector SPDR Premium Income ETF",
-       "category": "Derivative Income",
-       "aum": 46915628,
-       "price": 22.106,
-       "chg": 1.57,
-       "vs_avg": -2.42,
-       "z": -0.79,
-       "high_ref": 21.88,
-       "vs_high": 1.03,
-       "rank": 6,
-       "hv9": 34.7,
-       "avgvol": 17260
-      },
-      {
-       "symbol": "VIXM",
-       "name": "ProShares VIX Mid-Term Futures ETF",
-       "category": "Trading--Miscellaneous",
-       "aum": 44801060,
-       "price": 28.87,
-       "chg": -3.02,
-       "vs_avg": -1.98,
-       "z": -0.23,
-       "high_ref": 26.34,
-       "vs_high": 9.61,
-       "rank": 7,
-       "hv9": 52.6,
-       "avgvol": 176565
-      },
-      {
-       "symbol": "VXZ",
-       "name": "iPath Series B S&P 500 VIX Mid-Term Futures ETN",
-       "category": "Trading--Miscellaneous",
-       "aum": 45284960,
-       "price": 50.94,
-       "chg": -2.92,
-       "vs_avg": -1.59,
-       "z": -0.19,
-       "high_ref": 46.31,
-       "vs_high": 10.0,
-       "rank": 8,
-       "hv9": 52.3,
-       "avgvol": 35250
-      },
-      {
-       "symbol": "VPU",
-       "name": "Vanguard Utilities Index Fund ETF Shares",
-       "category": "Utilities",
-       "aum": 8141052000,
-       "price": 188.69,
-       "chg": 0.27,
-       "vs_avg": -1.59,
-       "z": -0.37,
-       "high_ref": 180.8,
-       "vs_high": 4.36,
-       "rank": 9,
-       "hv9": 15.3,
-       "avgvol": 268960
-      },
-      {
-       "symbol": "FUTY",
-       "name": "Fidelity MSCI Utilities Index ETF",
-       "category": "Utilities",
-       "aum": 2044515300,
-       "price": 56.32,
-       "chg": 0.27,
-       "vs_avg": -1.55,
-       "z": -0.36,
-       "high_ref": 53.98,
-       "vs_high": 4.33,
-       "rank": 10,
-       "hv9": 14.9,
-       "avgvol": 362630
-      },
-      {
-       "symbol": "GQRE",
-       "name": "Northern Trust Global Quality Real Estate ETF",
-       "category": "Global Real Estate",
-       "aum": 434702370,
-       "price": 62.07,
-       "chg": 0.29,
-       "vs_avg": -1.39,
-       "z": -0.43,
-       "high_ref": 61.76,
-       "vs_high": 0.5,
-       "rank": 11,
-       "hv9": 15.4,
-       "avgvol": 25040
-      },
-      {
-       "symbol": "XLU",
-       "name": "State Street Utilities Select Sector SPDR ETF",
-       "category": "Utilities",
-       "aum": 23323808000,
-       "price": 43.73,
-       "chg": 0.28,
-       "vs_avg": -1.35,
-       "z": -0.31,
-       "high_ref": 41.76,
-       "vs_high": 4.72,
-       "rank": 12,
-       "hv9": 15.1,
-       "avgvol": 23218180
-      },
-      {
-       "symbol": "TOLZ",
-       "name": "ProShares DJ Brookfield Global Infrastructure ETF",
-       "category": "Infrastructure",
-       "aum": 173523900,
-       "price": 58.76,
-       "chg": 0.41,
-       "vs_avg": -1.09,
-       "z": -0.4,
-       "high_ref": 57.51,
-       "vs_high": 2.17,
-       "rank": 13,
-       "hv9": 14.8,
-       "avgvol": 13590
-      },
-      {
-       "symbol": "QAT",
-       "name": "iShares MSCI Qatar ETF",
-       "category": "Focused Region",
-       "aum": 64687360,
-       "price": 17.78,
-       "chg": 0.37,
-       "vs_avg": -1.01,
-       "z": -0.17,
-       "high_ref": 17.02,
-       "vs_high": 4.47,
-       "rank": 14,
-       "hv9": 8.8,
-       "avgvol": 10350
-      },
-      {
-       "symbol": "BILT",
-       "name": "iShares Infrastructure Active ETF",
-       "category": "Infrastructure",
-       "aum": 120174190,
-       "price": 27.978,
-       "chg": 0.42,
-       "vs_avg": -0.97,
-       "z": -0.3,
-       "high_ref": 26.955,
-       "vs_high": 3.8,
-       "rank": 15,
-       "hv9": 15.4,
-       "avgvol": 16860
-      },
-      {
-       "symbol": "RSPU",
-       "name": "Invesco S&P 500 Equal Weight Utilities ETF",
-       "category": "Utilities",
-       "aum": 553406850,
-       "price": 77.98,
-       "chg": 0.15,
-       "vs_avg": -0.82,
-       "z": -0.19,
-       "high_ref": 74.05,
-       "vs_high": 5.31,
-       "rank": 16,
-       "hv9": 15.5,
-       "avgvol": 73980
-      },
-      {
-       "symbol": "SCDV",
-       "name": "Bahl & Gaynor Small Cap Dividend ETF",
-       "category": "Small Blend",
-       "aum": 148345800,
-       "price": 26.37,
-       "chg": 1.45,
-       "vs_avg": -0.63,
-       "z": -0.19,
-       "high_ref": 26.05,
-       "vs_high": 1.23,
-       "rank": 17,
-       "hv9": 28.8,
-       "avgvol": 11180
-      },
-      {
-       "symbol": "JXI",
-       "name": "iShares Global Utilities ETF",
-       "category": "Utilities",
-       "aum": 323845950,
-       "price": 83.54,
-       "chg": 0.52,
-       "vs_avg": -0.5,
-       "z": -0.15,
-       "high_ref": 80.44,
-       "vs_high": 3.85,
-       "rank": 18,
-       "hv9": 14.1,
-       "avgvol": 67930
-      },
-      {
-       "symbol": "IDU",
-       "name": "iShares U.S. Utilities ETF",
-       "category": "Utilities",
-       "aum": 1368520300,
-       "price": 111.97,
-       "chg": 0.26,
-       "vs_avg": -0.48,
-       "z": -0.12,
-       "high_ref": 105.71,
-       "vs_high": 5.92,
-       "rank": 19,
-       "hv9": 14.9,
-       "avgvol": 125170
-      },
-      {
-       "symbol": "JEPI",
-       "name": "JPMorgan Equity Premium Income ETF",
-       "category": "Derivative Income",
-       "aum": 45530243000,
-       "price": 56.73,
-       "chg": 1.18,
-       "vs_avg": -0.48,
-       "z": -0.28,
-       "high_ref": 56.46,
-       "vs_high": 0.48,
-       "rank": 20,
-       "hv9": 26.1,
-       "avgvol": 5313500
-      },
-      {
-       "symbol": "VGSR",
-       "name": "Vert Global Sustainable Real Estate ETF",
-       "category": "Global Real Estate",
-       "aum": 488184300,
-       "price": 11.085,
-       "chg": 0.14,
-       "vs_avg": -0.3,
-       "z": -0.09,
-       "high_ref": 11.04,
-       "vs_high": 0.41,
-       "rank": 21,
-       "hv9": 20.1,
-       "avgvol": 123330
-      },
-      {
-       "symbol": "GII",
-       "name": "State Street SPDR S&P Global Infrastructure ETF",
-       "category": "Infrastructure",
-       "aum": 946541900,
-       "price": 74.93,
-       "chg": 0.56,
-       "vs_avg": -0.27,
-       "z": -0.1,
-       "high_ref": 72.31,
-       "vs_high": 3.62,
-       "rank": 22,
-       "hv9": 14.3,
-       "avgvol": 105660
-      },
-      {
-       "symbol": "IGF",
-       "name": "iShares Global Infrastructure ETF",
-       "category": "Infrastructure",
-       "aum": 10852391000,
-       "price": 66.0,
-       "chg": 0.44,
-       "vs_avg": -0.2,
-       "z": -0.08,
-       "high_ref": 63.65,
-       "vs_high": 3.69,
-       "rank": 23,
-       "hv9": 13.8,
-       "avgvol": 970300
-      },
-      {
-       "symbol": "AVRE",
-       "name": "Avantis Real Estate ETF",
-       "category": "Global Real Estate",
-       "aum": 883600700,
-       "price": 46.7,
-       "chg": 0.37,
-       "vs_avg": -0.14,
-       "z": -0.04,
-       "high_ref": 45.97,
-       "vs_high": 1.59,
-       "rank": 24,
-       "hv9": 15.8,
-       "avgvol": 52120
-      },
-      {
-       "symbol": "EMLP",
-       "name": "First Trust North American Energy Infrastructure Fund",
-       "category": "Energy Limited Partnership",
-       "aum": 4114265600,
-       "price": 43.49,
-       "chg": 0.18,
-       "vs_avg": -0.12,
-       "z": -0.08,
-       "high_ref": 43.47,
-       "vs_high": 0.05,
-       "rank": 25,
-       "hv9": 11.6,
-       "avgvol": 219780
-      }
-     ]
-    },
-    {
-     "title": "Fast (50 / 20)",
+     "title": "50 / 20",
      "currency": "USD",
      "universe": 3137,
      "rows": [
@@ -12820,7 +11905,7 @@
      ]
     }
    ],
-   "count": 46,
+   "count": 21,
    "cols": [
     {
      "k": "rank",
@@ -12897,11 +11982,11 @@
    ],
    "defaultSort": "vs_avg",
    "defaultDir": 1,
-   "sub": "US-listed equity-type ETFs (no bond funds) that sit below their average but have closed above the high they set some sessions ago. Same test and the same two rules as the Mean reversion tab: Slow (200-day average, high 50 sessions ago) and Fast (50-day average, high 20 sessions ago).",
+   "sub": "US-listed equity-type ETFs (no bond funds) that sit below their average but have closed above the high they set some sessions ago. Same test as the Mean reversion tab but with the 50-day average and the high 20 sessions ago (stocks use 200 / 50).",
    "method": {
     "title": "How funds are selected",
     "logic": [
-     "A fund qualifies when all three hold on the latest close: (1) the close is below the N-day average, the mean of the last N daily closes; (2) its z-score against that same window is below 0 (it follows from the first test and shows how stretched the fund is); (3) the close is above the intraday high of the bar LAG trading sessions ago. Slow: N = 200, LAG = 50. Fast: N = 50, LAG = 20.",
+     "A fund qualifies when all three hold on the latest close: (1) the close is below the N-day average, the mean of the last N daily closes; (2) its z-score against that same window is below 0 (it follows from the first test and shows how stretched the fund is); (3) the close is above the intraday high of the bar LAG trading sessions ago. N = 50, LAG = 20.",
      "Universe: the 3137 US-exchange ETFs with at least $10M of assets (country funds in the US list are included at any size), long-only (no leveraged, inverse, single-stock or single-commodity funds) and 10-day average volume of at least 6,500. Bond funds are left out (971 excluded: any fund Barchart classes as fixed income, or whose name says bond, treasury, T-bill, TIPS, debenture, money market or aggregate). Each table is sorted by how far the close sits below the average."
     ]
    },
