@@ -11991,6 +11991,104 @@
     ]
    },
    "foot": "Yahoo Finance daily prices as of 2026-11-27 (unadjusted for distributions). Distribution-paying funds drop on ex-dates, which can pull them below their average without a price move in the holdings."
+  },
+  {
+   "name": "Mean reversion ETFs (RBC)",
+   "rows": [],
+   "sections": [
+    {
+     "title": "50 / 20",
+     "currency": "CAD",
+     "universe": 30,
+     "rows": []
+    }
+   ],
+   "count": 0,
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "symbol",
+     "t": "Symbol",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "name",
+     "t": "Fund",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "category",
+     "t": "Category",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "price",
+     "t": "Close (CAD)",
+     "type": "price"
+    },
+    {
+     "k": "chg",
+     "t": "% chg",
+     "type": "pct2"
+    },
+    {
+     "k": "hv9",
+     "t": "HV 9D",
+     "type": "plain"
+    },
+    {
+     "k": "avgvol",
+     "t": "Avg vol 10D",
+     "type": "vol"
+    },
+    {
+     "k": "aum",
+     "t": "AUM (CAD)",
+     "type": "moneyc"
+    },
+    {
+     "k": "vs_avg",
+     "t": "vs average",
+     "type": "pct"
+    },
+    {
+     "k": "z",
+     "t": "Z-score",
+     "type": "z"
+    },
+    {
+     "k": "high_ref",
+     "t": "Reference high",
+     "type": "price"
+    },
+    {
+     "k": "vs_high",
+     "t": "vs that high",
+     "type": "pct"
+    }
+   ],
+   "defaultSort": "vs_avg",
+   "defaultDir": 1,
+   "sub": "The hardcoded RBC / iShares Canada ETFs on the Trending RBC ETFs tab that sit below their 50-day average but have closed above the high they set 20 sessions ago. An empty table means no fund qualifies.",
+   "method": {
+    "title": "How funds are selected",
+    "logic": [
+     "A fund qualifies when all three hold on the latest close: (1) the close is below the mean of the last 50 daily closes; (2) its z-score over the same 50 days is below 0; (3) the close is above the intraday high of the bar 20 trading sessions ago. N = 50, LAG = 20.",
+     "Universe: the 38 RBC / iShares ETFs on the Trending RBC ETFs tab (30 have a current Yahoo price and 10-day average volume of at least 6,500). No AUM or bond filter, because the list is hardcoded. Edit CUSTOM in .tools/trending_etf_top.py to change it."
+    ]
+   },
+   "foot": "Yahoo Finance daily prices as of 2026-11-27 (unadjusted for distributions). Not imported to any watchlist."
   }
  ],
  "title": "Trending"
