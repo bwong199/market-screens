@@ -7,11 +7,11 @@
  "meta": [
   [
    "ETFs as of",
-   "2026-11-29"
+   "2026-11-30"
   ],
   [
    "Stocks as of",
-   "2026-11-29"
+   "2026-11-30"
   ],
   [
    "Names",
@@ -1558,7 +1558,7 @@
     }
    },
    "sub": "The 50 US-listed ETFs scoring highest on the 11-indicator momentum vote table.",
-   "foot": "Universe 4,092 ETFs, as of 2026-11-29. Indicators from Barchart; score is relative to the watchlist distribution. Funds that hold cash-like assets can score high because their trend is steady, so check the category."
+   "foot": "Universe 4,092 ETFs, as of 2026-11-30. Indicators from Barchart; score is relative to the watchlist distribution. Funds that hold cash-like assets can score high because their trend is steady, so check the category."
   },
   {
    "name": "Canada ETFs",
@@ -3095,7 +3095,7 @@
     }
    },
    "sub": "The 50 Canadian-listed ETFs scoring highest on the 11-indicator momentum vote table.",
-   "foot": "Universe 1,362 ETFs, as of 2026-11-29. Indicators from Barchart; score is relative to the watchlist distribution. Funds that hold cash-like assets can score high because their trend is steady, so check the category."
+   "foot": "Universe 1,362 ETFs, as of 2026-11-30. Indicators from Barchart; score is relative to the watchlist distribution. Funds that hold cash-like assets can score high because their trend is steady, so check the category."
   },
   {
    "name": "US stocks",
@@ -4022,7 +4022,7 @@
     }
    },
    "sub": "The 50 strongest US stocks by the watchlist momentum indicators, ordered by median-rank percentile within their index.",
-   "foot": "Barchart indicator data as of 2026-11-29."
+   "foot": "Barchart indicator data as of 2026-11-30."
   },
   {
    "name": "Canada stocks",
@@ -4949,7 +4949,7 @@
     }
    },
    "sub": "The 50 strongest Canadian stocks by the watchlist momentum indicators, ordered by median-rank percentile within their index.",
-   "foot": "Barchart indicator data as of 2026-11-29."
+   "foot": "Barchart indicator data as of 2026-11-30."
   },
   {
    "name": "Trending CTA",
@@ -10691,7 +10691,7 @@
     }
    },
    "sub": "The 10 countries with the strongest single-country ETFs, ranked by the mean 11-indicator score of their funds.",
-   "foot": "39 countries scored, as of 2026-11-29. Indicators from Barchart; score is relative to the watchlist distribution. Indicator columns are averages across the funds of a country."
+   "foot": "39 countries scored, as of 2026-11-30. Indicators from Barchart; score is relative to the watchlist distribution. Indicator columns are averages across the funds of a country."
   },
   {
    "name": "Mean-Reversion Country",
