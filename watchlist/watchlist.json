@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-01 10:08",
+ "generated": "2026-12-01 11:09",
  "fear_greed": 35.0,
  "stock_cap": 35,
- "count": 264,
- "stocks": 72,
- "etfs": 192,
+ "count": 261,
+ "stocks": 71,
+ "etfs": 190,
  "by_source": {
-  "country": 12,
+  "country": 13,
   "pinned": 104,
   "short-list": 35,
-  "spmo": 36,
-  "theme": 13,
+  "spmo": 34,
+  "theme": 14,
   "top20-etf": 40,
   "trending-etf": 4,
   "trending-stock": 9,
@@ -30,14 +30,6 @@
    "type": "stock",
    "sources": [
     "short-list"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "AGNG",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
    ],
    "name": ""
   },
@@ -180,6 +172,14 @@
    "name": ""
   },
   {
+   "symbol": "BOKF",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "BTAL",
    "type": "etf",
    "sources": [
@@ -192,7 +192,16 @@
    "type": "etf",
    "sources": [
     "theme",
+    "top20-etf",
     "ytd50"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "BZ.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -201,6 +210,14 @@
    "type": "etf",
    "sources": [
     "pinned"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "CAR",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -228,14 +245,6 @@
     "pinned"
    ],
    "name": "iShares 1-5 Year Laddered Corporate Bond Index ETF"
-  },
-  {
-   "symbol": "CBOX",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": ""
   },
   {
    "symbol": "CCO.TO",
@@ -452,6 +461,7 @@
    "symbol": "CYBR.TO",
    "type": "etf",
    "sources": [
+    "top20-etf",
     "trending-etf",
     "ytd50"
    ],
@@ -482,10 +492,10 @@
    "name": ""
   },
   {
-   "symbol": "ENA.VN",
-   "type": "stock",
+   "symbol": "EIRL",
+   "type": "etf",
    "sources": [
-    "trending-stock"
+    "country"
    ],
    "name": ""
   },
@@ -514,6 +524,14 @@
    "name": ""
   },
   {
+   "symbol": "EQL.TO",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": "CI Invesco S&P 500 Equal Weight Index ETF"
+  },
+  {
    "symbol": "EWT",
    "type": "etf",
    "sources": [
@@ -527,6 +545,14 @@
    "type": "etf",
    "sources": [
     "ytd50"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "FBT",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
    ],
    "name": ""
   },
@@ -640,6 +666,14 @@
    "type": "stock",
    "sources": [
     "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "FIW",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
    ],
    "name": ""
   },
@@ -791,14 +825,6 @@
    "name": ""
   },
   {
-   "symbol": "HPE",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "HST",
    "type": "stock",
    "sources": [
@@ -811,14 +837,6 @@
    "type": "stock",
    "sources": [
     "trending-stock"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "HSUV-U.TO",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
    ],
    "name": ""
   },
@@ -945,15 +963,6 @@
    "name": ""
   },
   {
-   "symbol": "INTC",
-   "type": "stock",
-   "sources": [
-    "short-list",
-    "spmo"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "INTU",
    "type": "stock",
    "sources": [
@@ -1002,10 +1011,10 @@
    "name": ""
   },
   {
-   "symbol": "KBWP",
-   "type": "etf",
+   "symbol": "KEYS",
+   "type": "stock",
    "sources": [
-    "top20-etf"
+    "spmo"
    ],
    "name": ""
   },
@@ -1014,14 +1023,6 @@
    "type": "etf",
    "sources": [
     "pinned"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "LMAT",
-   "type": "stock",
-   "sources": [
-    "short-list"
    ],
    "name": ""
   },
@@ -1055,14 +1056,6 @@
    "type": "etf",
    "sources": [
     "ytd50"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "MNST",
-   "type": "stock",
-   "sources": [
-    "spmo"
    ],
    "name": ""
   },
@@ -1107,6 +1100,14 @@
    "name": ""
   },
   {
+   "symbol": "NFLX",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "NKE",
    "type": "stock",
    "sources": [
@@ -1128,6 +1129,14 @@
    "type": "stock",
    "sources": [
     "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "NPI.TO",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -1199,7 +1208,8 @@
    "symbol": "PFLS.TO",
    "type": "etf",
    "sources": [
-    "pinned"
+    "pinned",
+    "theme"
    ],
    "name": ""
   },
@@ -1207,15 +1217,8 @@
    "symbol": "PFMN.TO",
    "type": "etf",
    "sources": [
-    "pinned"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "PHG",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
+    "pinned",
+    "theme"
    ],
    "name": ""
   },
@@ -1304,14 +1307,6 @@
    "type": "etf",
    "sources": [
     "pinned"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "RRR",
-   "type": "stock",
-   "sources": [
-    "short-list"
    ],
    "name": ""
   },
@@ -1467,14 +1462,6 @@
     "theme"
    ],
    "name": "TD Active Global Infrastructure Equity ETF"
-  },
-  {
-   "symbol": "TOT.TO",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
   },
   {
    "symbol": "TPE.TO",
@@ -1662,6 +1649,14 @@
    "name": ""
   },
   {
+   "symbol": "WB",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "WCBR",
    "type": "etf",
    "sources": [
@@ -1675,6 +1670,14 @@
    "type": "etf",
    "sources": [
     "theme"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "WTE.TO",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -1834,14 +1837,6 @@
    "name": "iShares Core Equity ETF Portfolio"
   },
   {
-   "symbol": "XERS",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "XEXP.TO",
    "type": "etf",
    "sources": [
@@ -1864,14 +1859,6 @@
     "pinned"
    ],
    "name": "iShares Core Growth ETF Portfolio"
-  },
-  {
-   "symbol": "XHC.TO",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": "iShares Global Healthcare Index ETF (CAD-Hedged)"
   },
   {
    "symbol": "XHU.TO",
@@ -2051,14 +2038,6 @@
    "name": "BMO Equal Weight Banks Index ETF"
   },
   {
-   "symbol": "ZEO.TO",
-   "type": "etf",
-   "sources": [
-    "theme"
-   ],
-   "name": "BMO Equal Weight Oil & Gas Index ETF"
-  },
-  {
    "symbol": "ZGHC.NE",
    "type": "etf",
    "sources": [
@@ -2185,13 +2164,6 @@
    ]
   },
   {
-   "symbol": "EIRL",
-   "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
-   "sources": [
-    "country"
-   ]
-  },
-  {
    "symbol": "GXPE",
    "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
    "sources": [
@@ -2283,6 +2255,13 @@
    ]
   },
   {
+   "symbol": "INTC",
+   "reason": "stock cap 35 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
    "symbol": "TER",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
@@ -2311,13 +2290,6 @@
    ]
   },
   {
-   "symbol": "CIEN",
-   "reason": "stock cap 35 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
    "symbol": "WDC",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
@@ -2325,7 +2297,7 @@
    ]
   },
   {
-   "symbol": "MU",
+   "symbol": "CIEN",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2333,6 +2305,13 @@
   },
   {
    "symbol": "KLAC",
+   "reason": "stock cap 35 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "MU",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2367,7 +2346,14 @@
    ]
   },
   {
-   "symbol": "KEYS",
+   "symbol": "HPE",
+   "reason": "stock cap 35 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "MNST",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2382,12 +2368,12 @@
   "short-list: 36",
   "country: 5",
   "country: 10",
-  "theme: 13",
+  "theme: 14",
   "spmo: 50",
   "top20-etf: 20",
   "top20-etf: 20",
   "pinned: 104",
-  "stock cap 35: kept 35, trimmed 13",
+  "stock cap 35: kept 35, trimmed 15",
   "holder-etf: 0"
  ]
 }
