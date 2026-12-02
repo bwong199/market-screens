@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-01 13:38",
+ "generated": "2026-12-01 20:25",
  "fear_greed": 35.0,
  "stock_cap": 35,
- "count": 262,
- "stocks": 72,
- "etfs": 190,
+ "count": 265,
+ "stocks": 73,
+ "etfs": 192,
  "by_source": {
   "country": 13,
   "pinned": 104,
-  "short-list": 37,
+  "short-list": 38,
   "spmo": 32,
-  "theme": 14,
+  "theme": 16,
   "top20-etf": 40,
-  "trending-etf": 4,
+  "trending-etf": 5,
   "trending-stock": 10,
   "ytd50": 36
  },
@@ -156,6 +156,14 @@
    "name": ""
   },
   {
+   "symbol": "BMO.TO",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "BNY",
    "type": "stock",
    "sources": [
@@ -211,14 +219,6 @@
    "type": "etf",
    "sources": [
     "pinned"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "CASY",
-   "type": "stock",
-   "sources": [
-    "spmo"
    ],
    "name": ""
   },
@@ -1028,6 +1028,14 @@
    "name": ""
   },
   {
+   "symbol": "KEYS",
+   "type": "stock",
+   "sources": [
+    "spmo"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "KMLM",
    "type": "etf",
    "sources": [
@@ -1144,6 +1152,7 @@
    "symbol": "NNRG.TO",
    "type": "etf",
    "sources": [
+    "theme",
     "ytd50"
    ],
    "name": "Ninepoint Energy Fund"
@@ -1261,6 +1270,14 @@
     "top20-etf"
    ],
    "name": ""
+  },
+  {
+   "symbol": "PPLN.TO",
+   "type": "etf",
+   "sources": [
+    "trending-etf"
+   ],
+   "name": "Global X Equal Weight Canadian Pipelines Index ETF"
   },
   {
    "symbol": "PSCH",
@@ -2126,6 +2143,14 @@
    "name": "BMO Equal Weight Utilities Index ETF"
   },
   {
+   "symbol": "ZWEN.TO",
+   "type": "etf",
+   "sources": [
+    "theme"
+   ],
+   "name": "BMO Covered Call Energy ETF"
+  },
+  {
    "symbol": "ZWT.TO",
    "type": "etf",
    "sources": [
@@ -2256,13 +2281,6 @@
    ]
   },
   {
-   "symbol": "TECK-B.TO",
-   "reason": "pending acquisition",
-   "sources": [
-    "short-list"
-   ]
-  },
-  {
    "symbol": "LITE",
    "reason": "pending acquisition",
    "sources": [
@@ -2298,7 +2316,7 @@
    ]
   },
   {
-   "symbol": "WDC",
+   "symbol": "CIEN",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2312,14 +2330,7 @@
    ]
   },
   {
-   "symbol": "CIEN",
-   "reason": "stock cap 35 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "MU",
+   "symbol": "WDC",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2333,6 +2344,13 @@
    ]
   },
   {
+   "symbol": "MU",
+   "reason": "stock cap 35 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
    "symbol": "GOOG",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
@@ -2340,14 +2358,14 @@
    ]
   },
   {
-   "symbol": "DELL",
+   "symbol": "GOOGL",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
-   "symbol": "GOOGL",
+   "symbol": "DELL",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2382,7 +2400,7 @@
    ]
   },
   {
-   "symbol": "KEYS",
+   "symbol": "CASY",
    "reason": "stock cap 35 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2392,12 +2410,12 @@
  "notes": [
   "fear_greed=35.0 stock_cap=35",
   "trending-stock: 10",
-  "trending-etf: 4",
+  "trending-etf: 5",
   "ytd50: 49",
   "short-list: 39",
   "country: 5",
   "country: 10",
-  "theme: 14",
+  "theme: 16",
   "spmo: 50",
   "top20-etf: 20",
   "top20-etf: 20",
