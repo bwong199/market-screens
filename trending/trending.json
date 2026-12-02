@@ -387,8 +387,8 @@
      "medpct": 1.45,
      "rank": 14,
      "on_watchlist": true,
-     "hv9": null,
-     "avgvol": null
+     "hv9": 21.6,
+     "avgvol": 59774
     },
     {
      "symbol": "USDU",
@@ -1089,8 +1089,8 @@
      "medpct": 2.39,
      "rank": 41,
      "on_watchlist": true,
-     "hv9": null,
-     "avgvol": null
+     "hv9": 13.8,
+     "avgvol": 5907399
     },
     {
      "symbol": "MSSS",
@@ -1899,7 +1899,7 @@
      "rank": 5,
      "on_watchlist": true,
      "hv9": 15.2,
-     "avgvol": 43453
+     "avgvol": 43323
     },
     {
      "symbol": "ZLU.TO",
@@ -2913,7 +2913,7 @@
      "rank": 44,
      "on_watchlist": true,
      "hv9": 13.5,
-     "avgvol": 76354
+     "avgvol": 76344
     },
     {
      "symbol": "GIGD.TO",
@@ -3410,8 +3410,8 @@
      "price": 86.99,
      "chg": 10.0,
      "indices": "RUT(1971):13,4/11",
-     "hv9": null,
-     "avgvol": null
+     "hv9": 72.7,
+     "avgvol": 977357
     },
     {
      "rank": 8,
@@ -3905,8 +3905,8 @@
      "price": 362.86,
      "chg": 5.2,
      "indices": "SP500(502):11,4/11 \u00b7 RMC(817):41,3/11",
-     "hv9": null,
-     "avgvol": null
+     "hv9": 57.2,
+     "avgvol": 761172
     },
     {
      "rank": 41,
@@ -4025,8 +4025,8 @@
      "price": 4.42,
      "chg": -0.7,
      "indices": "RUT(1971):52,1/11",
-     "hv9": null,
-     "avgvol": null
+     "hv9": 40.3,
+     "avgvol": 6085915
     },
     {
      "rank": 49,
@@ -4293,7 +4293,7 @@
      "chg": 2.4,
      "indices": "XCS(231):4,8/11",
      "hv9": 33.1,
-     "avgvol": 75133
+     "avgvol": 75093
     },
     {
      "rank": 5,
@@ -4308,7 +4308,7 @@
      "chg": 2.8,
      "indices": "TSXV(141):3,10/11",
      "hv9": 112.1,
-     "avgvol": 175199
+     "avgvol": 175190
     },
     {
      "rank": 6,
@@ -4337,8 +4337,8 @@
      "price": 48.9,
      "chg": 4.2,
      "indices": "XCS(231):7,10/11",
-     "hv9": null,
-     "avgvol": null
+     "hv9": 50.1,
+     "avgvol": 60725
     },
     {
      "rank": 8,
@@ -4352,8 +4352,8 @@
      "price": 32.03,
      "chg": -1.0,
      "indices": "TSX(217):7,5/11 \u00b7 XCS(231):11,6/11",
-     "hv9": null,
-     "avgvol": null
+     "hv9": 29.8,
+     "avgvol": 203130
     },
     {
      "rank": 9,
@@ -4428,7 +4428,7 @@
      "chg": 0.2,
      "indices": "TSX60(61):3,9/11 \u00b7 TSX(217):13,6/11",
      "hv9": 12.8,
-     "avgvol": 213056
+     "avgvol": 213018
     },
     {
      "rank": 14,
@@ -4488,7 +4488,7 @@
      "chg": 4.0,
      "indices": "TSX(217):13,5/11 \u00b7 XCS(231):17,5/11",
      "hv9": 45.6,
-     "avgvol": 741486
+     "avgvol": 739956
     },
     {
      "rank": 18,
@@ -4502,8 +4502,8 @@
      "price": 34.93,
      "chg": 2.7,
      "indices": "XCS(231):14,8/11",
-     "hv9": null,
-     "avgvol": null
+     "hv9": 51.1,
+     "avgvol": 22920
     },
     {
      "rank": 19,
@@ -4578,7 +4578,7 @@
      "chg": 3.6,
      "indices": "TSX(217):15,7/11",
      "hv9": 32.7,
-     "avgvol": 685119
+     "avgvol": 684259
     },
     {
      "rank": 24,
@@ -4593,7 +4593,7 @@
      "chg": 2.4,
      "indices": "XCS(231):16,7/11",
      "hv9": 82.0,
-     "avgvol": 153524
+     "avgvol": 153194
     },
     {
      "rank": 25,
@@ -4622,8 +4622,8 @@
      "price": 3.87,
      "chg": 2.1,
      "indices": "TSXV(141):11,5/11",
-     "hv9": null,
-     "avgvol": null
+     "hv9": 79.3,
+     "avgvol": 34440
     },
     {
      "rank": 27,
@@ -4683,7 +4683,7 @@
      "chg": 1.7,
      "indices": "XCS(231):20,7/11 \u00b7 TSX(217):22,6/11",
      "hv9": 59.3,
-     "avgvol": 347264
+     "avgvol": 346924
     },
     {
      "rank": 31,
@@ -4788,7 +4788,7 @@
      "chg": 0.1,
      "indices": "XCS(231):24,1/11",
      "hv9": 30.6,
-     "avgvol": 385976
+     "avgvol": 385626
     },
     {
      "rank": 38,
@@ -4803,7 +4803,7 @@
      "chg": 0.9,
      "indices": "TSX(217):23,5/11",
      "hv9": 24.4,
-     "avgvol": 1273141
+     "avgvol": 1273138
     },
     {
      "rank": 39,
@@ -4893,7 +4893,7 @@
      "chg": -0.5,
      "indices": "TSX60(61):12,7/11 \u00b7 TSX(217):26,0/11",
      "hv9": 20.4,
-     "avgvol": 551238
+     "avgvol": 550758
     },
     {
      "rank": 45,
@@ -4908,7 +4908,7 @@
      "chg": 0.3,
      "indices": "TSX(217):26,2/11",
      "hv9": 22.6,
-     "avgvol": 1442894
+     "avgvol": 1441954
     },
     {
      "rank": 46,
@@ -4952,8 +4952,8 @@
      "price": 18.76,
      "chg": 0.3,
      "indices": "XCS(231):29,3/11 \u00b7 TSX(217):39,2/11",
-     "hv9": null,
-     "avgvol": null
+     "hv9": 12.3,
+     "avgvol": 209504
     },
     {
      "rank": 49,
@@ -4967,8 +4967,8 @@
      "price": 3.57,
      "chg": 0.8,
      "indices": "TSXV(141):18,3/11",
-     "hv9": null,
-     "avgvol": null
+     "hv9": 82.9,
+     "avgvol": 68092
     },
     {
      "rank": 50,
@@ -6491,8 +6491,8 @@
        "medpct": 42.07,
        "rank": 51,
        "aumf": "$2.61B",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 13.9,
+       "avgvol": 382795
       },
       {
        "symbol": "HFMF",
@@ -6595,8 +6595,8 @@
        "medpct": 51.11,
        "rank": 55,
        "aumf": "$301M",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 13.4,
+       "avgvol": 12526
       },
       {
        "symbol": "PRN",
@@ -7999,8 +7999,8 @@
        "medpct": 81.5,
        "rank": 109,
        "aumf": "$14M",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 28.6,
+       "avgvol": 1653
       },
       {
        "symbol": "IFV",
@@ -8129,8 +8129,8 @@
        "medpct": 82.24,
        "rank": 114,
        "aumf": "$16M",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 22.0,
+       "avgvol": 4708
       },
       {
        "symbol": "SVOL",
@@ -8181,8 +8181,8 @@
        "medpct": 90.51,
        "rank": 116,
        "aumf": "$51M",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 30.5,
+       "avgvol": 39638
       },
       {
        "symbol": "ZVOL",
@@ -9422,7 +9422,7 @@
        "rank": 14,
        "aumf": "C$2.13B",
        "hv9": 22.3,
-       "avgvol": 140218
+       "avgvol": 140148
       },
       {
        "symbol": "XEG.TO",
@@ -9629,8 +9629,8 @@
        "medpct": 51.09,
        "rank": 22,
        "aumf": "C$1.06B",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 11.3,
+       "avgvol": 351104
       },
       {
        "symbol": "XINC.TO",
@@ -10895,8 +10895,8 @@
        "medpct": 17.55,
        "rank": 16,
        "aumf": "C$2.33B",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 17.1,
+       "avgvol": 40038
       },
       {
        "symbol": "FCIV.TO",
@@ -11494,7 +11494,7 @@
        "rank": 39,
        "aumf": "C$2.13B",
        "hv9": 22.3,
-       "avgvol": 140218
+       "avgvol": 140148
       },
       {
        "symbol": "XEG.TO",
@@ -11831,8 +11831,8 @@
        "medpct": 51.09,
        "rank": 52,
        "aumf": "C$1.06B",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 11.3,
+       "avgvol": 351104
       },
       {
        "symbol": "CDAY.NE",
@@ -12013,8 +12013,8 @@
        "medpct": 45.81,
        "rank": 59,
        "aumf": "C$4.71B",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 36.2,
+       "avgvol": 41905
       },
       {
        "symbol": "VSP.TO",
@@ -12195,8 +12195,8 @@
        "medpct": 51.55,
        "rank": 66,
        "aumf": "C$4.97B",
-       "hv9": null,
-       "avgvol": null
+       "hv9": 59.2,
+       "avgvol": 141229
       },
       {
        "symbol": "HDIV.TO",
@@ -13591,7 +13591,7 @@
        "name": "WSP Global Inc.",
        "rank": 2,
        "hv9": 34.3,
-       "avgvol": 534584
+       "avgvol": 534551
       },
       {
        "symbol": "ENB.TO",
@@ -13666,7 +13666,7 @@
        "name": "WSP Global Inc.",
        "rank": 4,
        "hv9": 34.3,
-       "avgvol": 534584
+       "avgvol": 534551
       },
       {
        "symbol": "ENB.TO",
@@ -13692,7 +13692,7 @@
        "name": "Brookfield Business Corporation",
        "rank": 6,
        "hv9": 14.6,
-       "avgvol": 101474
+       "avgvol": 101004
       },
       {
        "symbol": "DOO.TO",
@@ -13717,8 +13717,8 @@
        "vs_high": 15.36,
        "name": "RB Global, Inc.",
        "rank": 8,
-       "hv9": null,
-       "avgvol": null
+       "hv9": 24.7,
+       "avgvol": 325900
       },
       {
        "symbol": "LSPD.TO",
@@ -13731,7 +13731,7 @@
        "name": "Lightspeed Commerce Inc.",
        "rank": 9,
        "hv9": 28.2,
-       "avgvol": 488897
+       "avgvol": 488850
       },
       {
        "symbol": "EMP-A.TO",
@@ -13757,7 +13757,7 @@
        "name": "Richelieu Hardware Ltd.",
        "rank": 11,
        "hv9": 23.6,
-       "avgvol": 83155
+       "avgvol": 83015
       },
       {
        "symbol": "SIA.TO",
@@ -13770,7 +13770,7 @@
        "name": "Sienna Senior Living Inc.",
        "rank": 12,
        "hv9": 17.9,
-       "avgvol": 523226
+       "avgvol": 522946
       },
       {
        "symbol": "AQN.TO",
@@ -13783,7 +13783,7 @@
        "name": "Algonquin Power & Utilities Corp.",
        "rank": 13,
        "hv9": 13.0,
-       "avgvol": 2999798
+       "avgvol": 2986078
       }
      ]
     },
@@ -14111,8 +14111,8 @@
        "vs_high": 11.08,
        "name": "Ferrovial N.V.",
        "rank": 13,
-       "hv9": null,
-       "avgvol": null
+       "hv9": 36.6,
+       "avgvol": 3347396
       }
      ]
     }
@@ -14238,8 +14238,8 @@
        "high_ref": 15.65,
        "vs_high": 1.95,
        "rank": 3,
-       "hv9": null,
-       "avgvol": null
+       "hv9": 11.3,
+       "avgvol": 351104
       },
       {
        "symbol": "MREL.TO",
@@ -14253,8 +14253,8 @@
        "high_ref": 12.89,
        "vs_high": 0.93,
        "rank": 4,
-       "hv9": null,
-       "avgvol": null
+       "hv9": 12.3,
+       "avgvol": 11754
       }
      ]
     }
@@ -14751,8 +14751,8 @@
        "high_ref": 15.65,
        "vs_high": 1.95,
        "rank": 1,
-       "hv9": null,
-       "avgvol": null
+       "hv9": 11.3,
+       "avgvol": 351104
       }
      ]
     }
@@ -14974,6 +14974,427 @@
     ]
    },
    "foot": "Yahoo Finance daily prices as of 2026-12-02 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
+  },
+  {
+   "name": "S&P Sector",
+   "rows": [],
+   "sections": [
+    {
+     "title": "SPDR Select Sector (cap-weighted)",
+     "currency": "USD",
+     "universe": 11,
+     "rows": [
+      {
+       "symbol": "XLE",
+       "sector": "Energy",
+       "name": "Select Sector SPDR Energy ETF",
+       "price": 63.64,
+       "chg": 0.87,
+       "mom": 41.53,
+       "p_252": 44.39,
+       "p_21": 67.25,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 1,
+       "hv9": 14.7,
+       "avgvol": 32348870
+      },
+      {
+       "symbol": "XLB",
+       "sector": "Materials",
+       "name": "Select Sector SPDR Materials ETF",
+       "price": 51.56,
+       "chg": -0.27,
+       "mom": 20.33,
+       "p_252": 43.8,
+       "p_21": 53.67,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 2,
+       "hv9": 29.2,
+       "avgvol": 12039360
+      },
+      {
+       "symbol": "XLK",
+       "sector": "Technology",
+       "name": "Select Sector SPDR Technology ETF",
+       "price": 164.07,
+       "chg": -0.89,
+       "mom": 20.14,
+       "p_252": 142.44,
+       "p_21": 174.22,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 3,
+       "hv9": 71.2,
+       "avgvol": 17897775
+      },
+      {
+       "symbol": "XLV",
+       "sector": "Health Care",
+       "name": "Select Sector SPDR Health Care ETF",
+       "price": 183.84,
+       "chg": 1.69,
+       "mom": 18.95,
+       "p_252": 152.74,
+       "p_21": 184.6,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 4,
+       "hv9": 24.7,
+       "avgvol": 14261994
+      },
+      {
+       "symbol": "XLP",
+       "sector": "Consumer Staples",
+       "name": "Select Sector SPDR Consumer Staples ETF",
+       "price": 91.67,
+       "chg": 1.27,
+       "mom": 16.3,
+       "p_252": 77.17,
+       "p_21": 90.83,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 5,
+       "hv9": 18.1,
+       "avgvol": 22902380
+      },
+      {
+       "symbol": "XLI",
+       "sector": "Industrials",
+       "name": "Select Sector SPDR Industrials ETF",
+       "price": 170.88,
+       "chg": 0.51,
+       "mom": 12.53,
+       "p_252": 149.73,
+       "p_21": 169.71,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 6,
+       "hv9": 33.1,
+       "avgvol": 9453271
+      },
+      {
+       "symbol": "XLF",
+       "sector": "Financials",
+       "name": "Select Sector SPDR Financials ETF",
+       "price": 57.21,
+       "chg": 0.65,
+       "mom": 10.03,
+       "p_252": 52.07,
+       "p_21": 57.56,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 7,
+       "hv9": 19.8,
+       "avgvol": 42907434
+      },
+      {
+       "symbol": "XLRE",
+       "sector": "Real Estate",
+       "name": "Select Sector SPDR Real Estate ETF",
+       "price": 43.79,
+       "chg": 0.53,
+       "mom": 9.49,
+       "p_252": 39.69,
+       "p_21": 43.64,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 8,
+       "hv9": 17.1,
+       "avgvol": 8248633
+      },
+      {
+       "symbol": "XLU",
+       "sector": "Utilities",
+       "name": "Select Sector SPDR Utilities ETF",
+       "price": 44.5,
+       "chg": 1.39,
+       "mom": 1.48,
+       "p_252": 43.03,
+       "p_21": 43.67,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 9,
+       "hv9": 14.5,
+       "avgvol": 23332764
+      },
+      {
+       "symbol": "XLY",
+       "sector": "Consumer Discretionary",
+       "name": "Select Sector SPDR Consumer Discretionary ETF",
+       "price": 121.36,
+       "chg": -0.04,
+       "mom": 0.7,
+       "p_252": 117.34,
+       "p_21": 118.16,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 10,
+       "hv9": 34.4,
+       "avgvol": 9029271
+      },
+      {
+       "symbol": "XLC",
+       "sector": "Communication Services",
+       "name": "Select Sector SPDR Communication Services ETF",
+       "price": 110.57,
+       "chg": -0.29,
+       "mom": -12.36,
+       "p_252": 113.45,
+       "p_21": 100.26,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 11,
+       "hv9": 33.1,
+       "avgvol": 6652143
+      }
+     ]
+    },
+    {
+     "title": "Invesco S&P 500 Equal Weight sectors",
+     "currency": "USD",
+     "universe": 11,
+     "rows": [
+      {
+       "symbol": "RSPG",
+       "sector": "Energy",
+       "name": "Invesco S&P 500 Equal Weight Energy ETF",
+       "price": 110.55,
+       "chg": 0.76,
+       "mom": 36.24,
+       "p_252": 80.79,
+       "p_21": 116.07,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 1,
+       "hv9": 19.4,
+       "avgvol": 73161
+      },
+      {
+       "symbol": "RSPT",
+       "sector": "Technology",
+       "name": "Invesco S&P 500 Equal Weight Technology ETF",
+       "price": 59.35,
+       "chg": -0.67,
+       "mom": 32.02,
+       "p_252": 44.64,
+       "p_21": 61.49,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 2,
+       "hv9": 60.2,
+       "avgvol": 1232064
+      },
+      {
+       "symbol": "RSPH",
+       "sector": "Health Care",
+       "name": "Invesco S&P 500 Equal Weight Health Care ETF",
+       "price": 40.24,
+       "chg": 1.36,
+       "mom": 23.07,
+       "p_252": 31.68,
+       "p_21": 39.9,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 3,
+       "hv9": 24.0,
+       "avgvol": 1046359
+      },
+      {
+       "symbol": "RSPM",
+       "sector": "Materials",
+       "name": "Invesco S&P 500 Equal Weight Materials ETF",
+       "price": 39.22,
+       "chg": -0.36,
+       "mom": 22.18,
+       "p_252": 32.87,
+       "p_21": 41.03,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 4,
+       "hv9": 28.7,
+       "avgvol": 16462
+      },
+      {
+       "symbol": "RSPF",
+       "sector": "Financials",
+       "name": "Invesco S&P 500 Equal Weight Financials ETF",
+       "price": 83.51,
+       "chg": 0.81,
+       "mom": 11.68,
+       "p_252": 74.65,
+       "p_21": 83.9,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 5,
+       "hv9": 20.4,
+       "avgvol": 66624
+      },
+      {
+       "symbol": "RSPN",
+       "sector": "Industrials",
+       "name": "Invesco S&P 500 Equal Weight Industrials ETF",
+       "price": 62.37,
+       "chg": 0.5,
+       "mom": 11.55,
+       "p_252": 54.99,
+       "p_21": 61.72,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 6,
+       "hv9": 26.8,
+       "avgvol": 444439
+      },
+      {
+       "symbol": "RSPS",
+       "sector": "Consumer Staples",
+       "name": "Invesco S&P 500 Equal Weight Consumer Staples ETF",
+       "price": 32.46,
+       "chg": 1.31,
+       "mom": 10.48,
+       "p_252": 28.79,
+       "p_21": 31.97,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 7,
+       "hv9": 18.2,
+       "avgvol": 661575
+      },
+      {
+       "symbol": "RSPR",
+       "sector": "Real Estate",
+       "name": "Invesco S&P 500 Equal Weight Real Estate ETF",
+       "price": 35.63,
+       "chg": 0.63,
+       "mom": 7.53,
+       "p_252": 32.86,
+       "p_21": 35.43,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 8,
+       "hv9": 19.4,
+       "avgvol": 23008
+      },
+      {
+       "symbol": "RSPU",
+       "sector": "Utilities",
+       "name": "Invesco S&P 500 Equal Weight Utilities ETF",
+       "price": 78.99,
+       "chg": 1.17,
+       "mom": 3.47,
+       "p_252": 75.02,
+       "p_21": 77.67,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 9,
+       "hv9": 13.5,
+       "avgvol": 74199
+      },
+      {
+       "symbol": "RSPD",
+       "sector": "Consumer Discretionary",
+       "name": "Invesco S&P 500 Equal Weight Consumer Discretionary ETF",
+       "price": 56.91,
+       "chg": -0.33,
+       "mom": 1.69,
+       "p_252": 56.08,
+       "p_21": 57.04,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 10,
+       "hv9": 28.6,
+       "avgvol": 289569
+      },
+      {
+       "symbol": "RSPC",
+       "sector": "Communication Services",
+       "name": "Invesco S&P 500 Equal Weight Communication Services ETF",
+       "price": 37.13,
+       "chg": 0.2,
+       "mom": -11.43,
+       "p_252": 38.31,
+       "p_21": 34.17,
+       "from": "2025-12-01",
+       "to": "2026-11-02",
+       "rank": 11,
+       "hv9": 30.0,
+       "avgvol": 13987
+      }
+     ]
+    }
+   ],
+   "count": 22,
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "symbol",
+     "t": "Symbol",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "sector",
+     "t": "Sector",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "name",
+     "t": "Fund",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "price",
+     "t": "Close (USD)",
+     "type": "price"
+    },
+    {
+     "k": "chg",
+     "t": "% chg",
+     "type": "pct2"
+    },
+    {
+     "k": "hv9",
+     "t": "HV 9D",
+     "type": "plain"
+    },
+    {
+     "k": "mom",
+     "t": "12-1 momentum (log %)",
+     "type": "pct"
+    },
+    {
+     "k": "p_252",
+     "t": "Close 252D ago",
+     "type": "price"
+    },
+    {
+     "k": "p_21",
+     "t": "Close 21D ago",
+     "type": "price"
+    }
+   ],
+   "defaultSort": "mom",
+   "defaultDir": -1,
+   "sub": "The 11 S&P 500 sector ETFs in two versions, SPDR Select Sector (cap-weighted) and Invesco S&P 500 Equal Weight, each ranked by 12-1 momentum: the log return from 252 trading days ago to 21 trading days ago (twelve months, skipping the latest month).",
+   "method": {
+    "title": "How the ranking works",
+    "logic": [
+     "Momentum = ln(P21 / P252) x 100, where P252 is the close 252 trading days before the latest bar and P21 the close 21 trading days before it. The latest month is skipped on purpose, to avoid the short-term reversal in recent returns. Highest momentum ranks first.",
+     "Prices are Yahoo dividend-adjusted closes (total return). Each list is ranked on its own; the sector column lines up the two versions. SPDR: XLK XLF XLV XLE XLI XLU XLY XLC XLP XLRE XLB. Invesco equal weight: RSPT RSPF RSPH RSPG RSPN RSPU RSPD RSPC RSPS RSPR RSPM."
+    ]
+   },
+   "foot": "Yahoo Finance daily prices as of 2026-12-02 (dividend-adjusted for the momentum; the latest bar may be intraday). Not imported to any watchlist."
   }
  ],
  "title": "Trending"
