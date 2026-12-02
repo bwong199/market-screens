@@ -7,11 +7,11 @@
  "meta": [
   [
    "ETFs as of",
-   "2026-12-01"
+   "2026-12-02"
   ],
   [
    "Stocks as of",
-   "2026-12-01"
+   "2026-12-02"
   ],
   [
    "Names",
@@ -71,7 +71,7 @@
      "idx1m": 7.89,
      "ma10": 0.37,
      "ma5": 1.11,
-     "medrank": 3077,
+     "medrank": 3102,
      "medpct": 100.0,
      "rank": 2,
      "on_watchlist": false,
@@ -98,7 +98,7 @@
      "ma10": 1.17,
      "ma5": 1.2,
      "medrank": 24,
-     "medpct": 0.78,
+     "medpct": 0.77,
      "rank": 3,
      "on_watchlist": true,
      "hv9": 47.9,
@@ -124,7 +124,7 @@
      "ma10": 0.37,
      "ma5": 0.69,
      "medrank": 15,
-     "medpct": 0.49,
+     "medpct": 0.48,
      "rank": 4,
      "on_watchlist": true,
      "hv9": 34.5,
@@ -176,7 +176,7 @@
      "ma10": 0.17,
      "ma5": 0.47,
      "medrank": 39,
-     "medpct": 1.27,
+     "medpct": 1.26,
      "rank": 6,
      "on_watchlist": true,
      "hv9": 22.6,
@@ -227,7 +227,7 @@
      "idx1m": 4.21,
      "ma10": 0.11,
      "ma5": 0.58,
-     "medrank": 3077,
+     "medrank": 3102,
      "medpct": 100.0,
      "rank": 8,
      "on_watchlist": true,
@@ -254,7 +254,7 @@
      "ma10": 0.55,
      "ma5": 0.99,
      "medrank": 58,
-     "medpct": 1.88,
+     "medpct": 1.87,
      "rank": 9,
      "on_watchlist": true,
      "hv9": 39.0,
@@ -280,7 +280,7 @@
      "ma10": 0.15,
      "ma5": 0.41,
      "medrank": 52,
-     "medpct": 1.69,
+     "medpct": 1.68,
      "rank": 10,
      "on_watchlist": true,
      "hv9": 21.5,
@@ -332,7 +332,7 @@
      "ma10": 0.57,
      "ma5": 1.06,
      "medrank": 62,
-     "medpct": 2.01,
+     "medpct": 2.0,
      "rank": 12,
      "on_watchlist": true,
      "hv9": 37.3,
@@ -384,7 +384,7 @@
      "ma10": 1.3,
      "ma5": 1.24,
      "medrank": 33,
-     "medpct": 1.07,
+     "medpct": 1.06,
      "rank": 14,
      "on_watchlist": true,
      "hv9": 59.8,
@@ -410,11 +410,11 @@
      "ma10": 0.02,
      "ma5": 0.02,
      "medrank": 86,
-     "medpct": 2.79,
+     "medpct": 2.77,
      "rank": 15,
      "on_watchlist": false,
      "hv9": 1.0,
-     "avgvol": 237578
+     "avgvol": 237580
     },
     {
      "symbol": "NDIA",
@@ -436,7 +436,7 @@
      "ma10": 0.21,
      "ma5": 0.36,
      "medrank": 76,
-     "medpct": 2.47,
+     "medpct": 2.45,
      "rank": 16,
      "on_watchlist": true,
      "hv9": 15.2,
@@ -462,7 +462,7 @@
      "ma10": 0.27,
      "ma5": 0.31,
      "medrank": 88,
-     "medpct": 2.86,
+     "medpct": 2.84,
      "rank": 17,
      "on_watchlist": true,
      "hv9": 18.9,
@@ -488,7 +488,7 @@
      "ma10": 0.29,
      "ma5": 0.55,
      "medrank": 78,
-     "medpct": 2.53,
+     "medpct": 2.51,
      "rank": 18,
      "on_watchlist": false,
      "hv9": 16.2,
@@ -513,8 +513,8 @@
      "idx1m": 1.42,
      "ma10": 0.34,
      "ma5": 0.71,
-     "medrank": 80,
-     "medpct": 2.6,
+     "medrank": 81,
+     "medpct": 2.61,
      "rank": 19,
      "on_watchlist": true,
      "hv9": 32.8,
@@ -539,7 +539,7 @@
      "idx1m": 6.04,
      "ma10": -0.02,
      "ma5": 0.63,
-     "medrank": 3077,
+     "medrank": 3102,
      "medpct": 100.0,
      "rank": 20,
      "on_watchlist": false,
@@ -566,7 +566,7 @@
      "ma10": -0.05,
      "ma5": 0.3,
      "medrank": 65,
-     "medpct": 2.11,
+     "medpct": 2.1,
      "rank": 21,
      "on_watchlist": true,
      "hv9": 15.0,
@@ -591,8 +591,8 @@
      "idx1m": 8.22,
      "ma10": -0.22,
      "ma5": 1.08,
-     "medrank": 90,
-     "medpct": 2.92,
+     "medrank": 91,
+     "medpct": 2.93,
      "rank": 22,
      "on_watchlist": false,
      "hv9": null,
@@ -618,7 +618,7 @@
      "ma10": 0.28,
      "ma5": 0.36,
      "medrank": 109,
-     "medpct": 3.54,
+     "medpct": 3.51,
      "rank": 23,
      "on_watchlist": true,
      "hv9": 20.0,
@@ -644,7 +644,7 @@
      "ma10": 0.29,
      "ma5": 0.21,
      "medrank": 126,
-     "medpct": 4.09,
+     "medpct": 4.06,
      "rank": 24,
      "on_watchlist": false,
      "hv9": 15.2,
@@ -670,7 +670,7 @@
      "ma10": 0.11,
      "ma5": 0.36,
      "medrank": 19,
-     "medpct": 0.62,
+     "medpct": 0.61,
      "rank": 25,
      "on_watchlist": false,
      "hv9": 17.5,
@@ -722,7 +722,7 @@
      "ma10": 1.11,
      "ma5": 1.14,
      "medrank": 55,
-     "medpct": 1.79,
+     "medpct": 1.77,
      "rank": 27,
      "on_watchlist": true,
      "hv9": 53.1,
@@ -748,7 +748,7 @@
      "ma10": 0.05,
      "ma5": 0.35,
      "medrank": 69,
-     "medpct": 2.24,
+     "medpct": 2.22,
      "rank": 28,
      "on_watchlist": true,
      "hv9": 27.9,
@@ -778,7 +778,7 @@
      "rank": 29,
      "on_watchlist": false,
      "hv9": 0.6,
-     "avgvol": 27276
+     "avgvol": 27280
     },
     {
      "symbol": "MEDI",
@@ -800,7 +800,7 @@
      "ma10": 0.09,
      "ma5": 0.54,
      "medrank": 93,
-     "medpct": 3.02,
+     "medpct": 3.0,
      "rank": 30,
      "on_watchlist": true,
      "hv9": 34.0,
@@ -826,7 +826,7 @@
      "ma10": -0.07,
      "ma5": 0.29,
      "medrank": 65,
-     "medpct": 2.11,
+     "medpct": 2.1,
      "rank": 31,
      "on_watchlist": true,
      "hv9": 15.0,
@@ -878,11 +878,11 @@
      "ma10": 0.67,
      "ma5": 0.07,
      "medrank": 64,
-     "medpct": 2.08,
+     "medpct": 2.06,
      "rank": 33,
      "on_watchlist": true,
      "hv9": 59.8,
-     "avgvol": 16979
+     "avgvol": 16980
     },
     {
      "symbol": "AGNG",
@@ -904,7 +904,7 @@
      "ma10": -0.05,
      "ma5": 0.38,
      "medrank": 56,
-     "medpct": 1.82,
+     "medpct": 1.81,
      "rank": 34,
      "on_watchlist": true,
      "hv9": 21.1,
@@ -929,8 +929,8 @@
      "idx1m": 13.06,
      "ma10": 0.28,
      "ma5": 0.36,
-     "medrank": 155,
-     "medpct": 5.04,
+     "medrank": 157,
+     "medpct": 5.06,
      "rank": 35,
      "on_watchlist": true,
      "hv9": 17.7,
@@ -956,7 +956,7 @@
      "ma10": -0.08,
      "ma5": 0.4,
      "medrank": 82,
-     "medpct": 2.66,
+     "medpct": 2.64,
      "rank": 36,
      "on_watchlist": false,
      "hv9": 19.4,
@@ -982,11 +982,11 @@
      "ma10": 0.11,
      "ma5": 0.35,
      "medrank": 31,
-     "medpct": 1.01,
+     "medpct": 1.0,
      "rank": 37,
      "on_watchlist": false,
      "hv9": 18.9,
-     "avgvol": 187228
+     "avgvol": 187230
     },
     {
      "symbol": "PBPH",
@@ -1008,7 +1008,7 @@
      "ma10": -0.14,
      "ma5": 0.31,
      "medrank": 44,
-     "medpct": 1.43,
+     "medpct": 1.42,
      "rank": 38,
      "on_watchlist": true,
      "hv9": 26.4,
@@ -1034,7 +1034,7 @@
      "ma10": -0.03,
      "ma5": 0.17,
      "medrank": 99,
-     "medpct": 3.22,
+     "medpct": 3.19,
      "rank": 39,
      "on_watchlist": true,
      "hv9": 19.1,
@@ -1060,11 +1060,11 @@
      "ma10": 0.03,
      "ma5": 0.1,
      "medrank": 23,
-     "medpct": 0.75,
+     "medpct": 0.74,
      "rank": 40,
      "on_watchlist": false,
      "hv9": 6.4,
-     "avgvol": 22215
+     "avgvol": 22210
     },
     {
      "symbol": "VSDA",
@@ -1086,7 +1086,7 @@
      "ma10": -0.11,
      "ma5": 0.26,
      "medrank": 78,
-     "medpct": 2.53,
+     "medpct": 2.51,
      "rank": 41,
      "on_watchlist": false,
      "hv9": 15.8,
@@ -1112,7 +1112,7 @@
      "ma10": 0.3,
      "ma5": 0.24,
      "medrank": 71,
-     "medpct": 2.31,
+     "medpct": 2.29,
      "rank": 42,
      "on_watchlist": true,
      "hv9": 24.7,
@@ -1138,7 +1138,7 @@
      "ma10": -0.18,
      "ma5": 0.05,
      "medrank": 85,
-     "medpct": 2.76,
+     "medpct": 2.74,
      "rank": 43,
      "on_watchlist": true,
      "hv9": 18.2,
@@ -1164,7 +1164,7 @@
      "ma10": 0.12,
      "ma5": 0.06,
      "medrank": 55,
-     "medpct": 1.79,
+     "medpct": 1.77,
      "rank": 44,
      "on_watchlist": false,
      "hv9": 8.4,
@@ -1189,8 +1189,8 @@
      "idx1m": 4.72,
      "ma10": 0.0,
      "ma5": 0.34,
-     "medrank": 130,
-     "medpct": 4.22,
+     "medrank": 132,
+     "medpct": 4.26,
      "rank": 45,
      "on_watchlist": false,
      "hv9": 14.7,
@@ -1216,7 +1216,7 @@
      "ma10": 0.18,
      "ma5": 0.54,
      "medrank": 160,
-     "medpct": 5.2,
+     "medpct": 5.16,
      "rank": 46,
      "on_watchlist": true,
      "hv9": 30.9,
@@ -1242,11 +1242,11 @@
      "ma10": 0.01,
      "ma5": 0.62,
      "medrank": 64.5,
-     "medpct": 2.1,
+     "medpct": 2.08,
      "rank": 47,
      "on_watchlist": false,
      "hv9": 28.5,
-     "avgvol": 14793
+     "avgvol": 14790
     },
     {
      "symbol": "BENJ",
@@ -1267,12 +1267,12 @@
      "idx1m": 2.68,
      "ma10": 0.02,
      "ma5": 0.03,
-     "medrank": 220,
-     "medpct": 7.15,
+     "medrank": 221,
+     "medpct": 7.12,
      "rank": 48,
      "on_watchlist": false,
      "hv9": 0.5,
-     "avgvol": 20078
+     "avgvol": 20080
     },
     {
      "symbol": "INDY",
@@ -1294,7 +1294,7 @@
      "ma10": 0.29,
      "ma5": 0.34,
      "medrank": 67,
-     "medpct": 2.18,
+     "medpct": 2.16,
      "rank": 49,
      "on_watchlist": true,
      "hv9": 21.2,
@@ -1320,11 +1320,11 @@
      "ma10": 0.02,
      "ma5": 0.11,
      "medrank": 33,
-     "medpct": 1.07,
+     "medpct": 1.06,
      "rank": 50,
      "on_watchlist": false,
      "hv9": 6.7,
-     "avgvol": 10551
+     "avgvol": 10550
     },
     {
      "symbol": "FXY",
@@ -1345,9 +1345,9 @@
      "idx1m": 0.24,
      "ma10": -0.08,
      "ma5": -0.24,
-     "medrank": 2053,
-     "medpct": 66.72,
-     "rank": 1700,
+     "medrank": 2068,
+     "medpct": 66.67,
+     "rank": 1718,
      "on_watchlist": false,
      "hv9": 6.7,
      "avgvol": 205830
@@ -1371,9 +1371,9 @@
      "idx1m": 1.03,
      "ma10": -0.09,
      "ma5": 0.02,
-     "medrank": 1763,
-     "medpct": 57.3,
-     "rank": 1786,
+     "medrank": 1777,
+     "medpct": 57.29,
+     "rank": 1804,
      "on_watchlist": false,
      "hv9": 6.9,
      "avgvol": 8260
@@ -1397,9 +1397,9 @@
      "idx1m": 0.18,
      "ma10": 0.01,
      "ma5": 0.13,
-     "medrank": 2008,
-     "medpct": 65.26,
-     "rank": 1954,
+     "medrank": 2025,
+     "medpct": 65.28,
+     "rank": 1973,
      "on_watchlist": false,
      "hv9": 5.5,
      "avgvol": 21100
@@ -1423,9 +1423,9 @@
      "idx1m": -0.63,
      "ma10": -0.13,
      "ma5": -0.05,
-     "medrank": 2335,
-     "medpct": 75.89,
-     "rank": 2242,
+     "medrank": 2355,
+     "medpct": 75.92,
+     "rank": 2261,
      "on_watchlist": false,
      "hv9": 5.6,
      "avgvol": 32250
@@ -1449,9 +1449,9 @@
      "idx1m": -0.43,
      "ma10": -0.11,
      "ma5": -0.07,
-     "medrank": 2386,
-     "medpct": 77.54,
-     "rank": 2534,
+     "medrank": 2406,
+     "medpct": 77.56,
+     "rank": 2554,
      "on_watchlist": false,
      "hv9": 5.5,
      "avgvol": 89490
@@ -1475,9 +1475,9 @@
      "idx1m": -0.35,
      "ma10": -0.07,
      "ma5": -0.11,
-     "medrank": 2335,
-     "medpct": 75.89,
-     "rank": 2536,
+     "medrank": 2355,
+     "medpct": 75.92,
+     "rank": 2556,
      "on_watchlist": false,
      "hv9": 8.9,
      "avgvol": 127240
@@ -1501,9 +1501,9 @@
      "idx1m": -0.51,
      "ma10": -0.13,
      "ma5": -0.09,
-     "medrank": 2482,
-     "medpct": 80.66,
-     "rank": 2690,
+     "medrank": 2503,
+     "medpct": 80.69,
+     "rank": 2710,
      "on_watchlist": false,
      "hv9": 5.7,
      "avgvol": 72940
@@ -1527,9 +1527,9 @@
      "idx1m": -3.62,
      "ma10": -0.17,
      "ma5": -0.01,
-     "medrank": 2667,
-     "medpct": 86.68,
-     "rank": 2754,
+     "medrank": 2689,
+     "medpct": 86.69,
+     "rank": 2776,
      "on_watchlist": false,
      "hv9": 6.9,
      "avgvol": 10640
@@ -1766,7 +1766,7 @@
     }
    },
    "sub": "The 50 US-listed ETFs scoring highest on the 11-indicator momentum vote table.",
-   "foot": "Universe 4,055 ETFs, as of 2026-12-01. Indicators from Barchart; score is relative to the watchlist distribution. Funds that hold cash-like assets can score high because their trend is steady, so check the category."
+   "foot": "Universe 4,055 ETFs, as of 2026-12-02. Indicators from Barchart; score is relative to the watchlist distribution. Funds that hold cash-like assets can score high because their trend is steady, so check the category."
   },
   {
    "name": "Canada ETFs",
@@ -1791,11 +1791,11 @@
      "ma10": 0.32,
      "ma5": 0.26,
      "medrank": 6,
-     "medpct": 0.94,
+     "medpct": 0.93,
      "rank": 1,
      "on_watchlist": true,
      "hv9": 13.3,
-     "avgvol": 845536
+     "avgvol": 845540
     },
     {
      "symbol": "FGCV.TO",
@@ -1817,11 +1817,11 @@
      "ma10": 0.14,
      "ma5": 0.32,
      "medrank": 6,
-     "medpct": 0.94,
+     "medpct": 0.93,
      "rank": 2,
      "on_watchlist": true,
      "hv9": 13.4,
-     "avgvol": 35627
+     "avgvol": 35630
     },
     {
      "symbol": "ZUT.TO",
@@ -1843,11 +1843,11 @@
      "ma10": 0.33,
      "ma5": 0.5,
      "medrank": 5,
-     "medpct": 0.78,
+     "medpct": 0.77,
      "rank": 3,
      "on_watchlist": true,
      "hv9": 11.5,
-     "avgvol": 53078
+     "avgvol": 53080
     },
     {
      "symbol": "FCLC.NE",
@@ -1869,11 +1869,11 @@
      "ma10": 0.14,
      "ma5": 0.3,
      "medrank": 8,
-     "medpct": 1.25,
+     "medpct": 1.24,
      "rank": 4,
      "on_watchlist": true,
      "hv9": 14.6,
-     "avgvol": 43390
+     "avgvol": 43591
     },
     {
      "symbol": "ZLU.TO",
@@ -1895,11 +1895,11 @@
      "ma10": 0.04,
      "ma5": 0.17,
      "medrank": 14,
-     "medpct": 2.19,
+     "medpct": 2.16,
      "rank": 5,
      "on_watchlist": true,
      "hv9": 10.7,
-     "avgvol": 19187
+     "avgvol": 19190
     },
     {
      "symbol": "TDOC.TO",
@@ -1921,11 +1921,11 @@
      "ma10": -0.05,
      "ma5": -0.14,
      "medrank": 9,
-     "medpct": 1.41,
+     "medpct": 1.39,
      "rank": 6,
      "on_watchlist": true,
      "hv9": 19.0,
-     "avgvol": 19281
+     "avgvol": 19280
     },
     {
      "symbol": "FGEP.TO",
@@ -1947,11 +1947,11 @@
      "ma10": 0.07,
      "ma5": 0.26,
      "medrank": 18,
-     "medpct": 2.81,
+     "medpct": 2.78,
      "rank": 7,
      "on_watchlist": true,
      "hv9": 15.8,
-     "avgvol": 178539
+     "avgvol": 178540
     },
     {
      "symbol": "SMVP-U.TO",
@@ -1973,11 +1973,11 @@
      "ma10": 0.02,
      "ma5": 0.03,
      "medrank": 13,
-     "medpct": 2.03,
+     "medpct": 2.01,
      "rank": 8,
      "on_watchlist": false,
      "hv9": 18.4,
-     "avgvol": 8092
+     "avgvol": 8102
     },
     {
      "symbol": "XHU.TO",
@@ -1999,11 +1999,11 @@
      "ma10": -0.09,
      "ma5": 0.0,
      "medrank": 12,
-     "medpct": 1.88,
+     "medpct": 1.85,
      "rank": 9,
      "on_watchlist": true,
      "hv9": 10.6,
-     "avgvol": 7902
+     "avgvol": 7900
     },
     {
      "symbol": "XMW.TO",
@@ -2025,11 +2025,11 @@
      "ma10": -0.02,
      "ma5": 0.14,
      "medrank": 21,
-     "medpct": 3.28,
+     "medpct": 3.25,
      "rank": 10,
      "on_watchlist": true,
      "hv9": 20.6,
-     "avgvol": 14289
+     "avgvol": 14290
     },
     {
      "symbol": "XDU.TO",
@@ -2051,11 +2051,11 @@
      "ma10": -0.02,
      "ma5": 0.24,
      "medrank": 19,
-     "medpct": 2.97,
+     "medpct": 2.94,
      "rank": 11,
      "on_watchlist": true,
      "hv9": 19.2,
-     "avgvol": 27031
+     "avgvol": 27030
     },
     {
      "symbol": "CQLU.NE",
@@ -2077,10 +2077,10 @@
      "ma10": -0.01,
      "ma5": -0.06,
      "medrank": 27,
-     "medpct": 4.22,
+     "medpct": 4.17,
      "rank": 12,
      "on_watchlist": true,
-     "hv9": 11.2,
+     "hv9": 10.6,
      "avgvol": 1738
     },
     {
@@ -2107,7 +2107,7 @@
      "rank": 13,
      "on_watchlist": true,
      "hv9": 0.5,
-     "avgvol": 8478
+     "avgvol": 8480
     },
     {
      "symbol": "HERO.TO",
@@ -2129,11 +2129,11 @@
      "ma10": 0.2,
      "ma5": 0.82,
      "medrank": 15,
-     "medpct": 2.34,
+     "medpct": 2.32,
      "rank": 14,
      "on_watchlist": false,
      "hv9": 37.5,
-     "avgvol": 5253
+     "avgvol": 5250
     },
     {
      "symbol": "ZGHC.NE",
@@ -2155,10 +2155,10 @@
      "ma10": -0.13,
      "ma5": -0.33,
      "medrank": 22,
-     "medpct": 3.44,
+     "medpct": 3.4,
      "rank": 15,
      "on_watchlist": true,
-     "hv9": 11.6,
+     "hv9": 7.3,
      "avgvol": 7686
     },
     {
@@ -2181,11 +2181,11 @@
      "ma10": 0.14,
      "ma5": 0.45,
      "medrank": 30,
-     "medpct": 4.69,
+     "medpct": 4.64,
      "rank": 16,
      "on_watchlist": true,
      "hv9": 11.0,
-     "avgvol": 13563
+     "avgvol": 13560
     },
     {
      "symbol": "FCGS.NE",
@@ -2207,7 +2207,7 @@
      "ma10": 0.17,
      "ma5": 0.51,
      "medrank": 35,
-     "medpct": 5.47,
+     "medpct": 5.41,
      "rank": 17,
      "on_watchlist": false,
      "hv9": 9.0,
@@ -2233,11 +2233,11 @@
      "ma10": 0.02,
      "ma5": 0.03,
      "medrank": 7,
-     "medpct": 1.09,
+     "medpct": 1.08,
      "rank": 18,
      "on_watchlist": true,
      "hv9": 0.7,
-     "avgvol": 13245
+     "avgvol": 13240
     },
     {
      "symbol": "EQL.TO",
@@ -2259,11 +2259,11 @@
      "ma10": 0.12,
      "ma5": 0.43,
      "medrank": 36,
-     "medpct": 5.62,
+     "medpct": 5.56,
      "rank": 19,
      "on_watchlist": true,
      "hv9": 23.3,
-     "avgvol": 146224
+     "avgvol": 146220
     },
     {
      "symbol": "CYBR.TO",
@@ -2285,11 +2285,11 @@
      "ma10": 1.42,
      "ma5": 1.34,
      "medrank": 23,
-     "medpct": 3.59,
+     "medpct": 3.55,
      "rank": 20,
      "on_watchlist": false,
      "hv9": 45.4,
-     "avgvol": 9242
+     "avgvol": 9240
     },
     {
      "symbol": "FLVU.NE",
@@ -2311,10 +2311,10 @@
      "ma10": -0.05,
      "ma5": -0.06,
      "medrank": 30,
-     "medpct": 4.69,
+     "medpct": 4.64,
      "rank": 21,
      "on_watchlist": true,
-     "hv9": 16.5,
+     "hv9": 16.1,
      "avgvol": 3880
     },
     {
@@ -2337,7 +2337,7 @@
      "ma10": -0.2,
      "ma5": -0.27,
      "medrank": 22,
-     "medpct": 3.44,
+     "medpct": 3.4,
      "rank": 22,
      "on_watchlist": true,
      "hv9": 29.1,
@@ -2363,10 +2363,10 @@
      "ma10": -0.02,
      "ma5": 0.27,
      "medrank": 24,
-     "medpct": 3.75,
+     "medpct": 3.71,
      "rank": 23,
      "on_watchlist": true,
-     "hv9": 5.8,
+     "hv9": 5.6,
      "avgvol": 15776
     },
     {
@@ -2389,11 +2389,11 @@
      "ma10": 0.04,
      "ma5": 0.13,
      "medrank": 40,
-     "medpct": 6.25,
+     "medpct": 6.18,
      "rank": 24,
      "on_watchlist": true,
      "hv9": 13.8,
-     "avgvol": 14723
+     "avgvol": 14720
     },
     {
      "symbol": "BITI.TO",
@@ -2415,11 +2415,11 @@
      "ma10": 0.45,
      "ma5": -0.22,
      "medrank": 9,
-     "medpct": 1.41,
+     "medpct": 1.39,
      "rank": 25,
      "on_watchlist": true,
      "hv9": 52.2,
-     "avgvol": 36821
+     "avgvol": 36830
     },
     {
      "symbol": "ZLB.TO",
@@ -2441,11 +2441,11 @@
      "ma10": -0.02,
      "ma5": -0.03,
      "medrank": 28,
-     "medpct": 4.38,
+     "medpct": 4.33,
      "rank": 26,
      "on_watchlist": true,
      "hv9": 9.1,
-     "avgvol": 46819
+     "avgvol": 46820
     },
     {
      "symbol": "VGG.TO",
@@ -2467,11 +2467,11 @@
      "ma10": -0.05,
      "ma5": 0.28,
      "medrank": 26.0,
-     "medpct": 4.06,
+     "medpct": 4.02,
      "rank": 27,
      "on_watchlist": true,
      "hv9": 21.8,
-     "avgvol": 15087
+     "avgvol": 15090
     },
     {
      "symbol": "FMAE.TO",
@@ -2493,11 +2493,11 @@
      "ma10": -0.05,
      "ma5": 0.21,
      "medrank": 29,
-     "medpct": 4.53,
+     "medpct": 4.48,
      "rank": 28,
      "on_watchlist": true,
      "hv9": 16.9,
-     "avgvol": 11732
+     "avgvol": 11730
     },
     {
      "symbol": "ZUQ.TO",
@@ -2519,7 +2519,7 @@
      "ma10": 0.1,
      "ma5": 0.44,
      "medrank": 33.5,
-     "medpct": 5.23,
+     "medpct": 5.18,
      "rank": 29,
      "on_watchlist": true,
      "hv9": 30.1,
@@ -2545,11 +2545,11 @@
      "ma10": 0.03,
      "ma5": 0.38,
      "medrank": 60,
-     "medpct": 9.38,
+     "medpct": 9.27,
      "rank": 30,
      "on_watchlist": false,
      "hv9": 11.2,
-     "avgvol": 9891
+     "avgvol": 9890
     },
     {
      "symbol": "FGLS.NE",
@@ -2571,10 +2571,10 @@
      "ma10": -0.27,
      "ma5": -1.02,
      "medrank": 11,
-     "medpct": 1.72,
+     "medpct": 1.7,
      "rank": 31,
      "on_watchlist": true,
-     "hv9": 33.2,
+     "hv9": 29.2,
      "avgvol": 111272
     },
     {
@@ -2597,11 +2597,11 @@
      "ma10": -0.08,
      "ma5": 0.16,
      "medrank": 25,
-     "medpct": 3.91,
+     "medpct": 3.86,
      "rank": 32,
      "on_watchlist": true,
      "hv9": 18.0,
-     "avgvol": 22804
+     "avgvol": 22800
     },
     {
      "symbol": "MFUN.TO",
@@ -2623,7 +2623,7 @@
      "ma10": -0.19,
      "ma5": 0.22,
      "medrank": 34,
-     "medpct": 5.31,
+     "medpct": 5.26,
      "rank": 33,
      "on_watchlist": false,
      "hv9": 22.2,
@@ -2649,11 +2649,11 @@
      "ma10": 0.01,
      "ma5": 0.03,
      "medrank": 39,
-     "medpct": 6.09,
+     "medpct": 6.03,
      "rank": 34,
      "on_watchlist": true,
      "hv9": 5.7,
-     "avgvol": 1306708
+     "avgvol": 1306710
     },
     {
      "symbol": "TILV.TO",
@@ -2675,11 +2675,11 @@
      "ma10": -0.05,
      "ma5": 0.24,
      "medrank": 40,
-     "medpct": 6.25,
+     "medpct": 6.18,
      "rank": 35,
      "on_watchlist": false,
      "hv9": 13.9,
-     "avgvol": 8455
+     "avgvol": 8450
     },
     {
      "symbol": "TCLV.TO",
@@ -2701,11 +2701,11 @@
      "ma10": -0.07,
      "ma5": 0.0,
      "medrank": 36,
-     "medpct": 5.62,
+     "medpct": 5.56,
      "rank": 36,
      "on_watchlist": false,
      "hv9": 9.6,
-     "avgvol": 6907
+     "avgvol": 6910
     },
     {
      "symbol": "ZEQL.TO",
@@ -2727,11 +2727,11 @@
      "ma10": 0.16,
      "ma5": 0.59,
      "medrank": 49,
-     "medpct": 7.66,
+     "medpct": 7.57,
      "rank": 37,
      "on_watchlist": false,
      "hv9": 27.5,
-     "avgvol": 17197
+     "avgvol": 17200
     },
     {
      "symbol": "ZAAA.NE",
@@ -2753,7 +2753,7 @@
      "ma10": -0.04,
      "ma5": -0.02,
      "medrank": 48,
-     "medpct": 7.5,
+     "medpct": 7.42,
      "rank": 38,
      "on_watchlist": false,
      "hv9": 6.4,
@@ -2779,11 +2779,11 @@
      "ma10": -0.13,
      "ma5": -0.49,
      "medrank": 38,
-     "medpct": 5.94,
+     "medpct": 5.87,
      "rank": 39,
      "on_watchlist": true,
      "hv9": 17.2,
-     "avgvol": 109984
+     "avgvol": 109980
     },
     {
      "symbol": "CIBR.TO",
@@ -2805,11 +2805,11 @@
      "ma10": 0.99,
      "ma5": 1.46,
      "medrank": 38,
-     "medpct": 5.94,
+     "medpct": 5.87,
      "rank": 40,
      "on_watchlist": true,
      "hv9": 45.3,
-     "avgvol": 69796
+     "avgvol": 69800
     },
     {
      "symbol": "FCIL.NE",
@@ -2831,10 +2831,10 @@
      "ma10": -0.07,
      "ma5": 0.3,
      "medrank": 50,
-     "medpct": 7.81,
+     "medpct": 7.73,
      "rank": 41,
      "on_watchlist": true,
-     "hv9": 9.6,
+     "hv9": 9.4,
      "avgvol": 2648
     },
     {
@@ -2857,7 +2857,7 @@
      "ma10": 0.01,
      "ma5": 0.13,
      "medrank": 51,
-     "medpct": 7.97,
+     "medpct": 7.88,
      "rank": 42,
      "on_watchlist": true,
      "hv9": 19.5,
@@ -2882,7 +2882,7 @@
      "idx1m": 1.96,
      "ma10": 0.01,
      "ma5": 0.01,
-     "medrank": 640,
+     "medrank": 647,
      "medpct": 100.0,
      "rank": 43,
      "on_watchlist": true,
@@ -2909,11 +2909,11 @@
      "ma10": -0.01,
      "ma5": 0.24,
      "medrank": 47,
-     "medpct": 7.34,
+     "medpct": 7.26,
      "rank": 44,
      "on_watchlist": false,
      "hv9": 17.8,
-     "avgvol": 8783
+     "avgvol": 8780
     },
     {
      "symbol": "GIGD.TO",
@@ -2935,11 +2935,11 @@
      "ma10": -0.17,
      "ma5": 0.34,
      "medrank": 60,
-     "medpct": 9.38,
+     "medpct": 9.27,
      "rank": 45,
      "on_watchlist": false,
      "hv9": 28.2,
-     "avgvol": 6704
+     "avgvol": 6700
     },
     {
      "symbol": "VVL.TO",
@@ -2961,11 +2961,11 @@
      "ma10": -0.01,
      "ma5": 0.46,
      "medrank": 53,
-     "medpct": 8.28,
+     "medpct": 8.19,
      "rank": 46,
      "on_watchlist": true,
      "hv9": 21.9,
-     "avgvol": 20501
+     "avgvol": 20500
     },
     {
      "symbol": "HSAV.TO",
@@ -2987,11 +2987,11 @@
      "ma10": 0.01,
      "ma5": 0.02,
      "medrank": 37,
-     "medpct": 5.78,
+     "medpct": 5.72,
      "rank": 47,
      "on_watchlist": true,
      "hv9": 1.2,
-     "avgvol": 40585
+     "avgvol": 40580
     },
     {
      "symbol": "ZTS.NE",
@@ -3013,11 +3013,11 @@
      "ma10": 0.0,
      "ma5": -0.06,
      "medrank": 73,
-     "medpct": 11.41,
+     "medpct": 11.28,
      "rank": 48,
      "on_watchlist": false,
-     "hv9": 4.4,
-     "avgvol": 6134
+     "hv9": 4.1,
+     "avgvol": 5747
     },
     {
      "symbol": "CALV.TO",
@@ -3039,11 +3039,11 @@
      "ma10": 0.02,
      "ma5": 0.5,
      "medrank": 84,
-     "medpct": 13.12,
+     "medpct": 12.98,
      "rank": 49,
      "on_watchlist": false,
      "hv9": 25.5,
-     "avgvol": 8660
+     "avgvol": 8750
     },
     {
      "symbol": "XTOT.TO",
@@ -3065,11 +3065,11 @@
      "ma10": 0.28,
      "ma5": 0.95,
      "medrank": 69,
-     "medpct": 10.78,
+     "medpct": 10.66,
      "rank": 50,
      "on_watchlist": true,
      "hv9": 39.2,
-     "avgvol": 165983
+     "avgvol": 165980
     }
    ],
    "cols": [
@@ -3303,7 +3303,7 @@
     }
    },
    "sub": "The 50 Canadian-listed ETFs scoring highest on the 11-indicator momentum vote table.",
-   "foot": "Universe 1,356 ETFs, as of 2026-12-01. Indicators from Barchart; score is relative to the watchlist distribution. Funds that hold cash-like assets can score high because their trend is steady, so check the category."
+   "foot": "Universe 1,356 ETFs, as of 2026-12-02. Indicators from Barchart; score is relative to the watchlist distribution. Funds that hold cash-like assets can score high because their trend is steady, so check the category."
   },
   {
    "name": "US stocks",
@@ -4230,7 +4230,7 @@
     }
    },
    "sub": "The 50 strongest US stocks by the watchlist momentum indicators, ordered by median-rank percentile within their index.",
-   "foot": "Barchart indicator data as of 2026-12-01."
+   "foot": "Barchart indicator data as of 2026-12-02."
   },
   {
    "name": "Canada stocks",
@@ -4248,7 +4248,7 @@
      "chg": 1.0,
      "indices": "TSX(217):1,9/11 \u00b7 XCS(231):3,9/11",
      "hv9": 17.9,
-     "avgvol": 126737
+     "avgvol": 126740
     },
     {
      "rank": 2,
@@ -4263,7 +4263,7 @@
      "chg": 0.3,
      "indices": "TSXV(141):3,11/11",
      "hv9": 129.2,
-     "avgvol": 166767
+     "avgvol": 166860
     },
     {
      "rank": 3,
@@ -4278,7 +4278,7 @@
      "chg": 1.5,
      "indices": "TSX(217):5,9/11 \u00b7 XCS(231):6,9/11",
      "hv9": 24.8,
-     "avgvol": 96615
+     "avgvol": 96730
     },
     {
      "rank": 4,
@@ -4293,7 +4293,7 @@
      "chg": 3.4,
      "indices": "TSX(217):5,9/11 \u00b7 XCS(231):7,9/11",
      "hv9": 27.7,
-     "avgvol": 197145
+     "avgvol": 197550
     },
     {
      "rank": 5,
@@ -4308,7 +4308,7 @@
      "chg": 1.7,
      "indices": "XCS(231):6,8/11",
      "hv9": 36.6,
-     "avgvol": 71477
+     "avgvol": 71500
     },
     {
      "rank": 6,
@@ -4338,7 +4338,7 @@
      "chg": 0.1,
      "indices": "TSX60(61):2,10/11 \u00b7 TSX(217):9,8/11",
      "hv9": 15.3,
-     "avgvol": 211265
+     "avgvol": 211870
     },
     {
      "rank": 8,
@@ -4368,7 +4368,7 @@
      "chg": -0.7,
      "indices": "XCS(231):9,6/11",
      "hv9": 31.6,
-     "avgvol": 62271
+     "avgvol": 62300
     },
     {
      "rank": 10,
@@ -4398,7 +4398,7 @@
      "chg": -0.2,
      "indices": "XCS(231):10,5/11",
      "hv9": 32.9,
-     "avgvol": 48929
+     "avgvol": 48940
     },
     {
      "rank": 12,
@@ -4443,7 +4443,7 @@
      "chg": 1.1,
      "indices": "TSX(217):11,7/11",
      "hv9": 17.0,
-     "avgvol": 903029
+     "avgvol": 903310
     },
     {
      "rank": 15,
@@ -4458,7 +4458,7 @@
      "chg": 2.0,
      "indices": "XCS(231):12,6/11",
      "hv9": 24.3,
-     "avgvol": 80441
+     "avgvol": 80460
     },
     {
      "rank": 16,
@@ -4473,7 +4473,7 @@
      "chg": 2.3,
      "indices": "XCS(231):13,10/11",
      "hv9": 52.0,
-     "avgvol": 58218
+     "avgvol": 58240
     },
     {
      "rank": 17,
@@ -4503,7 +4503,7 @@
      "chg": 0.9,
      "indices": "TSX60(61):4,10/11 \u00b7 TSX(217):13,8/11",
      "hv9": 21.3,
-     "avgvol": 62328
+     "avgvol": 62780
     },
     {
      "rank": 19,
@@ -4548,7 +4548,7 @@
      "chg": -2.4,
      "indices": "TSX(217):14,5/11 \u00b7 XCS(231):18,5/11",
      "hv9": 36.4,
-     "avgvol": 710704
+     "avgvol": 710980
     },
     {
      "rank": 22,
@@ -4563,7 +4563,7 @@
      "chg": 1.0,
      "indices": "XCS(231):15,5/11",
      "hv9": 38.7,
-     "avgvol": 258308
+     "avgvol": 258410
     },
     {
      "rank": 23,
@@ -4578,7 +4578,7 @@
      "chg": null,
      "indices": "TSXV(141):10,5/11",
      "hv9": 81.3,
-     "avgvol": 36162
+     "avgvol": 36160
     },
     {
      "rank": 24,
@@ -4593,7 +4593,7 @@
      "chg": 6.1,
      "indices": "XCS(231):17,6/11",
      "hv9": 83.8,
-     "avgvol": 138686
+     "avgvol": 138720
     },
     {
      "rank": 25,
@@ -4608,7 +4608,7 @@
      "chg": 1.0,
      "indices": "XCS(231):19,4/11 \u00b7 TSX(217):21,3/11",
      "hv9": 37.2,
-     "avgvol": 994641
+     "avgvol": 994820
     },
     {
      "rank": 26,
@@ -4623,7 +4623,7 @@
      "chg": 0.2,
      "indices": "TSX60(61):7,9/11 \u00b7 TSX(217):18,3/11",
      "hv9": 20.1,
-     "avgvol": 543786
+     "avgvol": 544430
     },
     {
      "rank": 27,
@@ -4638,7 +4638,7 @@
      "chg": -1.4,
      "indices": "XCS(231):20,8/11",
      "hv9": 61.5,
-     "avgvol": 217444
+     "avgvol": 217600
     },
     {
      "rank": 28,
@@ -4653,7 +4653,7 @@
      "chg": -1.2,
      "indices": "TSX60(61):7,8/11 \u00b7 TSX(217):19,5/11",
      "hv9": 21.6,
-     "avgvol": 618232
+     "avgvol": 619030
     },
     {
      "rank": 29,
@@ -4668,7 +4668,7 @@
      "chg": 2.7,
      "indices": "TSX(217):20,6/11 \u00b7 XCS(231):21,5/11",
      "hv9": 43.6,
-     "avgvol": 374121
+     "avgvol": 375540
     },
     {
      "rank": 30,
@@ -4698,7 +4698,7 @@
      "chg": -1.1,
      "indices": "XCS(231):22,2/11",
      "hv9": 34.4,
-     "avgvol": 412343
+     "avgvol": 412410
     },
     {
      "rank": 32,
@@ -4713,7 +4713,7 @@
      "chg": 3.1,
      "indices": "TSX(217):21,5/11",
      "hv9": 24.5,
-     "avgvol": 1211139
+     "avgvol": 1212040
     },
     {
      "rank": 33,
@@ -4728,7 +4728,7 @@
      "chg": 2.4,
      "indices": "TSXV(141):14,7/11",
      "hv9": 73.2,
-     "avgvol": 177231
+     "avgvol": 177230
     },
     {
      "rank": 34,
@@ -4743,7 +4743,7 @@
      "chg": 0.5,
      "indices": "TSX60(61):8,11/11 \u00b7 TSX(217):22,7/11",
      "hv9": 25.5,
-     "avgvol": 2481663
+     "avgvol": 2481680
     },
     {
      "rank": 35,
@@ -4758,7 +4758,7 @@
      "chg": 2.1,
      "indices": "XCS(231):24,4/11",
      "hv9": 18.3,
-     "avgvol": 24736
+     "avgvol": 24740
     },
     {
      "rank": 36,
@@ -4773,7 +4773,7 @@
      "chg": -0.6,
      "indices": "XCS(231):24,2/11 \u00b7 TSX(217):25,2/11",
      "hv9": 12.8,
-     "avgvol": 360914
+     "avgvol": 361670
     },
     {
      "rank": 37,
@@ -4788,7 +4788,7 @@
      "chg": 0.7,
      "indices": "TSX(217):23,2/11",
      "hv9": 24.2,
-     "avgvol": 1429914
+     "avgvol": 1442890
     },
     {
      "rank": 38,
@@ -4803,7 +4803,7 @@
      "chg": 1.5,
      "indices": "TSXV(141):15,5/11",
      "hv9": 57.9,
-     "avgvol": 201133
+     "avgvol": 201130
     },
     {
      "rank": 39,
@@ -4818,7 +4818,7 @@
      "chg": 0.2,
      "indices": "XCS(231):25,2/11",
      "hv9": 21.1,
-     "avgvol": 75018
+     "avgvol": 75030
     },
     {
      "rank": 40,
@@ -4833,7 +4833,7 @@
      "chg": -1.3,
      "indices": "TSX60(61):7,10/11 \u00b7 TSX(217):24,3/11",
      "hv9": 19.0,
-     "avgvol": 407255
+     "avgvol": 411110
     },
     {
      "rank": 41,
@@ -4863,7 +4863,7 @@
      "chg": -0.9,
      "indices": "TSXV(141):16,7/11",
      "hv9": 52.3,
-     "avgvol": 67569
+     "avgvol": 67570
     },
     {
      "rank": 43,
@@ -4893,7 +4893,7 @@
      "chg": -0.5,
      "indices": "TSXV(141):16,5/11",
      "hv9": 85.7,
-     "avgvol": 552807
+     "avgvol": 552810
     },
     {
      "rank": 45,
@@ -4908,7 +4908,7 @@
      "chg": -0.3,
      "indices": "TSX60(61):8,10/11 \u00b7 TSX(217):25,4/11",
      "hv9": 19.6,
-     "avgvol": 126386
+     "avgvol": 126900
     },
     {
      "rank": 46,
@@ -4923,7 +4923,7 @@
      "chg": -0.2,
      "indices": "XCS(231):28,3/11",
      "hv9": 30.7,
-     "avgvol": 280660
+     "avgvol": 282190
     },
     {
      "rank": 47,
@@ -4938,7 +4938,7 @@
      "chg": 1.5,
      "indices": "TSX60(61):12,10/11 \u00b7 TSX(217):27,2/11",
      "hv9": 20.9,
-     "avgvol": 1463366
+     "avgvol": 1463440
     },
     {
      "rank": 48,
@@ -4953,7 +4953,7 @@
      "chg": 0.3,
      "indices": "TSX(217):27,5/11 \u00b7 XCS(231):29,4/11",
      "hv9": 60.7,
-     "avgvol": 343034
+     "avgvol": 343200
     },
     {
      "rank": 49,
@@ -4968,7 +4968,7 @@
      "chg": 1.9,
      "indices": "TSX(217):27,4/11",
      "hv9": 28.6,
-     "avgvol": 649174
+     "avgvol": 650080
     },
     {
      "rank": 50,
@@ -4983,7 +4983,7 @@
      "chg": -3.1,
      "indices": "TSXV(141):18,7/11",
      "hv9": 86.8,
-     "avgvol": 63664
+     "avgvol": 63660
     }
    ],
    "cols": [
@@ -5157,7 +5157,7 @@
     }
    },
    "sub": "The 50 strongest Canadian stocks by the watchlist momentum indicators, ordered by median-rank percentile within their index.",
-   "foot": "Barchart indicator data as of 2026-12-01."
+   "foot": "Barchart indicator data as of 2026-12-02."
   },
   {
    "name": "Trending CTA",
@@ -5214,7 +5214,7 @@
        "ma10": null,
        "ma5": 0.31,
        "medrank": 55,
-       "medpct": 1.79,
+       "medpct": 1.77,
        "rank": 2,
        "aumf": "$4M",
        "hv9": null,
@@ -5266,11 +5266,11 @@
        "ma10": 0.02,
        "ma5": 0.02,
        "medrank": 85,
-       "medpct": 2.76,
+       "medpct": 2.74,
        "rank": 4,
        "aumf": "$1.70B",
        "hv9": 1.0,
-       "avgvol": 237578
+       "avgvol": 237580
       },
       {
        "symbol": "BOXX",
@@ -5318,7 +5318,7 @@
        "ma10": 0.12,
        "ma5": 0.06,
        "medrank": 55,
-       "medpct": 1.79,
+       "medpct": 1.77,
        "rank": 6,
        "aumf": "$19M",
        "hv9": 8.4,
@@ -5343,7 +5343,7 @@
        "idx1m": 4.13,
        "ma10": 0.03,
        "ma5": 0.49,
-       "medrank": 141,
+       "medrank": 142,
        "medpct": 4.58,
        "rank": 7,
        "aumf": "$13M",
@@ -5370,11 +5370,11 @@
        "ma10": -0.1,
        "ma5": -0.15,
        "medrank": 104,
-       "medpct": 3.38,
+       "medpct": 3.35,
        "rank": 8,
        "aumf": "$247M",
        "hv9": 10.2,
-       "avgvol": 184968
+       "avgvol": 184970
       },
       {
        "symbol": "ORR",
@@ -5395,7 +5395,7 @@
        "idx1m": 4.96,
        "ma10": -0.11,
        "ma5": 0.2,
-       "medrank": 126,
+       "medrank": 127,
        "medpct": 4.09,
        "rank": 9,
        "aumf": "$367M",
@@ -5422,7 +5422,7 @@
        "ma10": -0.1,
        "ma5": 0.11,
        "medrank": 113,
-       "medpct": 3.67,
+       "medpct": 3.64,
        "rank": 10,
        "aumf": "$1.25B",
        "hv9": 5.9,
@@ -5447,8 +5447,8 @@
        "idx1m": 2.54,
        "ma10": -0.2,
        "ma5": 0.29,
-       "medrank": 327,
-       "medpct": 10.63,
+       "medrank": 330,
+       "medpct": 10.64,
        "rank": 11,
        "aumf": "$2M",
        "hv9": 23.4,
@@ -5473,8 +5473,8 @@
        "idx1m": 1.43,
        "ma10": 0.01,
        "ma5": 0.38,
-       "medrank": 329,
-       "medpct": 10.69,
+       "medrank": 331,
+       "medpct": 10.67,
        "rank": 12,
        "aumf": "$5.08B",
        "hv9": 10.3,
@@ -5499,8 +5499,8 @@
        "idx1m": 2.18,
        "ma10": 0.03,
        "ma5": 0.12,
-       "medrank": 472,
-       "medpct": 15.34,
+       "medrank": 478,
+       "medpct": 15.41,
        "rank": 13,
        "aumf": "$263M",
        "hv9": 5.2,
@@ -5525,12 +5525,12 @@
        "idx1m": 3.49,
        "ma10": 0.01,
        "ma5": 0.46,
-       "medrank": 349,
-       "medpct": 11.34,
+       "medrank": 353,
+       "medpct": 11.38,
        "rank": 14,
        "aumf": "$167M",
        "hv9": 17.3,
-       "avgvol": 15489
+       "avgvol": 15490
       },
       {
        "symbol": "CAOS",
@@ -5551,8 +5551,8 @@
        "idx1m": 2.1,
        "ma10": -0.04,
        "ma5": -0.11,
-       "medrank": 399,
-       "medpct": 12.97,
+       "medrank": 404,
+       "medpct": 13.02,
        "rank": 15,
        "aumf": "$786M",
        "hv9": 14.1,
@@ -5577,12 +5577,12 @@
        "idx1m": 0.74,
        "ma10": -0.02,
        "ma5": 0.34,
-       "medrank": 478,
-       "medpct": 15.53,
+       "medrank": 484,
+       "medpct": 15.6,
        "rank": 16,
        "aumf": "$64M",
        "hv9": 10.5,
-       "avgvol": 21271
+       "avgvol": 21270
       },
       {
        "symbol": "FFUT",
@@ -5603,8 +5603,8 @@
        "idx1m": 1.8,
        "ma10": 0.17,
        "ma5": 0.44,
-       "medrank": 341,
-       "medpct": 11.08,
+       "medrank": 343,
+       "medpct": 11.06,
        "rank": 17,
        "aumf": "$397M",
        "hv9": 11.7,
@@ -5629,8 +5629,8 @@
        "idx1m": 2.39,
        "ma10": -0.11,
        "ma5": 0.19,
-       "medrank": 446,
-       "medpct": 14.49,
+       "medrank": 452,
+       "medpct": 14.57,
        "rank": 18,
        "aumf": "$41M",
        "hv9": 14.6,
@@ -5655,12 +5655,12 @@
        "idx1m": 1.97,
        "ma10": -0.03,
        "ma5": 0.27,
-       "medrank": 423,
-       "medpct": 13.75,
+       "medrank": 429,
+       "medpct": 13.83,
        "rank": 19,
        "aumf": "$52M",
        "hv9": 12.9,
-       "avgvol": 6727
+       "avgvol": 6730
       },
       {
        "symbol": "NLSI",
@@ -5681,8 +5681,8 @@
        "idx1m": -1.32,
        "ma10": 0.2,
        "ma5": 0.95,
-       "medrank": 491,
-       "medpct": 15.96,
+       "medrank": 497,
+       "medpct": 16.02,
        "rank": 20,
        "aumf": "$4M",
        "hv9": 52.8,
@@ -5707,8 +5707,8 @@
        "idx1m": 1.53,
        "ma10": 0.6,
        "ma5": 1.1,
-       "medrank": 485,
-       "medpct": 15.76,
+       "medrank": 491,
+       "medpct": 15.83,
        "rank": 21,
        "aumf": "$281M",
        "hv9": 39.1,
@@ -5733,12 +5733,12 @@
        "idx1m": 2.54,
        "ma10": -0.05,
        "ma5": -0.15,
-       "medrank": 1377,
-       "medpct": 44.75,
+       "medrank": 1392,
+       "medpct": 44.87,
        "rank": 22,
        "aumf": "$62M",
        "hv9": 11.2,
-       "avgvol": 8019
+       "avgvol": 8020
       },
       {
        "symbol": "FMF",
@@ -5759,12 +5759,12 @@
        "idx1m": 0.69,
        "ma10": 0.05,
        "ma5": 0.15,
-       "medrank": 651,
-       "medpct": 21.16,
+       "medrank": 659,
+       "medpct": 21.24,
        "rank": 23,
        "aumf": "$308M",
        "hv9": 8.7,
-       "avgvol": 24517
+       "avgvol": 24520
       },
       {
        "symbol": "PSL",
@@ -5785,8 +5785,8 @@
        "idx1m": 1.93,
        "ma10": -0.26,
        "ma5": 0.16,
-       "medrank": 799,
-       "medpct": 25.97,
+       "medrank": 809,
+       "medpct": 26.08,
        "rank": 24,
        "aumf": "$80M",
        "hv9": 16.3,
@@ -5811,7 +5811,7 @@
        "idx1m": 1.34,
        "ma10": -0.34,
        "ma5": -0.67,
-       "medrank": 851,
+       "medrank": 858,
        "medpct": 27.66,
        "rank": 25,
        "aumf": "$449M",
@@ -5837,12 +5837,12 @@
        "idx1m": 2.17,
        "ma10": -0.14,
        "ma5": 0.33,
-       "medrank": 895,
-       "medpct": 29.09,
+       "medrank": 905,
+       "medpct": 29.17,
        "rank": 26,
        "aumf": "$74M",
        "hv9": 21.4,
-       "avgvol": 2259
+       "avgvol": 2270
       },
       {
        "symbol": "FFLS",
@@ -5863,12 +5863,12 @@
        "idx1m": 2.14,
        "ma10": 0.17,
        "ma5": 0.44,
-       "medrank": 735,
-       "medpct": 23.89,
+       "medrank": 743,
+       "medpct": 23.95,
        "rank": 27,
        "aumf": "$44M",
        "hv9": 20.1,
-       "avgvol": 8882
+       "avgvol": 8880
       },
       {
        "symbol": "VMOT",
@@ -5889,8 +5889,8 @@
        "idx1m": 0.33,
        "ma10": null,
        "ma5": null,
-       "medrank": 605,
-       "medpct": 19.66,
+       "medrank": 613,
+       "medpct": 19.76,
        "rank": 28,
        "aumf": "n/a",
        "hv9": null,
@@ -5915,8 +5915,8 @@
        "idx1m": -1.1,
        "ma10": 0.0,
        "ma5": 0.52,
-       "medrank": 729,
-       "medpct": 23.69,
+       "medrank": 738,
+       "medpct": 23.79,
        "rank": 29,
        "aumf": "$477M",
        "hv9": 13.0,
@@ -5941,8 +5941,8 @@
        "idx1m": 1.34,
        "ma10": 0.08,
        "ma5": 0.44,
-       "medrank": 699,
-       "medpct": 22.72,
+       "medrank": 708,
+       "medpct": 22.82,
        "rank": 30,
        "aumf": "$178M",
        "hv9": 62.6,
@@ -5967,12 +5967,12 @@
        "idx1m": 0.74,
        "ma10": -0.35,
        "ma5": 0.19,
-       "medrank": 774,
-       "medpct": 25.15,
+       "medrank": 784,
+       "medpct": 25.27,
        "rank": 31,
        "aumf": "$17M",
        "hv9": 27.0,
-       "avgvol": 2887
+       "avgvol": 2890
       },
       {
        "symbol": "PEZ",
@@ -5993,12 +5993,12 @@
        "idx1m": 2.16,
        "ma10": -0.1,
        "ma5": 0.3,
-       "medrank": 925,
-       "medpct": 30.06,
+       "medrank": 931,
+       "medpct": 30.01,
        "rank": 32,
        "aumf": "$22M",
        "hv9": 28.4,
-       "avgvol": 718
+       "avgvol": 720
       },
       {
        "symbol": "JEPI",
@@ -6019,8 +6019,8 @@
        "idx1m": 0.98,
        "ma10": -0.07,
        "ma5": 0.32,
-       "medrank": 852,
-       "medpct": 27.69,
+       "medrank": 861,
+       "medpct": 27.76,
        "rank": 33,
        "aumf": "$45.53B",
        "hv9": 24.7,
@@ -6045,8 +6045,8 @@
        "idx1m": -2.89,
        "ma10": 0.05,
        "ma5": 0.88,
-       "medrank": 906,
-       "medpct": 29.44,
+       "medrank": 917,
+       "medpct": 29.56,
        "rank": 34,
        "aumf": "$3.61B",
        "hv9": 23.4,
@@ -6071,12 +6071,12 @@
        "idx1m": 0.32,
        "ma10": 0.01,
        "ma5": 0.58,
-       "medrank": 1011,
-       "medpct": 32.86,
+       "medrank": 1021,
+       "medpct": 32.91,
        "rank": 35,
        "aumf": "$36M",
        "hv9": 43.8,
-       "avgvol": 13285
+       "avgvol": 13280
       },
       {
        "symbol": "MOOD",
@@ -6097,8 +6097,8 @@
        "idx1m": 0.26,
        "ma10": -0.02,
        "ma5": 0.29,
-       "medrank": 1014,
-       "medpct": 32.95,
+       "medrank": 1020,
+       "medpct": 32.88,
        "rank": 36,
        "aumf": "$150M",
        "hv9": 28.2,
@@ -6123,12 +6123,12 @@
        "idx1m": -3.15,
        "ma10": 0.01,
        "ma5": 0.79,
-       "medrank": 987,
-       "medpct": 32.08,
+       "medrank": 999,
+       "medpct": 32.21,
        "rank": 37,
        "aumf": "$104M",
        "hv9": 23.4,
-       "avgvol": 1820
+       "avgvol": 1830
       },
       {
        "symbol": "QAI",
@@ -6149,8 +6149,8 @@
        "idx1m": 2.32,
        "ma10": 0.04,
        "ma5": 0.29,
-       "medrank": 1184,
-       "medpct": 38.48,
+       "medrank": 1197,
+       "medpct": 38.59,
        "rank": 38,
        "aumf": "$977M",
        "hv9": 13.1,
@@ -6175,8 +6175,8 @@
        "idx1m": 0.11,
        "ma10": -0.16,
        "ma5": 0.47,
-       "medrank": 1137,
-       "medpct": 36.95,
+       "medrank": 1150,
+       "medpct": 37.07,
        "rank": 39,
        "aumf": "$70M",
        "hv9": 22.5,
@@ -6201,8 +6201,8 @@
        "idx1m": 1.95,
        "ma10": 0.05,
        "ma5": 0.26,
-       "medrank": 1254,
-       "medpct": 40.75,
+       "medrank": 1270,
+       "medpct": 40.94,
        "rank": 40,
        "aumf": "$22M",
        "hv9": 12.5,
@@ -6227,8 +6227,8 @@
        "idx1m": 1.92,
        "ma10": -0.03,
        "ma5": 0.33,
-       "medrank": 1476,
-       "medpct": 47.97,
+       "medrank": 1490,
+       "medpct": 48.03,
        "rank": 41,
        "aumf": "$48M",
        "hv9": 14.8,
@@ -6253,8 +6253,8 @@
        "idx1m": 0.71,
        "ma10": 0.19,
        "ma5": 0.9,
-       "medrank": 974,
-       "medpct": 31.65,
+       "medrank": 985,
+       "medpct": 31.75,
        "rank": 42,
        "aumf": "$254M",
        "hv9": 20.5,
@@ -6279,8 +6279,8 @@
        "idx1m": -1.53,
        "ma10": -0.15,
        "ma5": 0.2,
-       "medrank": 1290,
-       "medpct": 41.92,
+       "medrank": 1303,
+       "medpct": 42.01,
        "rank": 43,
        "aumf": "$20M",
        "hv9": 53.2,
@@ -6305,12 +6305,12 @@
        "idx1m": -0.09,
        "ma10": -0.05,
        "ma5": 0.42,
-       "medrank": 1248,
-       "medpct": 40.56,
+       "medrank": 1261,
+       "medpct": 40.65,
        "rank": 44,
        "aumf": "$482M",
        "hv9": 37.4,
-       "avgvol": 11031
+       "avgvol": 11040
       },
       {
        "symbol": "IMF",
@@ -6331,8 +6331,8 @@
        "idx1m": 0.07,
        "ma10": -0.28,
        "ma5": 0.17,
-       "medrank": 1474,
-       "medpct": 47.9,
+       "medrank": 1491,
+       "medpct": 48.07,
        "rank": 45,
        "aumf": "$300M",
        "hv9": 13.1,
@@ -6357,8 +6357,8 @@
        "idx1m": 0.52,
        "ma10": 0.0,
        "ma5": 0.48,
-       "medrank": 1323,
-       "medpct": 43.0,
+       "medrank": 1335,
+       "medpct": 43.04,
        "rank": 46,
        "aumf": "$69M",
        "hv9": 28.4,
@@ -6383,12 +6383,12 @@
        "idx1m": 0.67,
        "ma10": -0.09,
        "ma5": 0.32,
-       "medrank": 1300,
-       "medpct": 42.25,
+       "medrank": 1312,
+       "medpct": 42.3,
        "rank": 47,
        "aumf": "$360M",
        "hv9": 27.3,
-       "avgvol": 28902
+       "avgvol": 28900
       },
       {
        "symbol": "XLSR",
@@ -6409,8 +6409,8 @@
        "idx1m": -0.16,
        "ma10": -0.06,
        "ma5": 0.42,
-       "medrank": 1340,
-       "medpct": 43.55,
+       "medrank": 1353,
+       "medpct": 43.62,
        "rank": 48,
        "aumf": "$1.02B",
        "hv9": 36.1,
@@ -6435,12 +6435,12 @@
        "idx1m": -0.91,
        "ma10": -0.11,
        "ma5": 0.26,
-       "medrank": 1478,
-       "medpct": 48.03,
+       "medrank": 1492,
+       "medpct": 48.1,
        "rank": 49,
        "aumf": "$26M",
        "hv9": 37.5,
-       "avgvol": 1006
+       "avgvol": 1010
       },
       {
        "symbol": "PTLC",
@@ -6461,8 +6461,8 @@
        "idx1m": -0.7,
        "ma10": -0.09,
        "ma5": 0.3,
-       "medrank": 1347,
-       "medpct": 43.78,
+       "medrank": 1359,
+       "medpct": 43.81,
        "rank": 50,
        "aumf": "$3.68B",
        "hv9": 36.3,
@@ -6487,8 +6487,8 @@
        "idx1m": -0.96,
        "ma10": -0.11,
        "ma5": 0.14,
-       "medrank": 1334,
-       "medpct": 43.35,
+       "medrank": 1346,
+       "medpct": 43.39,
        "rank": 51,
        "aumf": "$2.60B",
        "hv9": 13.9,
@@ -6513,12 +6513,12 @@
        "idx1m": 3.4,
        "ma10": 0.85,
        "ma5": 0.81,
-       "medrank": 1547,
-       "medpct": 50.28,
+       "medrank": 1561,
+       "medpct": 50.32,
        "rank": 52,
        "aumf": "$35M",
        "hv9": 64.6,
-       "avgvol": 10282
+       "avgvol": 10280
       },
       {
        "symbol": "COM",
@@ -6539,8 +6539,8 @@
        "idx1m": 0.19,
        "ma10": 0.07,
        "ma5": 0.31,
-       "medrank": 1462,
-       "medpct": 47.51,
+       "medrank": 1480,
+       "medpct": 47.71,
        "rank": 53,
        "aumf": "$191M",
        "hv9": 6.6,
@@ -6565,8 +6565,8 @@
        "idx1m": 2.59,
        "ma10": 0.19,
        "ma5": 0.56,
-       "medrank": 1663,
-       "medpct": 54.05,
+       "medrank": 1677,
+       "medpct": 54.06,
        "rank": 54,
        "aumf": "$290M",
        "hv9": 31.7,
@@ -6591,8 +6591,8 @@
        "idx1m": -11.1,
        "ma10": -0.04,
        "ma5": 1.41,
-       "medrank": 1347,
-       "medpct": 43.78,
+       "medrank": 1360,
+       "medpct": 43.84,
        "rank": 55,
        "aumf": "$64M",
        "hv9": 29.7,
@@ -6617,8 +6617,8 @@
        "idx1m": -2.5,
        "ma10": -0.09,
        "ma5": 0.58,
-       "medrank": 1629,
-       "medpct": 52.94,
+       "medrank": 1647,
+       "medpct": 53.09,
        "rank": 56,
        "aumf": "$1.38B",
        "hv9": 15.8,
@@ -6643,12 +6643,12 @@
        "idx1m": -2.11,
        "ma10": -0.15,
        "ma5": 0.46,
-       "medrank": 1595,
-       "medpct": 51.84,
+       "medrank": 1609,
+       "medpct": 51.87,
        "rank": 57,
        "aumf": "$23M",
        "hv9": 22.8,
-       "avgvol": 13153
+       "avgvol": 13150
       },
       {
        "symbol": "PDP",
@@ -6669,8 +6669,8 @@
        "idx1m": -0.88,
        "ma10": 0.2,
        "ma5": 0.85,
-       "medrank": 1455,
-       "medpct": 47.29,
+       "medrank": 1468,
+       "medpct": 47.32,
        "rank": 58,
        "aumf": "$1.28B",
        "hv9": 40.3,
@@ -6695,8 +6695,8 @@
        "idx1m": 2.68,
        "ma10": 0.01,
        "ma5": 0.01,
-       "medrank": 1651,
-       "medpct": 53.66,
+       "medrank": 1665,
+       "medpct": 53.68,
        "rank": 59,
        "aumf": "$13M",
        "hv9": 0.7,
@@ -6721,8 +6721,8 @@
        "idx1m": 1.22,
        "ma10": 0.23,
        "ma5": 0.92,
-       "medrank": 1516,
-       "medpct": 49.27,
+       "medrank": 1530,
+       "medpct": 49.32,
        "rank": 60,
        "aumf": "$365M",
        "hv9": 34.5,
@@ -6747,8 +6747,8 @@
        "idx1m": -5.79,
        "ma10": -0.08,
        "ma5": 1.8,
-       "medrank": 1459,
-       "medpct": 47.42,
+       "medrank": 1473,
+       "medpct": 47.49,
        "rank": 61,
        "aumf": "$229M",
        "hv9": 72.6,
@@ -6760,7 +6760,7 @@
        "category": "Trading--Inverse Equity",
        "aum": 174670670,
        "score": -24.0,
-       "close": 10.11,
+       "close": 10.1,
        "chg": -1.8,
        "rsi100": 46.17,
        "rsi50": 47.96,
@@ -6773,8 +6773,8 @@
        "idx1m": 2.07,
        "ma10": 0.01,
        "ma5": -0.68,
-       "medrank": 2158,
-       "medpct": 70.13,
+       "medrank": 2177,
+       "medpct": 70.18,
        "rank": 62,
        "aumf": "$175M",
        "hv9": 42.3,
@@ -6799,12 +6799,12 @@
        "idx1m": -1.58,
        "ma10": -0.25,
        "ma5": 0.56,
-       "medrank": 1812,
-       "medpct": 58.89,
+       "medrank": 1827,
+       "medpct": 58.9,
        "rank": 63,
        "aumf": "$45M",
        "hv9": 24.9,
-       "avgvol": 3017
+       "avgvol": 3030
       },
       {
        "symbol": "SPYI",
@@ -6825,8 +6825,8 @@
        "idx1m": -0.19,
        "ma10": -0.11,
        "ma5": 0.44,
-       "medrank": 1866,
-       "medpct": 60.64,
+       "medrank": 1880,
+       "medpct": 60.61,
        "rank": 64,
        "aumf": "$12.34B",
        "hv9": 36.1,
@@ -6851,8 +6851,8 @@
        "idx1m": -1.06,
        "ma10": -0.04,
        "ma5": 0.56,
-       "medrank": 1910,
-       "medpct": 62.07,
+       "medrank": 1925,
+       "medpct": 62.06,
        "rank": 65,
        "aumf": "$72M",
        "hv9": 15.6,
@@ -6877,12 +6877,12 @@
        "idx1m": 0.37,
        "ma10": -0.03,
        "ma5": 0.39,
-       "medrank": 1764,
-       "medpct": 57.33,
+       "medrank": 1777,
+       "medpct": 57.29,
        "rank": 66,
        "aumf": "$111M",
        "hv9": 34.0,
-       "avgvol": 771
+       "avgvol": 770
       },
       {
        "symbol": "PTF",
@@ -6903,8 +6903,8 @@
        "idx1m": -3.51,
        "ma10": 0.23,
        "ma5": 1.14,
-       "medrank": 1575,
-       "medpct": 51.19,
+       "medrank": 1589,
+       "medpct": 51.23,
        "rank": 67,
        "aumf": "$457M",
        "hv9": 59.2,
@@ -6929,12 +6929,12 @@
        "idx1m": 0.13,
        "ma10": 0.07,
        "ma5": 0.68,
-       "medrank": 1611,
-       "medpct": 52.36,
+       "medrank": 1625,
+       "medpct": 52.39,
        "rank": 68,
        "aumf": "$10M",
        "hv9": 35.2,
-       "avgvol": 5499
+       "avgvol": 5500
       },
       {
        "symbol": "ROMO",
@@ -6955,8 +6955,8 @@
        "idx1m": -0.34,
        "ma10": -0.08,
        "ma5": 0.24,
-       "medrank": 1830,
-       "medpct": 59.47,
+       "medrank": 1844,
+       "medpct": 59.45,
        "rank": 69,
        "aumf": "$24M",
        "hv9": 28.1,
@@ -6981,12 +6981,12 @@
        "idx1m": -1.62,
        "ma10": -0.1,
        "ma5": 0.36,
-       "medrank": 1742,
+       "medrank": 1756,
        "medpct": 56.61,
        "rank": 70,
        "aumf": "$269M",
        "hv9": 12.2,
-       "avgvol": 21097
+       "avgvol": 21100
       },
       {
        "symbol": "WAMA",
@@ -7007,8 +7007,8 @@
        "idx1m": -2.36,
        "ma10": -0.28,
        "ma5": -0.09,
-       "medrank": 2118,
-       "medpct": 68.83,
+       "medrank": 2137,
+       "medpct": 68.89,
        "rank": 71,
        "aumf": "$191M",
        "hv9": 36.4,
@@ -7033,12 +7033,12 @@
        "idx1m": 0.37,
        "ma10": -0.04,
        "ma5": 0.24,
-       "medrank": 1885,
-       "medpct": 61.26,
+       "medrank": 1899,
+       "medpct": 61.22,
        "rank": 72,
        "aumf": "$142M",
        "hv9": 6.7,
-       "avgvol": 38934
+       "avgvol": 39010
       },
       {
        "symbol": "WTPI",
@@ -7059,8 +7059,8 @@
        "idx1m": -0.74,
        "ma10": -0.14,
        "ma5": 0.28,
-       "medrank": 2108,
-       "medpct": 68.51,
+       "medrank": 2127,
+       "medpct": 68.57,
        "rank": 73,
        "aumf": "$536M",
        "hv9": 36.0,
@@ -7085,12 +7085,12 @@
        "idx1m": -2.01,
        "ma10": -0.4,
        "ma5": -0.03,
-       "medrank": 2266,
-       "medpct": 73.64,
+       "medrank": 2286,
+       "medpct": 73.69,
        "rank": 74,
        "aumf": "$144M",
        "hv9": 23.0,
-       "avgvol": 130191
+       "avgvol": 130220
       },
       {
        "symbol": "DRSK",
@@ -7111,8 +7111,8 @@
        "idx1m": 1.33,
        "ma10": 0.01,
        "ma5": -0.05,
-       "medrank": 2384,
-       "medpct": 77.48,
+       "medrank": 2404,
+       "medpct": 77.5,
        "rank": 75,
        "aumf": "$1.38B",
        "hv9": 3.5,
@@ -7137,12 +7137,12 @@
        "idx1m": -0.99,
        "ma10": -0.05,
        "ma5": 0.17,
-       "medrank": 2057,
-       "medpct": 66.85,
+       "medrank": 2076,
+       "medpct": 66.92,
        "rank": 76,
        "aumf": "$150M",
        "hv9": 22.5,
-       "avgvol": 17068
+       "avgvol": 17070
       },
       {
        "symbol": "ONOF",
@@ -7150,7 +7150,7 @@
        "category": "Tactical Allocation",
        "aum": 131900890,
        "score": -31.46,
-       "close": 38.36,
+       "close": 38.35,
        "chg": null,
        "rsi100": 48.07,
        "rsi50": 44.79,
@@ -7163,12 +7163,12 @@
        "idx1m": -2.65,
        "ma10": -0.29,
        "ma5": -0.11,
-       "medrank": 1969,
-       "medpct": 63.99,
+       "medrank": 1988,
+       "medpct": 64.09,
        "rank": 77,
        "aumf": "$132M",
        "hv9": 37.6,
-       "avgvol": 5789
+       "avgvol": 5790
       },
       {
        "symbol": "TRND",
@@ -7189,12 +7189,12 @@
        "idx1m": -1.84,
        "ma10": -0.15,
        "ma5": 0.19,
-       "medrank": 2126,
-       "medpct": 69.09,
+       "medrank": 2146,
+       "medpct": 69.18,
        "rank": 78,
        "aumf": "$58M",
        "hv9": 27.0,
-       "avgvol": 3093
+       "avgvol": 3090
       },
       {
        "symbol": "DWAW",
@@ -7215,12 +7215,12 @@
        "idx1m": -1.1,
        "ma10": -0.1,
        "ma5": 0.45,
-       "medrank": 2182,
-       "medpct": 70.91,
+       "medrank": 2200,
+       "medpct": 70.92,
        "rank": 79,
        "aumf": "$84M",
        "hv9": 27.7,
-       "avgvol": 1474
+       "avgvol": 1480
       },
       {
        "symbol": "EZMO",
@@ -7241,8 +7241,8 @@
        "idx1m": -0.19,
        "ma10": 0.08,
        "ma5": 0.53,
-       "medrank": 1886,
-       "medpct": 61.29,
+       "medrank": 1900,
+       "medpct": 61.25,
        "rank": 80,
        "aumf": "$10M",
        "hv9": 49.1,
@@ -7267,7 +7267,7 @@
        "idx1m": -1.56,
        "ma10": 0.08,
        "ma5": 0.61,
-       "medrank": 1861,
+       "medrank": 1876,
        "medpct": 60.48,
        "rank": 81,
        "aumf": "$728M",
@@ -7293,8 +7293,8 @@
        "idx1m": 0.47,
        "ma10": -0.09,
        "ma5": -0.29,
-       "medrank": 2283,
-       "medpct": 74.2,
+       "medrank": 2297,
+       "medpct": 74.05,
        "rank": 82,
        "aumf": "$78M",
        "hv9": 6.0,
@@ -7319,8 +7319,8 @@
        "idx1m": 0.72,
        "ma10": -0.36,
        "ma5": 0.25,
-       "medrank": 2074,
-       "medpct": 67.4,
+       "medrank": 2092,
+       "medpct": 67.44,
        "rank": 83,
        "aumf": "$32M",
        "hv9": 25.1,
@@ -7345,12 +7345,12 @@
        "idx1m": 0.03,
        "ma10": -0.3,
        "ma5": 0.3,
-       "medrank": 2007,
-       "medpct": 65.23,
+       "medrank": 2024,
+       "medpct": 65.25,
        "rank": 84,
        "aumf": "$46M",
        "hv9": 29.4,
-       "avgvol": 2152
+       "avgvol": 2150
       },
       {
        "symbol": "GMOM",
@@ -7371,12 +7371,12 @@
        "idx1m": -4.01,
        "ma10": -0.14,
        "ma5": 0.51,
-       "medrank": 2134,
-       "medpct": 69.35,
+       "medrank": 2148,
+       "medpct": 69.25,
        "rank": 85,
        "aumf": "$67M",
        "hv9": 17.9,
-       "avgvol": 10837
+       "avgvol": 10840
       },
       {
        "symbol": "VAMO",
@@ -7397,12 +7397,12 @@
        "idx1m": -3.39,
        "ma10": -0.36,
        "ma5": 0.07,
-       "medrank": 2143,
-       "medpct": 69.65,
+       "medrank": 2162,
+       "medpct": 69.7,
        "rank": 86,
        "aumf": "$85M",
        "hv9": 12.1,
-       "avgvol": 5122
+       "avgvol": 5120
       },
       {
        "symbol": "ISMF",
@@ -7423,8 +7423,8 @@
        "idx1m": -1.82,
        "ma10": -0.14,
        "ma5": 0.19,
-       "medrank": 2140,
-       "medpct": 69.55,
+       "medrank": 2160,
+       "medpct": 69.63,
        "rank": 87,
        "aumf": "$37M",
        "hv9": 12.2,
@@ -7449,8 +7449,8 @@
        "idx1m": 1.36,
        "ma10": 0.1,
        "ma5": 0.84,
-       "medrank": 2035,
-       "medpct": 66.14,
+       "medrank": 2050,
+       "medpct": 66.09,
        "rank": 88,
        "aumf": "$79M",
        "hv9": 28.6,
@@ -7475,8 +7475,8 @@
        "idx1m": -3.14,
        "ma10": 0.18,
        "ma5": 1.02,
-       "medrank": 1999,
-       "medpct": 64.97,
+       "medrank": 2014,
+       "medpct": 64.93,
        "rank": 89,
        "aumf": "$21M",
        "hv9": 43.3,
@@ -7501,8 +7501,8 @@
        "idx1m": -10.94,
        "ma10": 0.13,
        "ma5": 1.17,
-       "medrank": 2353,
-       "medpct": 76.47,
+       "medrank": 2373,
+       "medpct": 76.5,
        "rank": 90,
        "aumf": "$44M",
        "hv9": 31.2,
@@ -7527,8 +7527,8 @@
        "idx1m": -3.12,
        "ma10": 0.1,
        "ma5": 0.82,
-       "medrank": 2100,
-       "medpct": 68.25,
+       "medrank": 2118,
+       "medpct": 68.28,
        "rank": 91,
        "aumf": "$373M",
        "hv9": 34.7,
@@ -7553,8 +7553,8 @@
        "idx1m": -2.66,
        "ma10": -0.03,
        "ma5": 0.25,
-       "medrank": 2244,
-       "medpct": 72.93,
+       "medrank": 2262,
+       "medpct": 72.92,
        "rank": 92,
        "aumf": "$39.84B",
        "hv9": 50.1,
@@ -7579,8 +7579,8 @@
        "idx1m": 0.09,
        "ma10": 0.08,
        "ma5": 0.24,
-       "medrank": 2193,
-       "medpct": 71.27,
+       "medrank": 2207,
+       "medpct": 71.15,
        "rank": 93,
        "aumf": "$254M",
        "hv9": 6.6,
@@ -7605,8 +7605,8 @@
        "idx1m": -1.05,
        "ma10": 0.0,
        "ma5": 0.55,
-       "medrank": 2113,
-       "medpct": 68.67,
+       "medrank": 2131,
+       "medpct": 68.7,
        "rank": 94,
        "aumf": "$14.14B",
        "hv9": 53.3,
@@ -7631,8 +7631,8 @@
        "idx1m": 0.03,
        "ma10": 0.16,
        "ma5": 0.98,
-       "medrank": 2021,
-       "medpct": 65.68,
+       "medrank": 2038,
+       "medpct": 65.7,
        "rank": 95,
        "aumf": "$59M",
        "hv9": 40.9,
@@ -7657,8 +7657,8 @@
        "idx1m": -2.36,
        "ma10": -0.27,
        "ma5": 0.24,
-       "medrank": 2269,
-       "medpct": 73.74,
+       "medrank": 2284,
+       "medpct": 73.63,
        "rank": 96,
        "aumf": "$163M",
        "hv9": 31.3,
@@ -7683,8 +7683,8 @@
        "idx1m": 1.48,
        "ma10": 0.25,
        "ma5": 0.92,
-       "medrank": 2105,
-       "medpct": 68.41,
+       "medrank": 2123,
+       "medpct": 68.44,
        "rank": 97,
        "aumf": "$5.85B",
        "hv9": 42.3,
@@ -7709,8 +7709,8 @@
        "idx1m": -3.29,
        "ma10": -0.27,
        "ma5": 0.01,
-       "medrank": 2409,
-       "medpct": 78.29,
+       "medrank": 2430,
+       "medpct": 78.34,
        "rank": 98,
        "aumf": "$887M",
        "hv9": 20.4,
@@ -7735,12 +7735,12 @@
        "idx1m": -2.34,
        "ma10": -0.3,
        "ma5": 0.03,
-       "medrank": 2387,
-       "medpct": 77.58,
+       "medrank": 2402,
+       "medpct": 77.43,
        "rank": 99,
        "aumf": "$173M",
        "hv9": 30.5,
-       "avgvol": 34073
+       "avgvol": 34070
       },
       {
        "symbol": "CTA",
@@ -7761,8 +7761,8 @@
        "idx1m": -9.74,
        "ma10": 0.03,
        "ma5": 1.25,
-       "medrank": 2349,
-       "medpct": 76.34,
+       "medrank": 2369,
+       "medpct": 76.37,
        "rank": 100,
        "aumf": "$1.08B",
        "hv9": 31.3,
@@ -7787,8 +7787,8 @@
        "idx1m": -2.96,
        "ma10": 0.08,
        "ma5": 0.69,
-       "medrank": 2108,
-       "medpct": 68.51,
+       "medrank": 2126,
+       "medpct": 68.54,
        "rank": 101,
        "aumf": "$18.93B",
        "hv9": 51.2,
@@ -7813,8 +7813,8 @@
        "idx1m": -7.52,
        "ma10": 0.06,
        "ma5": 1.4,
-       "medrank": 2035,
-       "medpct": 66.14,
+       "medrank": 2052,
+       "medpct": 66.15,
        "rank": 102,
        "aumf": "$170M",
        "hv9": 97.1,
@@ -7839,8 +7839,8 @@
        "idx1m": -2.1,
        "ma10": -0.12,
        "ma5": 0.74,
-       "medrank": 2421,
-       "medpct": 78.68,
+       "medrank": 2441,
+       "medpct": 78.69,
        "rank": 103,
        "aumf": "$31M",
        "hv9": 33.1,
@@ -7865,8 +7865,8 @@
        "idx1m": -3.45,
        "ma10": -0.21,
        "ma5": 0.54,
-       "medrank": 2419,
-       "medpct": 78.62,
+       "medrank": 2438,
+       "medpct": 78.59,
        "rank": 104,
        "aumf": "$3.78B",
        "hv9": 31.1,
@@ -7891,8 +7891,8 @@
        "idx1m": -4.33,
        "ma10": 0.09,
        "ma5": 0.75,
-       "medrank": 2152,
-       "medpct": 69.94,
+       "medrank": 2170,
+       "medpct": 69.95,
        "rank": 105,
        "aumf": "$15.12B",
        "hv9": 57.1,
@@ -7917,8 +7917,8 @@
        "idx1m": -18.38,
        "ma10": -0.38,
        "ma5": 3.62,
-       "medrank": 2126,
-       "medpct": 69.09,
+       "medrank": 2146,
+       "medpct": 69.18,
        "rank": 106,
        "aumf": "$470M",
        "hv9": 142.8,
@@ -7943,12 +7943,12 @@
        "idx1m": -1.72,
        "ma10": 0.03,
        "ma5": 0.65,
-       "medrank": 2520,
-       "medpct": 81.9,
+       "medrank": 2541,
+       "medpct": 81.91,
        "rank": 107,
        "aumf": "$13M",
        "hv9": 28.4,
-       "avgvol": 1679
+       "avgvol": 1680
       },
       {
        "symbol": "QQQA",
@@ -7969,8 +7969,8 @@
        "idx1m": -5.64,
        "ma10": 0.4,
        "ma5": 1.15,
-       "medrank": 2340,
-       "medpct": 76.05,
+       "medrank": 2358,
+       "medpct": 76.02,
        "rank": 108,
        "aumf": "$36M",
        "hv9": 70.0,
@@ -7995,8 +7995,8 @@
        "idx1m": -0.6,
        "ma10": -0.24,
        "ma5": 0.48,
-       "medrank": 2347,
-       "medpct": 76.28,
+       "medrank": 2366,
+       "medpct": 76.27,
        "rank": 109,
        "aumf": "$499M",
        "hv9": 38.3,
@@ -8021,8 +8021,8 @@
        "idx1m": -4.99,
        "ma10": -0.35,
        "ma5": 0.3,
-       "medrank": 2508,
-       "medpct": 81.51,
+       "medrank": 2526,
+       "medpct": 81.43,
        "rank": 110,
        "aumf": "$1.05B",
        "hv9": 41.7,
@@ -8047,8 +8047,8 @@
        "idx1m": -2.04,
        "ma10": -0.29,
        "ma5": -0.09,
-       "medrank": 2740,
-       "medpct": 89.05,
+       "medrank": 2762,
+       "medpct": 89.04,
        "rank": 111,
        "aumf": "$154M",
        "hv9": 12.2,
@@ -8073,8 +8073,8 @@
        "idx1m": -0.49,
        "ma10": -0.23,
        "ma5": 0.54,
-       "medrank": 2614,
-       "medpct": 84.95,
+       "medrank": 2637,
+       "medpct": 85.01,
        "rank": 112,
        "aumf": "$166M",
        "hv9": 26.4,
@@ -8099,8 +8099,8 @@
        "idx1m": -0.91,
        "ma10": -0.2,
        "ma5": 0.6,
-       "medrank": 2749,
-       "medpct": 89.34,
+       "medrank": 2774,
+       "medpct": 89.43,
        "rank": 113,
        "aumf": "$25M",
        "hv9": 21.4,
@@ -8125,12 +8125,12 @@
        "idx1m": -8.71,
        "ma10": -0.74,
        "ma5": -1.05,
-       "medrank": 2562,
-       "medpct": 83.26,
+       "medrank": 2583,
+       "medpct": 83.27,
        "rank": 114,
        "aumf": "$16M",
        "hv9": 21.1,
-       "avgvol": 4084
+       "avgvol": 4080
       },
       {
        "symbol": "SVOL",
@@ -8151,8 +8151,8 @@
        "idx1m": -9.88,
        "ma10": -0.46,
        "ma5": 1.03,
-       "medrank": 2758,
-       "medpct": 89.63,
+       "medrank": 2782,
+       "medpct": 89.68,
        "rank": 115,
        "aumf": "$470M",
        "hv9": 55.8,
@@ -8177,7 +8177,7 @@
        "idx1m": -7.65,
        "ma10": 0.1,
        "ma5": 0.63,
-       "medrank": 2842,
+       "medrank": 2865,
        "medpct": 92.36,
        "rank": 116,
        "aumf": "$51M",
@@ -8203,8 +8203,8 @@
        "idx1m": -9.89,
        "ma10": -0.94,
        "ma5": 1.62,
-       "medrank": 2959,
-       "medpct": 96.17,
+       "medrank": 2984,
+       "medpct": 96.2,
        "rank": 117,
        "aumf": "$21M",
        "hv9": 65.6,
@@ -8237,11 +8237,11 @@
        "ma10": -0.05,
        "ma5": 0.21,
        "medrank": 26,
-       "medpct": 4.06,
+       "medpct": 4.02,
        "rank": 1,
        "aumf": "C$49M",
        "hv9": 16.9,
-       "avgvol": 11732
+       "avgvol": 11730
       },
       {
        "symbol": "FGLS.NE",
@@ -8263,10 +8263,10 @@
        "ma10": -0.27,
        "ma5": -1.02,
        "medrank": 11,
-       "medpct": 1.72,
+       "medpct": 1.7,
        "rank": 2,
        "aumf": "C$68M",
-       "hv9": 33.2,
+       "hv9": 29.2,
        "avgvol": 111272
       },
       {
@@ -8289,11 +8289,11 @@
        "ma10": 0.22,
        "ma5": 0.57,
        "medrank": 74,
-       "medpct": 11.56,
+       "medpct": 11.44,
        "rank": 3,
        "aumf": "C$170M",
        "hv9": 18.1,
-       "avgvol": 11524
+       "avgvol": 11520
       },
       {
        "symbol": "FLSA.NE",
@@ -8315,10 +8315,10 @@
        "ma10": -0.04,
        "ma5": 0.35,
        "medrank": 69,
-       "medpct": 10.78,
+       "medpct": 10.66,
        "rank": 4,
        "aumf": "C$292M",
-       "hv9": 8.9,
+       "hv9": 8.8,
        "avgvol": 34265
       },
       {
@@ -8340,7 +8340,7 @@
        "idx1m": 2.8,
        "ma10": -0.24,
        "ma5": 0.18,
-       "medrank": 91,
+       "medrank": 92,
        "medpct": 14.22,
        "rank": 5,
        "aumf": "C$5M",
@@ -8367,7 +8367,7 @@
        "ma10": -0.03,
        "ma5": 0.24,
        "medrank": 73,
-       "medpct": 11.41,
+       "medpct": 11.28,
        "rank": 6,
        "aumf": "C$220M",
        "hv9": 23.2,
@@ -8392,12 +8392,12 @@
        "idx1m": 1.82,
        "ma10": -0.03,
        "ma5": 0.09,
-       "medrank": 104,
-       "medpct": 16.25,
+       "medrank": 106,
+       "medpct": 16.38,
        "rank": 7,
        "aumf": "C$347M",
        "hv9": 5.8,
-       "avgvol": 7836
+       "avgvol": 6540
       },
       {
        "symbol": "PFMN.TO",
@@ -8419,11 +8419,11 @@
        "ma10": 0.22,
        "ma5": 0.29,
        "medrank": 92,
-       "medpct": 14.37,
+       "medpct": 14.22,
        "rank": 8,
        "aumf": "C$699M",
        "hv9": 9.8,
-       "avgvol": 14377
+       "avgvol": 14380
       },
       {
        "symbol": "PFAE.TO",
@@ -8444,12 +8444,12 @@
        "idx1m": 1.49,
        "ma10": 0.12,
        "ma5": 0.81,
-       "medrank": 95,
+       "medrank": 96,
        "medpct": 14.84,
        "rank": 9,
        "aumf": "C$71M",
        "hv9": 24.5,
-       "avgvol": 8521
+       "avgvol": 8520
       },
       {
        "symbol": "ZPW.TO",
@@ -8470,12 +8470,12 @@
        "idx1m": 2.45,
        "ma10": 0.04,
        "ma5": 0.11,
-       "medrank": 110,
-       "medpct": 17.19,
+       "medrank": 112,
+       "medpct": 17.31,
        "rank": 10,
        "aumf": "C$111M",
        "hv9": 26.6,
-       "avgvol": 9854
+       "avgvol": 9850
       },
       {
        "symbol": "ZWU.TO",
@@ -8496,12 +8496,12 @@
        "idx1m": 4.8,
        "ma10": 0.18,
        "ma5": 0.14,
-       "medrank": 198,
-       "medpct": 30.94,
+       "medrank": 200,
+       "medpct": 30.91,
        "rank": 11,
        "aumf": "C$2.22B",
        "hv9": 7.4,
-       "avgvol": 281804
+       "avgvol": 281800
       },
       {
        "symbol": "QBTL.TO",
@@ -8522,12 +8522,12 @@
        "idx1m": 4.02,
        "ma10": -0.38,
        "ma5": -1.11,
-       "medrank": 203,
-       "medpct": 31.72,
+       "medrank": 205,
+       "medpct": 31.68,
        "rank": 12,
        "aumf": "C$213M",
        "hv9": 35.1,
-       "avgvol": 3793
+       "avgvol": 3790
       },
       {
        "symbol": "ZWH.TO",
@@ -8548,12 +8548,12 @@
        "idx1m": 0.11,
        "ma10": -0.04,
        "ma5": 0.28,
-       "medrank": 263,
-       "medpct": 41.09,
+       "medrank": 266,
+       "medpct": 41.11,
        "rank": 13,
        "aumf": "C$1.13B",
        "hv9": 27.1,
-       "avgvol": 16805
+       "avgvol": 16810
       },
       {
        "symbol": "HCA.TO",
@@ -8574,8 +8574,8 @@
        "idx1m": -4.08,
        "ma10": -0.87,
        "ma5": 0.18,
-       "medrank": 331,
-       "medpct": 51.72,
+       "medrank": 335,
+       "medpct": 51.78,
        "rank": 14,
        "aumf": "C$96M",
        "hv9": 29.1,
@@ -8600,11 +8600,11 @@
        "idx1m": -0.4,
        "ma10": 0.04,
        "ma5": 0.7,
-       "medrank": 309,
-       "medpct": 48.28,
+       "medrank": 312,
+       "medpct": 48.22,
        "rank": 15,
        "aumf": "C$2.43B",
-       "hv9": 18.4,
+       "hv9": 17.5,
        "avgvol": 12060
       },
       {
@@ -8626,12 +8626,12 @@
        "idx1m": -3.52,
        "ma10": -0.07,
        "ma5": 0.57,
-       "medrank": 380,
-       "medpct": 59.38,
+       "medrank": 384,
+       "medpct": 59.35,
        "rank": 16,
        "aumf": "C$612M",
-       "hv9": 18.8,
-       "avgvol": 57314
+       "hv9": 14.6,
+       "avgvol": 51464
       },
       {
        "symbol": "DANC.TO",
@@ -8652,8 +8652,8 @@
        "idx1m": 3.5,
        "ma10": -0.04,
        "ma5": -0.23,
-       "medrank": 445,
-       "medpct": 69.53,
+       "medrank": 450,
+       "medpct": 69.55,
        "rank": 17,
        "aumf": "C$182M",
        "hv9": 2.6,
@@ -8678,12 +8678,12 @@
        "idx1m": 0.36,
        "ma10": 0.06,
        "ma5": 0.0,
-       "medrank": 356,
-       "medpct": 55.62,
+       "medrank": 360,
+       "medpct": 55.64,
        "rank": 18,
        "aumf": "C$145M",
        "hv9": 32.3,
-       "avgvol": 645
+       "avgvol": 650
       },
       {
        "symbol": "WXM.TO",
@@ -8704,12 +8704,12 @@
        "idx1m": -0.92,
        "ma10": 0.12,
        "ma5": 0.79,
-       "medrank": 411,
-       "medpct": 64.22,
+       "medrank": 415,
+       "medpct": 64.14,
        "rank": 19,
        "aumf": "C$1.05B",
        "hv9": 23.5,
-       "avgvol": 19894
+       "avgvol": 19890
       },
       {
        "symbol": "XMTM.TO",
@@ -8730,12 +8730,12 @@
        "idx1m": -2.38,
        "ma10": 0.21,
        "ma5": 1.39,
-       "medrank": 421,
-       "medpct": 65.78,
+       "medrank": 425,
+       "medpct": 65.69,
        "rank": 20,
        "aumf": "C$28M",
        "hv9": 56.1,
-       "avgvol": 4367
+       "avgvol": 4370
       },
       {
        "symbol": "VMO.TO",
@@ -8756,12 +8756,12 @@
        "idx1m": -2.42,
        "ma10": 0.0,
        "ma5": 0.74,
-       "medrank": 455,
-       "medpct": 71.09,
+       "medrank": 460,
+       "medpct": 71.1,
        "rank": 21,
        "aumf": "C$471M",
        "hv9": 66.2,
-       "avgvol": 11813
+       "avgvol": 11812
       },
       {
        "symbol": "CCOM.TO",
@@ -8782,12 +8782,12 @@
        "idx1m": -0.74,
        "ma10": 0.02,
        "ma5": 0.2,
-       "medrank": 508,
-       "medpct": 79.38,
+       "medrank": 514,
+       "medpct": 79.44,
        "rank": 22,
        "aumf": "C$357M",
        "hv9": 4.7,
-       "avgvol": 10804
+       "avgvol": 10800
       },
       {
        "symbol": "FCIM.NE",
@@ -8808,11 +8808,11 @@
        "idx1m": -1.74,
        "ma10": 0.06,
        "ma5": 0.79,
-       "medrank": 490,
-       "medpct": 76.56,
+       "medrank": 497,
+       "medpct": 76.82,
        "rank": 23,
        "aumf": "C$1.67B",
-       "hv9": 24.6,
+       "hv9": 23.3,
        "avgvol": 219167
       }
      ]
@@ -9080,11 +9080,11 @@
        "ma10": 0.32,
        "ma5": 0.26,
        "medrank": 6,
-       "medpct": 0.94,
+       "medpct": 0.93,
        "rank": 1,
        "aumf": "C$757M",
        "hv9": 13.3,
-       "avgvol": 845536
+       "avgvol": 845540
       },
       {
        "symbol": "XID.TO",
@@ -9106,11 +9106,11 @@
        "ma10": 0.23,
        "ma5": 0.1,
        "medrank": 8,
-       "medpct": 1.25,
+       "medpct": 1.24,
        "rank": 2,
        "aumf": "C$130M",
        "hv9": 21.5,
-       "avgvol": 4061
+       "avgvol": 4060
       },
       {
        "symbol": "CDZ.TO",
@@ -9132,11 +9132,11 @@
        "ma10": 0.14,
        "ma5": 0.45,
        "medrank": 30,
-       "medpct": 4.69,
+       "medpct": 4.64,
        "rank": 3,
        "aumf": "C$1.27B",
        "hv9": 11.0,
-       "avgvol": 13563
+       "avgvol": 13560
       },
       {
        "symbol": "CUD.TO",
@@ -9158,7 +9158,7 @@
        "ma10": -0.12,
        "ma5": 0.13,
        "medrank": 29,
-       "medpct": 4.53,
+       "medpct": 4.48,
        "rank": 4,
        "aumf": "C$244M",
        "hv9": 15.5,
@@ -9184,11 +9184,11 @@
        "ma10": -0.13,
        "ma5": -0.49,
        "medrank": 38,
-       "medpct": 5.94,
+       "medpct": 5.87,
        "rank": 5,
        "aumf": "C$450M",
        "hv9": 17.2,
-       "avgvol": 109984
+       "avgvol": 109980
       },
       {
        "symbol": "XEI.TO",
@@ -9210,7 +9210,7 @@
        "ma10": -0.07,
        "ma5": 0.23,
        "medrank": 77,
-       "medpct": 12.03,
+       "medpct": 11.9,
        "rank": 6,
        "aumf": "C$4.41B",
        "hv9": 8.9,
@@ -9235,12 +9235,12 @@
        "idx1m": -0.22,
        "ma10": -0.16,
        "ma5": 0.12,
-       "medrank": 80,
-       "medpct": 12.5,
+       "medrank": 81,
+       "medpct": 12.52,
        "rank": 7,
        "aumf": "C$2.61B",
        "hv9": 13.0,
-       "avgvol": 37592
+       "avgvol": 37590
       },
       {
        "symbol": "XUS.TO",
@@ -9261,12 +9261,12 @@
        "idx1m": 1.71,
        "ma10": 0.08,
        "ma5": 0.56,
-       "medrank": 120,
-       "medpct": 18.75,
+       "medrank": 122,
+       "medpct": 18.86,
        "rank": 8,
        "aumf": "C$13.34B",
        "hv9": 37.0,
-       "avgvol": 234177
+       "avgvol": 234180
       },
       {
        "symbol": "XWD.TO",
@@ -9287,12 +9287,12 @@
        "idx1m": 1.58,
        "ma10": 0.04,
        "ma5": 0.53,
-       "medrank": 155,
-       "medpct": 24.22,
+       "medrank": 157,
+       "medpct": 24.27,
        "rank": 9,
        "aumf": "C$1.74B",
        "hv9": 33.7,
-       "avgvol": 65896
+       "avgvol": 65900
       },
       {
        "symbol": "XEQT.TO",
@@ -9313,12 +9313,12 @@
        "idx1m": 1.4,
        "ma10": 0.03,
        "ma5": 0.6,
-       "medrank": 176,
-       "medpct": 27.5,
+       "medrank": 179,
+       "medpct": 27.67,
        "rank": 10,
        "aumf": "C$23.91B",
        "hv9": 30.7,
-       "avgvol": 1533455
+       "avgvol": 1533460
       },
       {
        "symbol": "XIT.TO",
@@ -9339,12 +9339,12 @@
        "idx1m": -2.55,
        "ma10": -0.09,
        "ma5": 1.26,
-       "medrank": 154,
-       "medpct": 24.06,
+       "medrank": 155,
+       "medpct": 23.96,
        "rank": 11,
        "aumf": "C$669M",
        "hv9": 52.1,
-       "avgvol": 17351
+       "avgvol": 17350
       },
       {
        "symbol": "XGRO.TO",
@@ -9365,12 +9365,12 @@
        "idx1m": 1.42,
        "ma10": 0.03,
        "ma5": 0.45,
-       "medrank": 193,
-       "medpct": 30.16,
+       "medrank": 195,
+       "medpct": 30.14,
        "rank": 12,
        "aumf": "C$5.23B",
        "hv9": 27.1,
-       "avgvol": 153029
+       "avgvol": 153030
       },
       {
        "symbol": "XIU.TO",
@@ -9391,12 +9391,12 @@
        "idx1m": -0.94,
        "ma10": -0.2,
        "ma5": 0.34,
-       "medrank": 226,
-       "medpct": 35.31,
+       "medrank": 228,
+       "medpct": 35.24,
        "rank": 13,
        "aumf": "C$23.11B",
        "hv9": 21.9,
-       "avgvol": 5665633
+       "avgvol": 5665630
       },
       {
        "symbol": "XBAL.TO",
@@ -9417,12 +9417,12 @@
        "idx1m": 1.56,
        "ma10": 0.03,
        "ma5": 0.3,
-       "medrank": 209,
-       "medpct": 32.66,
+       "medrank": 211,
+       "medpct": 32.61,
        "rank": 14,
        "aumf": "C$3.55B",
        "hv9": 19.0,
-       "avgvol": 105236
+       "avgvol": 105240
       },
       {
        "symbol": "XIC.TO",
@@ -9443,12 +9443,12 @@
        "idx1m": 0.25,
        "ma10": -0.08,
        "ma5": 0.61,
-       "medrank": 209,
-       "medpct": 32.66,
+       "medrank": 211,
+       "medpct": 32.61,
        "rank": 15,
        "aumf": "C$35.26B",
        "hv9": 22.9,
-       "avgvol": 912097
+       "avgvol": 912100
       },
       {
        "symbol": "XEG.TO",
@@ -9469,12 +9469,12 @@
        "idx1m": -10.01,
        "ma10": -0.07,
        "ma5": 1.08,
-       "medrank": 163,
-       "medpct": 25.47,
+       "medrank": 165,
+       "medpct": 25.5,
        "rank": 16,
        "aumf": "C$2.48B",
        "hv9": 17.5,
-       "avgvol": 1406573
+       "avgvol": 1406570
       },
       {
        "symbol": "GCNS.TO",
@@ -9495,8 +9495,8 @@
        "idx1m": 0.06,
        "ma10": -0.17,
        "ma5": 0.41,
-       "medrank": 213.0,
-       "medpct": 33.28,
+       "medrank": 215.0,
+       "medpct": 33.23,
        "rank": 17,
        "aumf": "C$90M",
        "hv9": 14.5,
@@ -9521,12 +9521,12 @@
        "idx1m": 5.4,
        "ma10": 0.21,
        "ma5": -0.05,
-       "medrank": 313,
-       "medpct": 48.91,
+       "medrank": 317,
+       "medpct": 49.0,
        "rank": 18,
        "aumf": "C$1.05B",
        "hv9": 12.6,
-       "avgvol": 369663
+       "avgvol": 369660
       },
       {
        "symbol": "XCNS.TO",
@@ -9547,12 +9547,12 @@
        "idx1m": 1.57,
        "ma10": 0.02,
        "ma5": 0.15,
-       "medrank": 265,
-       "medpct": 41.41,
+       "medrank": 268,
+       "medpct": 41.42,
        "rank": 19,
        "aumf": "C$449M",
        "hv9": 11.9,
-       "avgvol": 21901
+       "avgvol": 21900
       },
       {
        "symbol": "XFN.TO",
@@ -9573,12 +9573,12 @@
        "idx1m": -2.37,
        "ma10": -0.39,
        "ma5": -0.09,
-       "medrank": 284,
-       "medpct": 44.38,
+       "medrank": 287,
+       "medpct": 44.36,
        "rank": 20,
        "aumf": "C$2.13B",
        "hv9": 21.6,
-       "avgvol": 141494
+       "avgvol": 141490
       },
       {
        "symbol": "XEF.TO",
@@ -9599,12 +9599,12 @@
        "idx1m": 1.58,
        "ma10": -0.04,
        "ma5": 0.43,
-       "medrank": 243,
-       "medpct": 37.97,
+       "medrank": 244,
+       "medpct": 37.71,
        "rank": 21,
        "aumf": "C$24.23B",
        "hv9": 25.5,
-       "avgvol": 362364
+       "avgvol": 362360
       },
       {
        "symbol": "FIE.TO",
@@ -9625,12 +9625,12 @@
        "idx1m": -1.18,
        "ma10": -0.3,
        "ma5": -0.15,
-       "medrank": 294,
-       "medpct": 45.94,
+       "medrank": 297,
+       "medpct": 45.9,
        "rank": 22,
        "aumf": "C$1.35B",
        "hv9": 16.4,
-       "avgvol": 74163
+       "avgvol": 74170
       },
       {
        "symbol": "GBAL.TO",
@@ -9651,12 +9651,12 @@
        "idx1m": 0.46,
        "ma10": 0.0,
        "ma5": 0.33,
-       "medrank": 314,
-       "medpct": 49.06,
+       "medrank": 317,
+       "medpct": 49.0,
        "rank": 23,
        "aumf": "C$299M",
        "hv9": 23.6,
-       "avgvol": 1398
+       "avgvol": 1400
       },
       {
        "symbol": "GGRO.TO",
@@ -9677,12 +9677,12 @@
        "idx1m": 0.62,
        "ma10": 0.01,
        "ma5": 0.48,
-       "medrank": 312,
-       "medpct": 48.75,
+       "medrank": 315,
+       "medpct": 48.69,
        "rank": 24,
        "aumf": "C$271M",
        "hv9": 31.1,
-       "avgvol": 4224
+       "avgvol": 4220
       },
       {
        "symbol": "XSP.TO",
@@ -9703,12 +9703,12 @@
        "idx1m": -0.75,
        "ma10": 0.09,
        "ma5": 0.54,
-       "medrank": 294,
-       "medpct": 45.94,
+       "medrank": 297,
+       "medpct": 45.9,
        "rank": 25,
        "aumf": "C$15.75B",
        "hv9": 36.5,
-       "avgvol": 521048
+       "avgvol": 521050
       },
       {
        "symbol": "XINC.TO",
@@ -9729,8 +9729,8 @@
        "idx1m": 1.57,
        "ma10": 0.0,
        "ma5": -0.01,
-       "medrank": 318,
-       "medpct": 49.69,
+       "medrank": 321,
+       "medpct": 49.61,
        "rank": 26,
        "aumf": "C$128M",
        "hv9": 6.3,
@@ -9755,8 +9755,8 @@
        "idx1m": -0.17,
        "ma10": 0.03,
        "ma5": 0.66,
-       "medrank": 301,
-       "medpct": 47.03,
+       "medrank": 304,
+       "medpct": 46.99,
        "rank": 27,
        "aumf": "C$305M",
        "hv9": 40.2,
@@ -9781,12 +9781,12 @@
        "idx1m": 1.53,
        "ma10": -0.03,
        "ma5": -0.1,
-       "medrank": 324,
-       "medpct": 50.62,
+       "medrank": 328,
+       "medpct": 50.7,
        "rank": 28,
        "aumf": "C$782M",
        "hv9": 2.9,
-       "avgvol": 14817
+       "avgvol": 14820
       },
       {
        "symbol": "XBB.TO",
@@ -9807,12 +9807,12 @@
        "idx1m": 1.47,
        "ma10": -0.04,
        "ma5": -0.2,
-       "medrank": 363,
+       "medrank": 367,
        "medpct": 56.72,
        "rank": 29,
        "aumf": "C$10.93B",
        "hv9": 6.2,
-       "avgvol": 233707
+       "avgvol": 233710
       },
       {
        "symbol": "XLB.TO",
@@ -9833,12 +9833,12 @@
        "idx1m": 1.48,
        "ma10": -0.01,
        "ma5": -0.28,
-       "medrank": 384,
-       "medpct": 60.0,
+       "medrank": 389,
+       "medpct": 60.12,
        "rank": 30,
        "aumf": "C$856M",
        "hv9": 10.7,
-       "avgvol": 42908
+       "avgvol": 42910
       },
       {
        "symbol": "XGGB.NE",
@@ -9859,11 +9859,11 @@
        "idx1m": 1.25,
        "ma10": 0.01,
        "ma5": -0.11,
-       "medrank": 396,
-       "medpct": 61.88,
+       "medrank": 401,
+       "medpct": 61.98,
        "rank": 31,
        "aumf": "C$352M",
-       "hv9": 7.8,
+       "hv9": 6.1,
        "avgvol": 25338
       },
       {
@@ -9885,12 +9885,12 @@
        "idx1m": 1.32,
        "ma10": -0.05,
        "ma5": -0.09,
-       "medrank": 392,
-       "medpct": 61.25,
+       "medrank": 397,
+       "medpct": 61.36,
        "rank": 32,
        "aumf": "C$938M",
        "hv9": 3.1,
-       "avgvol": 13546
+       "avgvol": 13550
       },
       {
        "symbol": "XCB.TO",
@@ -9911,8 +9911,8 @@
        "idx1m": 1.4,
        "ma10": -0.05,
        "ma5": -0.12,
-       "medrank": 392,
-       "medpct": 61.25,
+       "medrank": 397,
+       "medpct": 61.36,
        "rank": 33,
        "aumf": "C$3.75B",
        "hv9": 4.1,
@@ -9937,12 +9937,12 @@
        "idx1m": 2.9,
        "ma10": 0.34,
        "ma5": 1.29,
-       "medrank": 305,
-       "medpct": 47.66,
+       "medrank": 309,
+       "medpct": 47.76,
        "rank": 34,
        "aumf": "C$4.63B",
        "hv9": 54.4,
-       "avgvol": 113516
+       "avgvol": 113520
       },
       {
        "symbol": "XQQ.TO",
@@ -9963,12 +9963,12 @@
        "idx1m": -1.61,
        "ma10": 0.2,
        "ma5": 1.01,
-       "medrank": 358,
-       "medpct": 55.94,
+       "medrank": 362,
+       "medpct": 55.95,
        "rank": 35,
        "aumf": "C$5.48B",
        "hv9": 54.0,
-       "avgvol": 615907
+       "avgvol": 615910
       },
       {
        "symbol": "XCH.TO",
@@ -9989,12 +9989,12 @@
        "idx1m": -0.07,
        "ma10": -0.38,
        "ma5": 0.2,
-       "medrank": 479,
-       "medpct": 74.84,
+       "medrank": 485,
+       "medpct": 74.96,
        "rank": 36,
        "aumf": "C$164M",
        "hv9": 27.7,
-       "avgvol": 17336
+       "avgvol": 17340
       },
       {
        "symbol": "CGL.TO",
@@ -10015,8 +10015,8 @@
        "idx1m": -5.58,
        "ma10": -0.68,
        "ma5": 0.32,
-       "medrank": 589,
-       "medpct": 92.03,
+       "medrank": 596,
+       "medpct": 92.12,
        "rank": 37,
        "aumf": "C$1.83B",
        "hv9": 38.6,
@@ -10041,12 +10041,12 @@
        "idx1m": -11.09,
        "ma10": -0.93,
        "ma5": 1.27,
-       "medrank": 610,
-       "medpct": 95.31,
+       "medrank": 617,
+       "medpct": 95.36,
        "rank": 38,
        "aumf": "C$315M",
        "hv9": 72.2,
-       "avgvol": 132286
+       "avgvol": 132290
       }
      ]
     }
@@ -10312,8 +10312,8 @@
        "idx1m": -3.03,
        "ma10": 0.21,
        "ma5": 1.06,
-       "medrank": 676,
-       "medpct": 21.97,
+       "medrank": 684,
+       "medpct": 22.05,
        "rank": 1,
        "aumf": "$345M",
        "hv9": 43.6,
@@ -10338,8 +10338,8 @@
        "idx1m": -1.91,
        "ma10": -0.08,
        "ma5": 0.24,
-       "medrank": 1414,
-       "medpct": 45.95,
+       "medrank": 1428,
+       "medpct": 46.03,
        "rank": 2,
        "aumf": "$663M",
        "hv9": 48.9,
@@ -10364,8 +10364,8 @@
        "idx1m": 2.46,
        "ma10": 0.18,
        "ma5": 1.02,
-       "medrank": 1395,
-       "medpct": 45.34,
+       "medrank": 1407,
+       "medpct": 45.36,
        "rank": 3,
        "aumf": "$4.71B",
        "hv9": 46.8,
@@ -10390,7 +10390,7 @@
        "idx1m": -1.37,
        "ma10": 0.15,
        "ma5": 0.76,
-       "medrank": 1720,
+       "medrank": 1734,
        "medpct": 55.9,
        "rank": 4,
        "aumf": "$29M",
@@ -10416,8 +10416,8 @@
        "idx1m": -2.77,
        "ma10": 0.34,
        "ma5": 1.1,
-       "medrank": 1414,
-       "medpct": 45.95,
+       "medrank": 1428,
+       "medpct": 46.03,
        "rank": 5,
        "aumf": "$728M",
        "hv9": 68.6,
@@ -10442,8 +10442,8 @@
        "idx1m": 5.75,
        "ma10": 0.03,
        "ma5": 1.5,
-       "medrank": 1593,
-       "medpct": 51.77,
+       "medrank": 1607,
+       "medpct": 51.81,
        "rank": 6,
        "aumf": "$161M",
        "hv9": 70.4,
@@ -10468,8 +10468,8 @@
        "idx1m": 1.59,
        "ma10": 0.09,
        "ma5": 1.01,
-       "medrank": 1883,
-       "medpct": 61.2,
+       "medrank": 1897,
+       "medpct": 61.15,
        "rank": 7,
        "aumf": "$9M",
        "hv9": 50.0,
@@ -10502,11 +10502,11 @@
        "ma10": 0.32,
        "ma5": 0.26,
        "medrank": 6,
-       "medpct": 0.94,
+       "medpct": 0.93,
        "rank": 1,
        "aumf": "C$757M",
        "hv9": 13.3,
-       "avgvol": 845536
+       "avgvol": 845540
       },
       {
        "symbol": "XID.TO",
@@ -10528,11 +10528,11 @@
        "ma10": 0.23,
        "ma5": 0.1,
        "medrank": 8,
-       "medpct": 1.25,
+       "medpct": 1.24,
        "rank": 2,
        "aumf": "C$130M",
        "hv9": 21.5,
-       "avgvol": 4061
+       "avgvol": 4060
       },
       {
        "symbol": "CDZ.TO",
@@ -10554,11 +10554,11 @@
        "ma10": 0.14,
        "ma5": 0.45,
        "medrank": 30,
-       "medpct": 4.69,
+       "medpct": 4.64,
        "rank": 3,
        "aumf": "C$1.27B",
        "hv9": 11.0,
-       "avgvol": 13563
+       "avgvol": 13560
       },
       {
        "symbol": "ZLB.TO",
@@ -10580,11 +10580,11 @@
        "ma10": -0.02,
        "ma5": -0.03,
        "medrank": 28,
-       "medpct": 4.38,
+       "medpct": 4.33,
        "rank": 4,
        "aumf": "C$6.29B",
        "hv9": 9.1,
-       "avgvol": 46819
+       "avgvol": 46820
       },
       {
        "symbol": "CUD.TO",
@@ -10606,7 +10606,7 @@
        "ma10": -0.12,
        "ma5": 0.13,
        "medrank": 29,
-       "medpct": 4.53,
+       "medpct": 4.48,
        "rank": 5,
        "aumf": "C$244M",
        "hv9": 15.5,
@@ -10632,11 +10632,11 @@
        "ma10": -0.13,
        "ma5": -0.49,
        "medrank": 38,
-       "medpct": 5.94,
+       "medpct": 5.87,
        "rank": 6,
        "aumf": "C$450M",
        "hv9": 17.2,
-       "avgvol": 109984
+       "avgvol": 109980
       },
       {
        "symbol": "TTTX.TO",
@@ -10658,7 +10658,7 @@
        "ma10": 0.11,
        "ma5": -0.66,
        "medrank": 12,
-       "medpct": 1.88,
+       "medpct": 1.85,
        "rank": 7,
        "aumf": "C$6M",
        "hv9": 40.4,
@@ -10684,11 +10684,11 @@
        "ma10": -0.24,
        "ma5": 0.66,
        "medrank": 52,
-       "medpct": 8.12,
+       "medpct": 8.04,
        "rank": 8,
        "aumf": "C$21M",
        "hv9": 19.2,
-       "avgvol": 1391
+       "avgvol": 1390
       },
       {
        "symbol": "VVL.TO",
@@ -10710,11 +10710,11 @@
        "ma10": -0.01,
        "ma5": 0.46,
        "medrank": 53,
-       "medpct": 8.28,
+       "medpct": 8.19,
        "rank": 9,
        "aumf": "C$925M",
        "hv9": 21.9,
-       "avgvol": 20501
+       "avgvol": 20500
       },
       {
        "symbol": "XEI.TO",
@@ -10736,7 +10736,7 @@
        "ma10": -0.07,
        "ma5": 0.23,
        "medrank": 77,
-       "medpct": 12.03,
+       "medpct": 11.9,
        "rank": 10,
        "aumf": "C$4.41B",
        "hv9": 8.9,
@@ -10762,11 +10762,11 @@
        "ma10": -0.09,
        "ma5": 0.1,
        "medrank": 71,
-       "medpct": 11.09,
+       "medpct": 10.97,
        "rank": 11,
        "aumf": "C$710M",
        "hv9": 14.0,
-       "avgvol": 29608
+       "avgvol": 29610
       },
       {
        "symbol": "XDV.TO",
@@ -10787,12 +10787,12 @@
        "idx1m": -0.22,
        "ma10": -0.16,
        "ma5": 0.12,
-       "medrank": 80,
-       "medpct": 12.5,
+       "medrank": 81,
+       "medpct": 12.52,
        "rank": 12,
        "aumf": "C$2.61B",
        "hv9": 13.0,
-       "avgvol": 37592
+       "avgvol": 37590
       },
       {
        "symbol": "XDIV.TO",
@@ -10813,12 +10813,12 @@
        "idx1m": -2.97,
        "ma10": -0.15,
        "ma5": 0.26,
-       "medrank": 98,
-       "medpct": 15.31,
+       "medrank": 99,
+       "medpct": 15.3,
        "rank": 13,
        "aumf": "C$6.59B",
        "hv9": 7.8,
-       "avgvol": 245092
+       "avgvol": 245090
       },
       {
        "symbol": "ZDV.TO",
@@ -10839,12 +10839,12 @@
        "idx1m": 0.56,
        "ma10": -0.07,
        "ma5": 0.39,
-       "medrank": 114,
-       "medpct": 17.81,
+       "medrank": 115,
+       "medpct": 17.77,
        "rank": 14,
        "aumf": "C$1.87B",
        "hv9": 15.3,
-       "avgvol": 115356
+       "avgvol": 115360
       },
       {
        "symbol": "CLU.NE",
@@ -10865,8 +10865,8 @@
        "idx1m": 0.3,
        "ma10": 0.03,
        "ma5": 0.4,
-       "medrank": 114,
-       "medpct": 17.81,
+       "medrank": 115,
+       "medpct": 17.77,
        "rank": 15,
        "aumf": "C$115M",
        "hv9": 15.1,
@@ -10891,8 +10891,8 @@
        "idx1m": 2.66,
        "ma10": -0.06,
        "ma5": 0.44,
-       "medrank": 107,
-       "medpct": 16.72,
+       "medrank": 108,
+       "medpct": 16.69,
        "rank": 16,
        "aumf": "C$2.74B",
        "hv9": 22.4,
@@ -10917,12 +10917,12 @@
        "idx1m": 2.57,
        "ma10": -0.09,
        "ma5": 0.36,
-       "medrank": 108,
-       "medpct": 16.88,
+       "medrank": 109,
+       "medpct": 16.85,
        "rank": 17,
        "aumf": "C$2.31B",
        "hv9": 19.3,
-       "avgvol": 38581
+       "avgvol": 38580
       },
       {
        "symbol": "VUN.TO",
@@ -10943,12 +10943,12 @@
        "idx1m": 1.98,
        "ma10": 0.11,
        "ma5": 0.61,
-       "medrank": 116,
-       "medpct": 18.12,
+       "medrank": 118,
+       "medpct": 18.24,
        "rank": 18,
        "aumf": "C$19.96B",
        "hv9": 37.0,
-       "avgvol": 58514
+       "avgvol": 58510
       },
       {
        "symbol": "TQCD.TO",
@@ -10969,12 +10969,12 @@
        "idx1m": 0.6,
        "ma10": -0.06,
        "ma5": 0.48,
-       "medrank": 149,
-       "medpct": 23.28,
+       "medrank": 151,
+       "medpct": 23.34,
        "rank": 19,
        "aumf": "C$3.79B",
        "hv9": 17.7,
-       "avgvol": 314366
+       "avgvol": 314370
       },
       {
        "symbol": "XUS.TO",
@@ -10995,12 +10995,12 @@
        "idx1m": 1.71,
        "ma10": 0.08,
        "ma5": 0.56,
-       "medrank": 120,
-       "medpct": 18.75,
+       "medrank": 122,
+       "medpct": 18.86,
        "rank": 20,
        "aumf": "C$13.34B",
        "hv9": 37.0,
-       "avgvol": 234177
+       "avgvol": 234180
       },
       {
        "symbol": "TPU.TO",
@@ -11021,12 +11021,12 @@
        "idx1m": 1.79,
        "ma10": 0.1,
        "ma5": 0.61,
-       "medrank": 124,
-       "medpct": 19.38,
+       "medrank": 126,
+       "medpct": 19.47,
        "rank": 21,
        "aumf": "C$6.47B",
        "hv9": 37.1,
-       "avgvol": 67067
+       "avgvol": 67070
       },
       {
        "symbol": "VXM.TO",
@@ -11047,12 +11047,12 @@
        "idx1m": 1.8,
        "ma10": -0.05,
        "ma5": 0.6,
-       "medrank": 113,
-       "medpct": 17.66,
+       "medrank": 114,
+       "medpct": 17.62,
        "rank": 22,
        "aumf": "C$1.29B",
        "hv9": 23.6,
-       "avgvol": 21964
+       "avgvol": 21960
       },
       {
        "symbol": "VFV.TO",
@@ -11073,12 +11073,12 @@
        "idx1m": 1.64,
        "ma10": 0.08,
        "ma5": 0.58,
-       "medrank": 135,
-       "medpct": 21.09,
+       "medrank": 137,
+       "medpct": 21.17,
        "rank": 23,
        "aumf": "C$35.68B",
        "hv9": 37.2,
-       "avgvol": 465418
+       "avgvol": 465420
       },
       {
        "symbol": "ZSP.TO",
@@ -11099,12 +11099,12 @@
        "idx1m": 1.55,
        "ma10": 0.07,
        "ma5": 0.55,
-       "medrank": 141,
-       "medpct": 22.03,
+       "medrank": 143,
+       "medpct": 22.1,
        "rank": 24,
        "aumf": "C$24.68B",
        "hv9": 37.3,
-       "avgvol": 273111
+       "avgvol": 273110
       },
       {
        "symbol": "XWD.TO",
@@ -11125,12 +11125,12 @@
        "idx1m": 1.58,
        "ma10": 0.04,
        "ma5": 0.53,
-       "medrank": 155,
-       "medpct": 24.22,
+       "medrank": 157,
+       "medpct": 24.27,
        "rank": 25,
        "aumf": "C$1.74B",
        "hv9": 33.7,
-       "avgvol": 65896
+       "avgvol": 65900
       },
       {
        "symbol": "XUU.TO",
@@ -11151,12 +11151,12 @@
        "idx1m": 1.8,
        "ma10": 0.1,
        "ma5": 0.59,
-       "medrank": 137,
-       "medpct": 21.41,
+       "medrank": 139,
+       "medpct": 21.48,
        "rank": 26,
        "aumf": "C$4.58B",
        "hv9": 37.6,
-       "avgvol": 83147
+       "avgvol": 83150
       },
       {
        "symbol": "VEQT.TO",
@@ -11177,8 +11177,8 @@
        "idx1m": 1.41,
        "ma10": 0.04,
        "ma5": 0.63,
-       "medrank": 169,
-       "medpct": 26.41,
+       "medrank": 171,
+       "medpct": 26.43,
        "rank": 27,
        "aumf": "C$17.84B",
        "hv9": 31.2,
@@ -11203,12 +11203,12 @@
        "idx1m": 1.4,
        "ma10": 0.03,
        "ma5": 0.6,
-       "medrank": 176,
-       "medpct": 27.5,
+       "medrank": 179,
+       "medpct": 27.67,
        "rank": 28,
        "aumf": "C$23.91B",
        "hv9": 30.7,
-       "avgvol": 1533455
+       "avgvol": 1533460
       },
       {
        "symbol": "XIT.TO",
@@ -11229,12 +11229,12 @@
        "idx1m": -2.55,
        "ma10": -0.09,
        "ma5": 1.26,
-       "medrank": 154,
-       "medpct": 24.06,
+       "medrank": 155,
+       "medpct": 23.96,
        "rank": 29,
        "aumf": "C$669M",
        "hv9": 52.1,
-       "avgvol": 17351
+       "avgvol": 17350
       },
       {
        "symbol": "XGRO.TO",
@@ -11255,12 +11255,12 @@
        "idx1m": 1.42,
        "ma10": 0.03,
        "ma5": 0.45,
-       "medrank": 193,
-       "medpct": 30.16,
+       "medrank": 195,
+       "medpct": 30.14,
        "rank": 30,
        "aumf": "C$5.23B",
        "hv9": 27.1,
-       "avgvol": 153029
+       "avgvol": 153030
       },
       {
        "symbol": "XAW.TO",
@@ -11281,12 +11281,12 @@
        "idx1m": 1.97,
        "ma10": 0.1,
        "ma5": 0.62,
-       "medrank": 169,
-       "medpct": 26.41,
+       "medrank": 171,
+       "medpct": 26.43,
        "rank": 31,
        "aumf": "C$4.55B",
        "hv9": 38.4,
-       "avgvol": 108053
+       "avgvol": 108050
       },
       {
        "symbol": "VGRO.TO",
@@ -11307,8 +11307,8 @@
        "idx1m": 1.42,
        "ma10": 0.03,
        "ma5": 0.49,
-       "medrank": 200,
-       "medpct": 31.25,
+       "medrank": 202,
+       "medpct": 31.22,
        "rank": 32,
        "aumf": "C$10.80B",
        "hv9": 25.0,
@@ -11333,12 +11333,12 @@
        "idx1m": 0.86,
        "ma10": 0.04,
        "ma5": 0.58,
-       "medrank": 151.0,
-       "medpct": 23.59,
+       "medrank": 153.5,
+       "medpct": 23.72,
        "rank": 33,
        "aumf": "C$3.36B",
        "hv9": 15.5,
-       "avgvol": 231003
+       "avgvol": 188316
       },
       {
        "symbol": "XIU.TO",
@@ -11359,12 +11359,12 @@
        "idx1m": -0.94,
        "ma10": -0.2,
        "ma5": 0.34,
-       "medrank": 226,
-       "medpct": 35.31,
+       "medrank": 228,
+       "medpct": 35.24,
        "rank": 34,
        "aumf": "C$23.11B",
        "hv9": 21.9,
-       "avgvol": 5665633
+       "avgvol": 5665630
       },
       {
        "symbol": "XBAL.TO",
@@ -11385,12 +11385,12 @@
        "idx1m": 1.56,
        "ma10": 0.03,
        "ma5": 0.3,
-       "medrank": 209,
-       "medpct": 32.66,
+       "medrank": 211,
+       "medpct": 32.61,
        "rank": 35,
        "aumf": "C$3.55B",
        "hv9": 19.0,
-       "avgvol": 105236
+       "avgvol": 105240
       },
       {
        "symbol": "HFIN.TO",
@@ -11411,12 +11411,12 @@
        "idx1m": -2.0,
        "ma10": -0.39,
        "ma5": 0.05,
-       "medrank": 152,
-       "medpct": 23.75,
+       "medrank": 153,
+       "medpct": 23.65,
        "rank": 36,
        "aumf": "C$515M",
        "hv9": 26.2,
-       "avgvol": 2931
+       "avgvol": 2930
       },
       {
        "symbol": "ZCN.TO",
@@ -11437,12 +11437,12 @@
        "idx1m": 0.23,
        "ma10": -0.08,
        "ma5": 0.64,
-       "medrank": 211,
-       "medpct": 32.97,
+       "medrank": 213,
+       "medpct": 32.92,
        "rank": 37,
        "aumf": "C$18.21B",
        "hv9": 24.2,
-       "avgvol": 381154
+       "avgvol": 381150
       },
       {
        "symbol": "XIC.TO",
@@ -11463,12 +11463,12 @@
        "idx1m": 0.25,
        "ma10": -0.08,
        "ma5": 0.61,
-       "medrank": 209,
-       "medpct": 32.66,
+       "medrank": 211,
+       "medpct": 32.61,
        "rank": 38,
        "aumf": "C$35.26B",
        "hv9": 22.9,
-       "avgvol": 912097
+       "avgvol": 912100
       },
       {
        "symbol": "TTP.TO",
@@ -11489,12 +11489,12 @@
        "idx1m": 0.1,
        "ma10": -0.09,
        "ma5": 0.65,
-       "medrank": 219,
-       "medpct": 34.22,
+       "medrank": 221,
+       "medpct": 34.16,
        "rank": 39,
        "aumf": "C$6.48B",
        "hv9": 23.8,
-       "avgvol": 98169
+       "avgvol": 98170
       },
       {
        "symbol": "XEG.TO",
@@ -11515,12 +11515,12 @@
        "idx1m": -10.01,
        "ma10": -0.07,
        "ma5": 1.08,
-       "medrank": 163,
-       "medpct": 25.47,
+       "medrank": 165,
+       "medpct": 25.5,
        "rank": 40,
        "aumf": "C$2.48B",
        "hv9": 17.5,
-       "avgvol": 1406573
+       "avgvol": 1406570
       },
       {
        "symbol": "VDY.TO",
@@ -11541,12 +11541,12 @@
        "idx1m": -3.44,
        "ma10": -0.29,
        "ma5": 0.18,
-       "medrank": 342,
-       "medpct": 53.44,
+       "medrank": 345,
+       "medpct": 53.32,
        "rank": 41,
        "aumf": "C$9.03B",
        "hv9": 14.3,
-       "avgvol": 205045
+       "avgvol": 205050
       },
       {
        "symbol": "VCN.TO",
@@ -11567,12 +11567,12 @@
        "idx1m": -0.05,
        "ma10": -0.1,
        "ma5": 0.61,
-       "medrank": 226,
-       "medpct": 35.31,
+       "medrank": 228,
+       "medpct": 35.24,
        "rank": 42,
        "aumf": "C$17.79B",
        "hv9": 24.2,
-       "avgvol": 174895
+       "avgvol": 174890
       },
       {
        "symbol": "GCNS.TO",
@@ -11593,8 +11593,8 @@
        "idx1m": 0.06,
        "ma10": -0.17,
        "ma5": 0.41,
-       "medrank": 213.0,
-       "medpct": 33.28,
+       "medrank": 215.0,
+       "medpct": 33.23,
        "rank": 43,
        "aumf": "C$90M",
        "hv9": 14.5,
@@ -11619,12 +11619,12 @@
        "idx1m": 0.14,
        "ma10": -0.11,
        "ma5": 0.63,
-       "medrank": 234,
-       "medpct": 36.56,
+       "medrank": 236,
+       "medpct": 36.48,
        "rank": 44,
        "aumf": "C$1.39B",
        "hv9": 16.5,
-       "avgvol": 17576
+       "avgvol": 17580
       },
       {
        "symbol": "XRE.TO",
@@ -11645,12 +11645,12 @@
        "idx1m": 5.4,
        "ma10": 0.21,
        "ma5": -0.05,
-       "medrank": 313,
-       "medpct": 48.91,
+       "medrank": 317,
+       "medpct": 49.0,
        "rank": 45,
        "aumf": "C$1.05B",
        "hv9": 12.6,
-       "avgvol": 369663
+       "avgvol": 369660
       },
       {
        "symbol": "XCNS.TO",
@@ -11671,12 +11671,12 @@
        "idx1m": 1.57,
        "ma10": 0.02,
        "ma5": 0.15,
-       "medrank": 265,
-       "medpct": 41.41,
+       "medrank": 268,
+       "medpct": 41.42,
        "rank": 46,
        "aumf": "C$449M",
        "hv9": 11.9,
-       "avgvol": 21901
+       "avgvol": 21900
       },
       {
        "symbol": "XFN.TO",
@@ -11697,12 +11697,12 @@
        "idx1m": -2.37,
        "ma10": -0.39,
        "ma5": -0.09,
-       "medrank": 284,
-       "medpct": 44.38,
+       "medrank": 287,
+       "medpct": 44.36,
        "rank": 47,
        "aumf": "C$2.13B",
        "hv9": 21.6,
-       "avgvol": 141494
+       "avgvol": 141490
       },
       {
        "symbol": "FCUV.TO",
@@ -11723,12 +11723,12 @@
        "idx1m": 0.54,
        "ma10": -0.09,
        "ma5": 0.42,
-       "medrank": 265,
-       "medpct": 41.41,
+       "medrank": 267,
+       "medpct": 41.27,
        "rank": 48,
        "aumf": "C$4.65B",
        "hv9": 30.2,
-       "avgvol": 102919
+       "avgvol": 102920
       },
       {
        "symbol": "TPE.TO",
@@ -11749,12 +11749,12 @@
        "idx1m": 1.49,
        "ma10": -0.03,
        "ma5": 0.45,
-       "medrank": 233,
-       "medpct": 36.41,
+       "medrank": 235,
+       "medpct": 36.32,
        "rank": 49,
        "aumf": "C$5.93B",
        "hv9": 25.4,
-       "avgvol": 41304
+       "avgvol": 41300
       },
       {
        "symbol": "ZEA.TO",
@@ -11775,12 +11775,12 @@
        "idx1m": 1.63,
        "ma10": -0.05,
        "ma5": 0.42,
-       "medrank": 234,
-       "medpct": 36.56,
+       "medrank": 236,
+       "medpct": 36.48,
        "rank": 50,
        "aumf": "C$12.71B",
        "hv9": 25.0,
-       "avgvol": 67585
+       "avgvol": 67580
       },
       {
        "symbol": "XEF.TO",
@@ -11801,12 +11801,12 @@
        "idx1m": 1.58,
        "ma10": -0.04,
        "ma5": 0.43,
-       "medrank": 243,
-       "medpct": 37.97,
+       "medrank": 244,
+       "medpct": 37.71,
        "rank": 51,
        "aumf": "C$24.23B",
        "hv9": 25.5,
-       "avgvol": 362364
+       "avgvol": 362360
       },
       {
        "symbol": "FIE.TO",
@@ -11827,12 +11827,12 @@
        "idx1m": -1.18,
        "ma10": -0.3,
        "ma5": -0.15,
-       "medrank": 294,
-       "medpct": 45.94,
+       "medrank": 297,
+       "medpct": 45.9,
        "rank": 52,
        "aumf": "C$1.35B",
        "hv9": 16.4,
-       "avgvol": 74163
+       "avgvol": 74170
       },
       {
        "symbol": "QMVP.TO",
@@ -11853,12 +11853,12 @@
        "idx1m": 0.58,
        "ma10": 0.18,
        "ma5": 1.14,
-       "medrank": 234,
-       "medpct": 36.56,
+       "medrank": 236,
+       "medpct": 36.48,
        "rank": 53,
        "aumf": "C$431M",
        "hv9": 67.4,
-       "avgvol": 37221
+       "avgvol": 37220
       },
       {
        "symbol": "FDN.TO",
@@ -11879,8 +11879,8 @@
        "idx1m": -1.31,
        "ma10": 0.26,
        "ma5": 0.64,
-       "medrank": 177,
-       "medpct": 27.66,
+       "medrank": 179,
+       "medpct": 27.67,
        "rank": 54,
        "aumf": "C$6M",
        "hv9": 48.9,
@@ -11905,12 +11905,12 @@
        "idx1m": 0.46,
        "ma10": 0.0,
        "ma5": 0.33,
-       "medrank": 314,
-       "medpct": 49.06,
+       "medrank": 317,
+       "medpct": 49.0,
        "rank": 55,
        "aumf": "C$299M",
        "hv9": 23.6,
-       "avgvol": 1398
+       "avgvol": 1400
       },
       {
        "symbol": "GGRO.TO",
@@ -11931,12 +11931,12 @@
        "idx1m": 0.62,
        "ma10": 0.01,
        "ma5": 0.48,
-       "medrank": 312,
-       "medpct": 48.75,
+       "medrank": 315,
+       "medpct": 48.69,
        "rank": 56,
        "aumf": "C$271M",
        "hv9": 31.1,
-       "avgvol": 4224
+       "avgvol": 4220
       },
       {
        "symbol": "XSP.TO",
@@ -11957,12 +11957,12 @@
        "idx1m": -0.75,
        "ma10": 0.09,
        "ma5": 0.54,
-       "medrank": 294,
-       "medpct": 45.94,
+       "medrank": 297,
+       "medpct": 45.9,
        "rank": 57,
        "aumf": "C$15.75B",
        "hv9": 36.5,
-       "avgvol": 521048
+       "avgvol": 521050
       },
       {
        "symbol": "XINC.TO",
@@ -11983,8 +11983,8 @@
        "idx1m": 1.57,
        "ma10": 0.0,
        "ma5": -0.01,
-       "medrank": 318,
-       "medpct": 49.69,
+       "medrank": 321,
+       "medpct": 49.61,
        "rank": 58,
        "aumf": "C$128M",
        "hv9": 6.3,
@@ -12009,8 +12009,8 @@
        "idx1m": -0.17,
        "ma10": 0.03,
        "ma5": 0.66,
-       "medrank": 301,
-       "medpct": 47.03,
+       "medrank": 304,
+       "medpct": 46.99,
        "rank": 59,
        "aumf": "C$305M",
        "hv9": 40.2,
@@ -12035,12 +12035,12 @@
        "idx1m": -0.85,
        "ma10": 0.08,
        "ma5": 0.57,
-       "medrank": 301,
-       "medpct": 47.03,
+       "medrank": 304,
+       "medpct": 46.99,
        "rank": 60,
        "aumf": "C$4.70B",
        "hv9": 38.4,
-       "avgvol": 43932
+       "avgvol": 43930
       },
       {
        "symbol": "VSP.TO",
@@ -12061,12 +12061,12 @@
        "idx1m": -0.74,
        "ma10": 0.08,
        "ma5": 0.53,
-       "medrank": 302,
-       "medpct": 47.19,
+       "medrank": 305,
+       "medpct": 47.14,
        "rank": 61,
        "aumf": "C$6.13B",
        "hv9": 37.2,
-       "avgvol": 136586
+       "avgvol": 136590
       },
       {
        "symbol": "VIU.TO",
@@ -12087,7 +12087,7 @@
        "idx1m": 1.43,
        "ma10": 0.04,
        "ma5": 0.63,
-       "medrank": 275,
+       "medrank": 278,
        "medpct": 42.97,
        "rank": 62,
        "aumf": "C$11.29B",
@@ -12113,12 +12113,12 @@
        "idx1m": -0.06,
        "ma10": 0.18,
        "ma5": 0.92,
-       "medrank": 284,
-       "medpct": 44.38,
+       "medrank": 287,
+       "medpct": 44.36,
        "rank": 63,
        "aumf": "C$4.86B",
        "hv9": 60.2,
-       "avgvol": 141872
+       "avgvol": 141870
       },
       {
        "symbol": "CDAY.NE",
@@ -12139,11 +12139,11 @@
        "idx1m": 1.53,
        "ma10": -0.14,
        "ma5": 0.08,
-       "medrank": 332,
-       "medpct": 51.88,
+       "medrank": 335,
+       "medpct": 51.78,
        "rank": 64,
        "aumf": "C$598M",
-       "hv9": 9.8,
+       "hv9": 9.7,
        "avgvol": 80282
       },
       {
@@ -12165,12 +12165,12 @@
        "idx1m": 0.78,
        "ma10": 0.14,
        "ma5": 1.11,
-       "medrank": 314,
-       "medpct": 49.06,
+       "medrank": 317,
+       "medpct": 49.0,
        "rank": 65,
        "aumf": "C$195M",
        "hv9": 66.3,
-       "avgvol": 6719
+       "avgvol": 6720
       },
       {
        "symbol": "ZEB.TO",
@@ -12191,12 +12191,12 @@
        "idx1m": -5.55,
        "ma10": -0.63,
        "ma5": -0.38,
-       "medrank": 472,
-       "medpct": 73.75,
+       "medrank": 477,
+       "medpct": 73.72,
        "rank": 66,
        "aumf": "C$7.90B",
        "hv9": 22.1,
-       "avgvol": 1120419
+       "avgvol": 1120420
       },
       {
        "symbol": "XEC.TO",
@@ -12217,12 +12217,12 @@
        "idx1m": 2.9,
        "ma10": 0.34,
        "ma5": 1.29,
-       "medrank": 305,
-       "medpct": 47.66,
+       "medrank": 309,
+       "medpct": 47.76,
        "rank": 67,
        "aumf": "C$4.63B",
        "hv9": 54.4,
-       "avgvol": 113516
+       "avgvol": 113520
       },
       {
        "symbol": "TECX.TO",
@@ -12243,8 +12243,8 @@
        "idx1m": -2.12,
        "ma10": 0.26,
        "ma5": 0.93,
-       "medrank": 356,
-       "medpct": 55.62,
+       "medrank": 360,
+       "medpct": 55.64,
        "rank": 68,
        "aumf": "C$16M",
        "hv9": 57.2,
@@ -12269,12 +12269,12 @@
        "idx1m": -1.61,
        "ma10": 0.2,
        "ma5": 1.01,
-       "medrank": 358,
-       "medpct": 55.94,
+       "medrank": 362,
+       "medpct": 55.95,
        "rank": 69,
        "aumf": "C$5.48B",
        "hv9": 54.0,
-       "avgvol": 615907
+       "avgvol": 615910
       },
       {
        "symbol": "ZXLK.TO",
@@ -12295,12 +12295,12 @@
        "idx1m": -3.9,
        "ma10": 0.14,
        "ma5": 1.06,
-       "medrank": 366,
+       "medrank": 370,
        "medpct": 57.19,
        "rank": 70,
        "aumf": "C$35M",
        "hv9": 71.6,
-       "avgvol": 45809
+       "avgvol": 45810
       },
       {
        "symbol": "AIQ.TO",
@@ -12321,12 +12321,12 @@
        "idx1m": -0.35,
        "ma10": 0.09,
        "ma5": 0.83,
-       "medrank": 333,
-       "medpct": 52.03,
+       "medrank": 337,
+       "medpct": 52.09,
        "rank": 71,
        "aumf": "C$38M",
        "hv9": 67.3,
-       "avgvol": 7428
+       "avgvol": 7430
       },
       {
        "symbol": "HCAL.TO",
@@ -12347,12 +12347,12 @@
        "idx1m": -7.15,
        "ma10": -0.8,
        "ma5": -0.43,
-       "medrank": 487,
-       "medpct": 76.09,
+       "medrank": 493,
+       "medpct": 76.2,
        "rank": 72,
        "aumf": "C$910M",
        "hv9": 27.3,
-       "avgvol": 115214
+       "avgvol": 115210
       },
       {
        "symbol": "XCS.TO",
@@ -12373,12 +12373,12 @@
        "idx1m": -0.38,
        "ma10": 0.16,
        "ma5": 1.24,
-       "medrank": 407,
-       "medpct": 63.59,
+       "medrank": 411,
+       "medpct": 63.52,
        "rank": 73,
        "aumf": "C$223M",
        "hv9": 28.3,
-       "avgvol": 16378
+       "avgvol": 16380
       },
       {
        "symbol": "HDIV.TO",
@@ -12399,12 +12399,12 @@
        "idx1m": -1.35,
        "ma10": -0.21,
        "ma5": 0.44,
-       "medrank": 441,
-       "medpct": 68.91,
+       "medrank": 446,
+       "medpct": 68.93,
        "rank": 74,
        "aumf": "C$1.88B",
        "hv9": 31.3,
-       "avgvol": 259778
+       "avgvol": 259780
       },
       {
        "symbol": "INAI.TO",
@@ -12425,12 +12425,12 @@
        "idx1m": -3.27,
        "ma10": 0.13,
        "ma5": 1.26,
-       "medrank": 378,
-       "medpct": 59.06,
+       "medrank": 382,
+       "medpct": 59.04,
        "rank": 75,
        "aumf": "C$31M",
        "hv9": 82.9,
-       "avgvol": 1709
+       "avgvol": 1710
       },
       {
        "symbol": "CIAI.TO",
@@ -12451,12 +12451,12 @@
        "idx1m": -1.31,
        "ma10": 0.39,
        "ma5": 1.8,
-       "medrank": 345,
-       "medpct": 53.91,
+       "medrank": 349,
+       "medpct": 53.94,
        "rank": 76,
        "aumf": "C$890M",
        "hv9": 84.8,
-       "avgvol": 32302
+       "avgvol": 32300
       },
       {
        "symbol": "HMAX.TO",
@@ -12477,12 +12477,12 @@
        "idx1m": -3.61,
        "ma10": -0.49,
        "ma5": -0.32,
-       "medrank": 470,
-       "medpct": 73.44,
+       "medrank": 477,
+       "medpct": 73.72,
        "rank": 77,
        "aumf": "C$2.55B",
        "hv9": 22.0,
-       "avgvol": 552848
+       "avgvol": 552850
       },
       {
        "symbol": "QQQT.TO",
@@ -12503,12 +12503,12 @@
        "idx1m": -3.14,
        "ma10": 0.22,
        "ma5": 1.4,
-       "medrank": 403,
-       "medpct": 62.97,
+       "medrank": 407,
+       "medpct": 62.91,
        "rank": 78,
        "aumf": "C$148M",
        "hv9": 69.7,
-       "avgvol": 9179
+       "avgvol": 9180
       },
       {
        "symbol": "XCHP.TO",
@@ -12529,8 +12529,8 @@
        "idx1m": -4.14,
        "ma10": 0.22,
        "ma5": 2.46,
-       "medrank": 371,
-       "medpct": 57.97,
+       "medrank": 375,
+       "medpct": 57.96,
        "rank": 79,
        "aumf": "C$330M",
        "hv9": 118.9,
@@ -12555,12 +12555,12 @@
        "idx1m": -2.49,
        "ma10": 0.13,
        "ma5": 1.23,
-       "medrank": 412,
-       "medpct": 64.38,
+       "medrank": 416,
+       "medpct": 64.3,
        "rank": 80,
        "aumf": "C$756M",
        "hv9": 72.9,
-       "avgvol": 78382
+       "avgvol": 78380
       },
       {
        "symbol": "DRAM.TO",
@@ -12581,12 +12581,12 @@
        "idx1m": -10.6,
        "ma10": 0.77,
        "ma5": 2.9,
-       "medrank": 641,
-       "medpct": 100.16,
+       "medrank": 648,
+       "medpct": 100.15,
        "rank": 81,
        "aumf": "C$18M",
        "hv9": 131.0,
-       "avgvol": 37184
+       "avgvol": 37180
       },
       {
        "symbol": "TLF.TO",
@@ -12607,12 +12607,12 @@
        "idx1m": -2.91,
        "ma10": 0.41,
        "ma5": 1.5,
-       "medrank": 421,
-       "medpct": 65.78,
+       "medrank": 425,
+       "medpct": 65.69,
        "rank": 82,
        "aumf": "C$133M",
        "hv9": 70.8,
-       "avgvol": 5286
+       "avgvol": 5290
       },
       {
        "symbol": "HTAE.TO",
@@ -12633,12 +12633,12 @@
        "idx1m": -3.72,
        "ma10": 0.17,
        "ma5": 1.58,
-       "medrank": 419,
-       "medpct": 65.47,
+       "medrank": 423,
+       "medpct": 65.38,
        "rank": 83,
        "aumf": "C$97M",
        "hv9": 89.0,
-       "avgvol": 50472
+       "avgvol": 50470
       },
       {
        "symbol": "ZGIN.NE",
@@ -12659,12 +12659,12 @@
        "idx1m": -2.79,
        "ma10": 0.63,
        "ma5": 1.99,
-       "medrank": 425,
-       "medpct": 66.41,
+       "medrank": 430,
+       "medpct": 66.46,
        "rank": 84,
        "aumf": "C$23M",
-       "hv9": 48.4,
-       "avgvol": 6106
+       "hv9": 46.8,
+       "avgvol": 5613
       },
       {
        "symbol": "CHPS.TO",
@@ -12685,12 +12685,12 @@
        "idx1m": -6.4,
        "ma10": -0.03,
        "ma5": 1.52,
-       "medrank": 424,
-       "medpct": 66.25,
+       "medrank": 428,
+       "medpct": 66.15,
        "rank": 85,
        "aumf": "C$324M",
        "hv9": 110.7,
-       "avgvol": 131433
+       "avgvol": 131430
       },
       {
        "symbol": "MTRX.TO",
@@ -12711,12 +12711,12 @@
        "idx1m": -2.06,
        "ma10": 0.13,
        "ma5": 1.77,
-       "medrank": 449,
-       "medpct": 70.16,
+       "medrank": 454,
+       "medpct": 70.17,
        "rank": 86,
        "aumf": "C$58M",
        "hv9": 76.3,
-       "avgvol": 5314
+       "avgvol": 5310
       },
       {
        "symbol": "TXF.TO",
@@ -12737,12 +12737,12 @@
        "idx1m": -5.75,
        "ma10": 0.16,
        "ma5": 1.58,
-       "medrank": 481,
-       "medpct": 75.16,
+       "medrank": 486,
+       "medpct": 75.12,
        "rank": 87,
        "aumf": "C$737M",
        "hv9": 69.7,
-       "avgvol": 94234
+       "avgvol": 94230
       },
       {
        "symbol": "ZGLD.TO",
@@ -12763,12 +12763,12 @@
        "idx1m": -3.26,
        "ma10": -0.66,
        "ma5": 0.32,
-       "medrank": 570,
-       "medpct": 89.06,
+       "medrank": 577,
+       "medpct": 89.18,
        "rank": 88,
        "aumf": "C$1.58B",
        "hv9": 38.3,
-       "avgvol": 52318
+       "avgvol": 52320
       },
       {
        "symbol": "SVR.TO",
@@ -12789,12 +12789,12 @@
        "idx1m": -11.09,
        "ma10": -0.93,
        "ma5": 1.27,
-       "medrank": 610,
-       "medpct": 95.31,
+       "medrank": 617,
+       "medpct": 95.36,
        "rank": 89,
        "aumf": "C$315M",
        "hv9": 72.2,
-       "avgvol": 132286
+       "avgvol": 132290
       }
      ]
     }
@@ -13447,7 +13447,7 @@
     }
    },
    "sub": "The 10 countries with the strongest single-country ETFs, ranked by the mean 11-indicator score of their funds.",
-   "foot": "41 countries scored, as of 2026-12-01. Indicators from Barchart; score is relative to the watchlist distribution. Indicator columns are averages across the funds of a country."
+   "foot": "41 countries scored, as of 2026-12-02. Indicators from Barchart; score is relative to the watchlist distribution. Indicator columns are averages across the funds of a country."
   },
   {
    "name": "Mean-Reversion Country",
@@ -13542,7 +13542,7 @@
      "Group the funds that pass by country."
     ]
    },
-   "foot": "Yahoo Finance daily prices as of 2026-12-01 (unadjusted for dividends). 198 country funds screened. A country with one passing fund out of many is a weak signal; check the Funds passing column. Not imported to any watchlist."
+   "foot": "Yahoo Finance daily prices as of 2026-12-01 (unadjusted for dividends). 214 country funds screened. A country with one passing fund out of many is a weak signal; check the Funds passing column. Not imported to any watchlist."
   },
   {
    "name": "Mean reversion",
@@ -13567,7 +13567,7 @@
        "name": "WSP Global Inc.",
        "rank": 1,
        "hv9": 35.3,
-       "avgvol": 509102
+       "avgvol": 509140
       },
       {
        "symbol": "T.TO",
@@ -13580,7 +13580,7 @@
        "name": "TELUS Corporation",
        "rank": 2,
        "hv9": 78.1,
-       "avgvol": 11935645
+       "avgvol": 11935610
       },
       {
        "symbol": "OTEX.TO",
@@ -13593,7 +13593,7 @@
        "name": "Open Text Corporation",
        "rank": 3,
        "hv9": 29.2,
-       "avgvol": 1163658
+       "avgvol": 1164190
       },
       {
        "symbol": "ENB.TO",
@@ -13606,7 +13606,7 @@
        "name": "Enbridge Inc.",
        "rank": 4,
        "hv9": 16.0,
-       "avgvol": 11675052
+       "avgvol": 11676420
       }
      ]
     },
@@ -13629,7 +13629,7 @@
        "name": "Colliers International Group Inc.",
        "rank": 1,
        "hv9": 26.5,
-       "avgvol": 81774
+       "avgvol": 81770
       },
       {
        "symbol": "PBH.TO",
@@ -13642,7 +13642,7 @@
        "name": "Premium Brands Holdings Corporation",
        "rank": 2,
        "hv9": 21.3,
-       "avgvol": 208612
+       "avgvol": 208790
       },
       {
        "symbol": "WSP.TO",
@@ -13655,7 +13655,7 @@
        "name": "WSP Global Inc.",
        "rank": 3,
        "hv9": 35.3,
-       "avgvol": 509102
+       "avgvol": 509140
       },
       {
        "symbol": "T.TO",
@@ -13668,7 +13668,7 @@
        "name": "TELUS Corporation",
        "rank": 4,
        "hv9": 78.1,
-       "avgvol": 11935645
+       "avgvol": 11935610
       },
       {
        "symbol": "OTEX.TO",
@@ -13681,7 +13681,7 @@
        "name": "Open Text Corporation",
        "rank": 5,
        "hv9": 29.2,
-       "avgvol": 1163658
+       "avgvol": 1164190
       },
       {
        "symbol": "SIA.TO",
@@ -13694,7 +13694,7 @@
        "name": "Sienna Senior Living Inc.",
        "rank": 6,
        "hv9": 13.4,
-       "avgvol": 511805
+       "avgvol": 511980
       },
       {
        "symbol": "BBUC.TO",
@@ -13707,7 +13707,7 @@
        "name": "Brookfield Business Corporation",
        "rank": 7,
        "hv9": 16.5,
-       "avgvol": 102208
+       "avgvol": 102300
       },
       {
        "symbol": "ENB.TO",
@@ -13720,7 +13720,7 @@
        "name": "Enbridge Inc.",
        "rank": 8,
        "hv9": 16.0,
-       "avgvol": 11675052
+       "avgvol": 11676420
       },
       {
        "symbol": "DIR-UN.TO",
@@ -13733,20 +13733,7 @@
        "name": "Dream Industrial Real Estate Investment Trust",
        "rank": 9,
        "hv9": 22.3,
-       "avgvol": 783311
-      },
-      {
-       "symbol": "DOO.TO",
-       "price": 87.72,
-       "chg": -0.84,
-       "vs_avg": -2.52,
-       "z": -0.22,
-       "high_ref": 82.95,
-       "vs_high": 5.75,
-       "name": "BRP Inc.",
-       "rank": 10,
-       "hv9": 24.2,
-       "avgvol": 189259
+       "avgvol": 783574
       },
       {
        "symbol": "RBA.TO",
@@ -13757,9 +13744,22 @@
        "high_ref": 117.9,
        "vs_high": 14.89,
        "name": "RB Global, Inc.",
-       "rank": 11,
+       "rank": 10,
        "hv9": 27.4,
-       "avgvol": 328221
+       "avgvol": 328750
+      },
+      {
+       "symbol": "DOO.TO",
+       "price": 87.72,
+       "chg": -0.84,
+       "vs_avg": -2.52,
+       "z": -0.22,
+       "high_ref": 82.95,
+       "vs_high": 5.75,
+       "name": "BRP Inc.",
+       "rank": 11,
+       "hv9": 24.2,
+       "avgvol": 189600
       },
       {
        "symbol": "RCH.TO",
@@ -13772,7 +13772,7 @@
        "name": "Richelieu Hardware Ltd.",
        "rank": 12,
        "hv9": 24.4,
-       "avgvol": 83115
+       "avgvol": 83510
       },
       {
        "symbol": "LSPD.TO",
@@ -13785,7 +13785,7 @@
        "name": "Lightspeed Commerce Inc.",
        "rank": 13,
        "hv9": 28.7,
-       "avgvol": 477656
+       "avgvol": 477820
       },
       {
        "symbol": "EMP-A.TO",
@@ -13798,7 +13798,7 @@
        "name": "Empire Company Limited",
        "rank": 14,
        "hv9": 30.6,
-       "avgvol": 409435
+       "avgvol": 409900
       },
       {
        "symbol": "KMP-UN.TO",
@@ -13811,7 +13811,7 @@
        "name": "Killam Apartment REIT",
        "rank": 15,
        "hv9": 15.6,
-       "avgvol": 280285
+       "avgvol": 280521
       },
       {
        "symbol": "SRU-UN.TO",
@@ -13824,7 +13824,7 @@
        "name": "SmartCentres Real Estate Investment Trust",
        "rank": 16,
        "hv9": 13.8,
-       "avgvol": 439782
+       "avgvol": 440130
       }
      ]
     },
@@ -14242,15 +14242,15 @@
        "name": "Tesla (TSLA) Yield Shares Purpose ETF",
        "category": "Consumer Discretionary",
        "aum": 403603100,
-       "price": 17.96,
-       "chg": 2.63,
-       "vs_avg": -8.11,
-       "z": -0.44,
+       "price": 17.5,
+       "chg": 3.49,
+       "vs_avg": -10.59,
+       "z": -0.58,
        "high_ref": 16.67,
-       "vs_high": 7.74,
+       "vs_high": 4.98,
        "rank": 1,
-       "hv9": 32.5,
-       "avgvol": 263098
+       "hv9": 31.0,
+       "avgvol": 234010
       },
       {
        "symbol": "RING.TO",
@@ -14265,7 +14265,7 @@
        "vs_high": 5.35,
        "rank": 2,
        "hv9": 32.4,
-       "avgvol": 1217271
+       "avgvol": 1217270
       },
       {
        "symbol": "ZRE.TO",
@@ -14280,7 +14280,7 @@
        "vs_high": 0.45,
        "rank": 3,
        "hv9": 10.5,
-       "avgvol": 27884
+       "avgvol": 27880
       },
       {
        "symbol": "XRE.TO",
@@ -14295,7 +14295,7 @@
        "vs_high": 2.57,
        "rank": 4,
        "hv9": 12.6,
-       "avgvol": 369663
+       "avgvol": 369660
       },
       {
        "symbol": "UMAX.TO",
@@ -14310,7 +14310,7 @@
        "vs_high": 5.42,
        "rank": 5,
        "hv9": 5.7,
-       "avgvol": 468062
+       "avgvol": 468060
       },
       {
        "symbol": "HUTL.TO",
@@ -14325,7 +14325,7 @@
        "vs_high": 2.61,
        "rank": 6,
        "hv9": 15.4,
-       "avgvol": 27249
+       "avgvol": 27250
       },
       {
        "symbol": "ZWU.TO",
@@ -14340,7 +14340,7 @@
        "vs_high": 3.31,
        "rank": 7,
        "hv9": 7.4,
-       "avgvol": 281804
+       "avgvol": 281800
       }
      ]
     }
@@ -14988,7 +14988,7 @@
        "vs_high": 2.57,
        "rank": 1,
        "hv9": 12.6,
-       "avgvol": 369663
+       "avgvol": 369660
       }
      ]
     }
