@@ -13542,7 +13542,7 @@
      "Group the funds that pass by country."
     ]
    },
-   "foot": "Yahoo Finance daily prices as of 2026-12-01 (unadjusted for dividends). 214 country funds screened. A country with one passing fund out of many is a weak signal; check the Funds passing column. Not imported to any watchlist."
+   "foot": "Yahoo Finance daily prices as of 2026-12-01 (unadjusted for dividends). 198 country funds screened. A country with one passing fund out of many is a weak signal; check the Funds passing column. Not imported to any watchlist."
   },
   {
    "name": "Mean reversion",
@@ -13736,19 +13736,6 @@
        "avgvol": 783574
       },
       {
-       "symbol": "RBA.TO",
-       "price": 135.45,
-       "chg": -1.23,
-       "vs_avg": -2.52,
-       "z": -0.25,
-       "high_ref": 117.9,
-       "vs_high": 14.89,
-       "name": "RB Global, Inc.",
-       "rank": 10,
-       "hv9": 27.4,
-       "avgvol": 328750
-      },
-      {
        "symbol": "DOO.TO",
        "price": 87.72,
        "chg": -0.84,
@@ -13757,9 +13744,22 @@
        "high_ref": 82.95,
        "vs_high": 5.75,
        "name": "BRP Inc.",
-       "rank": 11,
+       "rank": 10,
        "hv9": 24.2,
        "avgvol": 189600
+      },
+      {
+       "symbol": "RBA.TO",
+       "price": 135.45,
+       "chg": -1.23,
+       "vs_avg": -2.52,
+       "z": -0.25,
+       "high_ref": 117.9,
+       "vs_high": 14.89,
+       "name": "RB Global, Inc.",
+       "rank": 11,
+       "hv9": 27.4,
+       "avgvol": 328750
       },
       {
        "symbol": "RCH.TO",
@@ -14243,9 +14243,9 @@
        "category": "Consumer Discretionary",
        "aum": 403603100,
        "price": 17.5,
-       "chg": 3.49,
-       "vs_avg": -10.59,
-       "z": -0.58,
+       "chg": 0.0,
+       "vs_avg": -10.46,
+       "z": -0.57,
        "high_ref": 16.67,
        "vs_high": 4.98,
        "rank": 1,
