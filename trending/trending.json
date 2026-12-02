@@ -14420,12 +14420,12 @@
        "name": "Invesco India ETF",
        "category": "India Equity",
        "aum": 95074280,
-       "price": 20.775,
-       "chg": -0.36,
-       "vs_avg": -2.12,
-       "z": -0.24,
+       "price": 20.7809,
+       "chg": -0.33,
+       "vs_avg": -2.09,
+       "z": -0.23,
        "high_ref": 19.47,
-       "vs_high": 6.7,
+       "vs_high": 6.73,
        "rank": 5,
        "hv9": 20.0,
        "avgvol": 66001
@@ -14861,15 +14861,34 @@
        "price": 47.28,
        "chg": 0.51,
        "avgvol": 13205,
+       "high_today": 47.44,
        "high_ref": 47.26,
-       "vs_high": 0.04,
+       "vs_high": 0.38,
+       "close_vs_high": 0.04,
+       "closed_above": true,
        "rank": 1,
        "hv9": 9.2
+      },
+      {
+       "symbol": "XUT.TO",
+       "name": "iShares S&P/TSX Capped Utilities Index ETF",
+       "category": "Utilities",
+       "aum": 758917500,
+       "price": 38.9,
+       "chg": 0.83,
+       "avgvol": 859543,
+       "high_today": 39.065,
+       "high_ref": 39.04,
+       "vs_high": 0.06,
+       "close_vs_high": -0.36,
+       "closed_above": false,
+       "rank": 2,
+       "hv9": 12.9
       }
      ]
     }
    ],
-   "count": 1,
+   "count": 2,
    "cols": [
     {
      "k": "rank",
@@ -14924,23 +14943,33 @@
      "type": "moneyc"
     },
     {
+     "k": "high_today",
+     "t": "Latest high",
+     "type": "price"
+    },
+    {
      "k": "high_ref",
      "t": "85D high",
      "type": "price"
     },
     {
      "k": "vs_high",
-     "t": "vs 85D high",
+     "t": "High vs 85D high",
+     "type": "pct"
+    },
+    {
+     "k": "close_vs_high",
+     "t": "Close vs 85D high",
      "type": "pct"
     }
    ],
    "defaultSort": "vs_high",
    "defaultDir": -1,
-   "sub": "The hardcoded RBC / iShares Canada ETFs on the Trending RBC ETFs tab whose latest close is above the highest daily high of the previous 85 trading sessions (a Donchian-channel breakout). An empty table means no fund is above its 85-day high.",
+   "sub": "The hardcoded RBC / iShares Canada ETFs on the Trending RBC ETFs tab whose latest high is above the highest daily high of the previous 85 trading sessions (a Donchian-channel breakout; an intraday touch counts). The Close vs 85D high column shows whether the close also finished above it. An empty table means no fund is above its 85-day high.",
    "method": {
     "title": "How funds are selected",
     "logic": [
-     "A fund qualifies when its latest close is above the highest daily High of the 85 sessions before the latest bar (the latest bar is not part of the channel). Sorted by how far the close sits above that high.",
+     "A fund qualifies when the latest High (the high of the latest session, intraday included) is above the highest daily High of the 85 sessions before the latest bar (the latest bar is not part of the channel). Sorted by how far the latest high sits above that level; the close is shown alongside.",
      "Universe: the 38 RBC / iShares ETFs on the Trending RBC ETFs tab (36 have a current Yahoo price and 86+ bars). No AUM, volume or bond filter, because the list is hardcoded; edit CUSTOM in .tools/trending_etf_top.py to change it."
     ]
    },
