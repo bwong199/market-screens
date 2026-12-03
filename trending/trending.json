@@ -50,7 +50,7 @@
      "rank": 1,
      "on_watchlist": true,
      "hv9": 20.0,
-     "avgvol": 329132
+     "avgvol": 329130
     },
     {
      "symbol": "BBH",
@@ -76,7 +76,7 @@
      "rank": 2,
      "on_watchlist": true,
      "hv9": 35.6,
-     "avgvol": 31015
+     "avgvol": 31020
     },
     {
      "symbol": "IHAK",
@@ -102,7 +102,7 @@
      "rank": 3,
      "on_watchlist": true,
      "hv9": 40.5,
-     "avgvol": 350795
+     "avgvol": 350810
     },
     {
      "symbol": "IBB",
@@ -128,7 +128,7 @@
      "rank": 4,
      "on_watchlist": true,
      "hv9": 39.9,
-     "avgvol": 2342145
+     "avgvol": 2343330
     },
     {
      "symbol": "FBT",
@@ -154,7 +154,7 @@
      "rank": 5,
      "on_watchlist": true,
      "hv9": 35.3,
-     "avgvol": 65342
+     "avgvol": 65340
     },
     {
      "symbol": "IBBQ",
@@ -180,7 +180,7 @@
      "rank": 6,
      "on_watchlist": true,
      "hv9": 38.4,
-     "avgvol": 62418
+     "avgvol": 62420
     },
     {
      "symbol": "PHO",
@@ -206,7 +206,7 @@
      "rank": 7,
      "on_watchlist": true,
      "hv9": 22.6,
-     "avgvol": 107658
+     "avgvol": 107660
     },
     {
      "symbol": "UUP",
@@ -232,7 +232,7 @@
      "rank": 8,
      "on_watchlist": true,
      "hv9": 5.1,
-     "avgvol": 2007446
+     "avgvol": 2007450
     },
     {
      "symbol": "PSCH",
@@ -258,7 +258,7 @@
      "rank": 9,
      "on_watchlist": true,
      "hv9": 29.8,
-     "avgvol": 26474
+     "avgvol": 27130
     },
     {
      "symbol": "MEDI",
@@ -284,7 +284,7 @@
      "rank": 10,
      "on_watchlist": true,
      "hv9": 36.5,
-     "avgvol": 7475
+     "avgvol": 7470
     },
     {
      "symbol": "XVTS",
@@ -310,7 +310,7 @@
      "rank": 11,
      "on_watchlist": false,
      "hv9": 85.4,
-     "avgvol": 10681
+     "avgvol": 10680
     },
     {
      "symbol": "PBPH",
@@ -362,7 +362,7 @@
      "rank": 13,
      "on_watchlist": false,
      "hv9": 35.3,
-     "avgvol": 205371
+     "avgvol": 205370
     },
     {
      "symbol": "FIW",
@@ -388,7 +388,7 @@
      "rank": 14,
      "on_watchlist": true,
      "hv9": 21.6,
-     "avgvol": 59774
+     "avgvol": 59770
     },
     {
      "symbol": "USDU",
@@ -414,7 +414,7 @@
      "rank": 15,
      "on_watchlist": true,
      "hv9": 2.4,
-     "avgvol": 576085
+     "avgvol": 576090
     },
     {
      "symbol": "BHDG",
@@ -440,7 +440,7 @@
      "rank": 16,
      "on_watchlist": true,
      "hv9": 59.5,
-     "avgvol": 16882
+     "avgvol": 16900
     },
     {
      "symbol": "XBOX",
@@ -466,7 +466,7 @@
      "rank": 17,
      "on_watchlist": true,
      "hv9": 0.7,
-     "avgvol": 49852
+     "avgvol": 49890
     },
     {
      "symbol": "SELV",
@@ -492,7 +492,7 @@
      "rank": 18,
      "on_watchlist": true,
      "hv9": 15.3,
-     "avgvol": 15398
+     "avgvol": 15400
     },
     {
      "symbol": "AGNG",
@@ -518,7 +518,7 @@
      "rank": 19,
      "on_watchlist": true,
      "hv9": 21.6,
-     "avgvol": 11772
+     "avgvol": 11770
     },
     {
      "symbol": "SGVA",
@@ -544,7 +544,7 @@
      "rank": 20,
      "on_watchlist": true,
      "hv9": 0.3,
-     "avgvol": 25325
+     "avgvol": 25330
     },
     {
      "symbol": "UBIQ",
@@ -570,7 +570,7 @@
      "rank": 21,
      "on_watchlist": false,
      "hv9": 23.1,
-     "avgvol": 9693
+     "avgvol": 9690
     },
     {
      "symbol": "AIBF",
@@ -596,7 +596,7 @@
      "rank": 22,
      "on_watchlist": true,
      "hv9": 19.0,
-     "avgvol": 78095
+     "avgvol": 78100
     },
     {
      "symbol": "BUG",
@@ -622,7 +622,7 @@
      "rank": 23,
      "on_watchlist": true,
      "hv9": 49.1,
-     "avgvol": 4984400
+     "avgvol": 4985240
     },
     {
      "symbol": "FTXH",
@@ -648,7 +648,7 @@
      "rank": 24,
      "on_watchlist": true,
      "hv9": 30.4,
-     "avgvol": 190398
+     "avgvol": 190400
     },
     {
      "symbol": "CZA",
@@ -674,7 +674,7 @@
      "rank": 25,
      "on_watchlist": false,
      "hv9": 19.6,
-     "avgvol": 6987
+     "avgvol": 6990
     },
     {
      "symbol": "PJP",
@@ -700,7 +700,7 @@
      "rank": 26,
      "on_watchlist": true,
      "hv9": 29.3,
-     "avgvol": 39271
+     "avgvol": 39270
     },
     {
      "symbol": "SRHQ",
@@ -752,7 +752,7 @@
      "rank": 28,
      "on_watchlist": true,
      "hv9": 15.1,
-     "avgvol": 1964323
+     "avgvol": 1964320
     },
     {
      "symbol": "BOXX",
@@ -778,7 +778,7 @@
      "rank": 29,
      "on_watchlist": true,
      "hv9": 0.4,
-     "avgvol": 4227068
+     "avgvol": 4227660
     },
     {
      "symbol": "CBOX",
@@ -804,7 +804,7 @@
      "rank": 30,
      "on_watchlist": false,
      "hv9": 0.6,
-     "avgvol": 234831
+     "avgvol": 234830
     },
     {
      "symbol": "KBWP",
@@ -830,7 +830,7 @@
      "rank": 31,
      "on_watchlist": true,
      "hv9": 18.6,
-     "avgvol": 40614
+     "avgvol": 40610
     },
     {
      "symbol": "BENJ",
@@ -856,7 +856,7 @@
      "rank": 32,
      "on_watchlist": false,
      "hv9": 0.5,
-     "avgvol": 20034
+     "avgvol": 20030
     },
     {
      "symbol": "HACK",
@@ -882,7 +882,7 @@
      "rank": 33,
      "on_watchlist": true,
      "hv9": 45.6,
-     "avgvol": 670189
+     "avgvol": 670270
     },
     {
      "symbol": "LGLV",
@@ -908,7 +908,7 @@
      "rank": 34,
      "on_watchlist": false,
      "hv9": 14.9,
-     "avgvol": 26181
+     "avgvol": 26180
     },
     {
      "symbol": "COWS",
@@ -934,7 +934,7 @@
      "rank": 35,
      "on_watchlist": true,
      "hv9": 23.4,
-     "avgvol": 14754
+     "avgvol": 14760
     },
     {
      "symbol": "RSPH",
@@ -960,7 +960,7 @@
      "rank": 36,
      "on_watchlist": true,
      "hv9": 24.0,
-     "avgvol": 1046359
+     "avgvol": 1046360
     },
     {
      "symbol": "GLIX",
@@ -986,7 +986,7 @@
      "rank": 37,
      "on_watchlist": false,
      "hv9": 12.6,
-     "avgvol": 16848
+     "avgvol": 16850
     },
     {
      "symbol": "SDY",
@@ -1012,7 +1012,7 @@
      "rank": 38,
      "on_watchlist": true,
      "hv9": 16.1,
-     "avgvol": 214462
+     "avgvol": 214460
     },
     {
      "symbol": "TOAK",
@@ -1038,7 +1038,7 @@
      "rank": 39,
      "on_watchlist": false,
      "hv9": 0.6,
-     "avgvol": 25995
+     "avgvol": 26000
     },
     {
      "symbol": "GXPS",
@@ -1064,7 +1064,7 @@
      "rank": 40,
      "on_watchlist": true,
      "hv9": 18.6,
-     "avgvol": 28219
+     "avgvol": 28220
     },
     {
      "symbol": "HDV",
@@ -1090,7 +1090,7 @@
      "rank": 41,
      "on_watchlist": true,
      "hv9": 13.8,
-     "avgvol": 5907399
+     "avgvol": 5907490
     },
     {
      "symbol": "MSSS",
@@ -1116,7 +1116,7 @@
      "rank": 42,
      "on_watchlist": false,
      "hv9": 28.3,
-     "avgvol": 15464
+     "avgvol": 15460
     },
     {
      "symbol": "ZDEK",
@@ -1168,7 +1168,7 @@
      "rank": 44,
      "on_watchlist": false,
      "hv9": 17.5,
-     "avgvol": 10872
+     "avgvol": 10870
     },
     {
      "symbol": "IHE",
@@ -1194,7 +1194,7 @@
      "rank": 45,
      "on_watchlist": true,
      "hv9": 26.3,
-     "avgvol": 283841
+     "avgvol": 283850
     },
     {
      "symbol": "VDC",
@@ -1220,7 +1220,7 @@
      "rank": 46,
      "on_watchlist": true,
      "hv9": 17.2,
-     "avgvol": 230747
+     "avgvol": 230820
     },
     {
      "symbol": "MMAX",
@@ -1272,7 +1272,7 @@
      "rank": 48,
      "on_watchlist": true,
      "hv9": 17.2,
-     "avgvol": 324877
+     "avgvol": 324880
     },
     {
      "symbol": "HUSV",
@@ -1298,7 +1298,7 @@
      "rank": 49,
      "on_watchlist": false,
      "hv9": 17.1,
-     "avgvol": 10544
+     "avgvol": 10540
     },
     {
      "symbol": "FMED",
@@ -1350,7 +1350,7 @@
      "rank": 1777,
      "on_watchlist": false,
      "hv9": 6.7,
-     "avgvol": 217783
+     "avgvol": 217780
     },
     {
      "symbol": "CEW",
@@ -1376,7 +1376,7 @@
      "rank": 1793,
      "on_watchlist": false,
      "hv9": 6.1,
-     "avgvol": 8566
+     "avgvol": 8570
     },
     {
      "symbol": "FXC",
@@ -1402,7 +1402,7 @@
      "rank": 1809,
      "on_watchlist": false,
      "hv9": 5.5,
-     "avgvol": 20215
+     "avgvol": 20220
     },
     {
      "symbol": "FXB",
@@ -1428,7 +1428,7 @@
      "rank": 2265,
      "on_watchlist": false,
      "hv9": 5.2,
-     "avgvol": 31968
+     "avgvol": 31970
     },
     {
      "symbol": "UDN",
@@ -1454,7 +1454,7 @@
      "rank": 2611,
      "on_watchlist": false,
      "hv9": 5.4,
-     "avgvol": 95426
+     "avgvol": 95430
     },
     {
      "symbol": "FXF",
@@ -1480,7 +1480,7 @@
      "rank": 2631,
      "on_watchlist": false,
      "hv9": 8.8,
-     "avgvol": 143442
+     "avgvol": 143440
     },
     {
      "symbol": "FXE",
@@ -1506,7 +1506,7 @@
      "rank": 2747,
      "on_watchlist": false,
      "hv9": 5.7,
-     "avgvol": 71581
+     "avgvol": 71580
     },
     {
      "symbol": "FXA",
@@ -1532,7 +1532,7 @@
      "rank": 2767,
      "on_watchlist": false,
      "hv9": 7.4,
-     "avgvol": 13975
+     "avgvol": 13980
     }
    ],
    "cols": [
@@ -1795,7 +1795,7 @@
      "rank": 1,
      "on_watchlist": true,
      "hv9": 12.9,
-     "avgvol": 859543
+     "avgvol": 859540
     },
     {
      "symbol": "ZUT.TO",
@@ -1821,7 +1821,7 @@
      "rank": 2,
      "on_watchlist": true,
      "hv9": 11.5,
-     "avgvol": 53178
+     "avgvol": 53180
     },
     {
      "symbol": "TDOC.TO",
@@ -1847,7 +1847,7 @@
      "rank": 3,
      "on_watchlist": true,
      "hv9": 17.2,
-     "avgvol": 20132
+     "avgvol": 20130
     },
     {
      "symbol": "ZGHC.NE",
@@ -1872,7 +1872,7 @@
      "medpct": 2.17,
      "rank": 4,
      "on_watchlist": true,
-     "hv9": 7.7,
+     "hv9": 7.3,
      "avgvol": 7780
     },
     {
@@ -1898,7 +1898,7 @@
      "medpct": 1.71,
      "rank": 5,
      "on_watchlist": true,
-     "hv9": 15.2,
+     "hv9": 14.6,
      "avgvol": 43323
     },
     {
@@ -1925,7 +1925,7 @@
      "rank": 6,
      "on_watchlist": true,
      "hv9": 9.6,
-     "avgvol": 19008
+     "avgvol": 19010
     },
     {
      "symbol": "FGCV.TO",
@@ -1951,7 +1951,7 @@
      "rank": 7,
      "on_watchlist": true,
      "hv9": 10.4,
-     "avgvol": 35844
+     "avgvol": 35840
     },
     {
      "symbol": "SMVP-U.TO",
@@ -1976,7 +1976,7 @@
      "medpct": 1.71,
      "rank": 8,
      "on_watchlist": false,
-     "hv9": 16.9,
+     "hv9": 18.4,
      "avgvol": 8051
     },
     {
@@ -2029,7 +2029,7 @@
      "rank": 10,
      "on_watchlist": true,
      "hv9": 15.9,
-     "avgvol": 174556
+     "avgvol": 174560
     },
     {
      "symbol": "CQLU.NE",
@@ -2106,7 +2106,7 @@
      "medpct": 3.42,
      "rank": 13,
      "on_watchlist": true,
-     "hv9": 17.2,
+     "hv9": 29.1,
      "avgvol": 5000
     },
     {
@@ -2133,7 +2133,7 @@
      "rank": 14,
      "on_watchlist": true,
      "hv9": 9.2,
-     "avgvol": 13205
+     "avgvol": 13200
     },
     {
      "symbol": "TCLV.TO",
@@ -2159,7 +2159,7 @@
      "rank": 15,
      "on_watchlist": false,
      "hv9": 7.4,
-     "avgvol": 8432
+     "avgvol": 8430
     },
     {
      "symbol": "ZLB.TO",
@@ -2185,7 +2185,7 @@
      "rank": 16,
      "on_watchlist": true,
      "hv9": 8.8,
-     "avgvol": 45033
+     "avgvol": 45030
     },
     {
      "symbol": "FLVU.NE",
@@ -2237,7 +2237,7 @@
      "rank": 18,
      "on_watchlist": true,
      "hv9": 19.9,
-     "avgvol": 14123
+     "avgvol": 14120
     },
     {
      "symbol": "ZST-L.TO",
@@ -2289,7 +2289,7 @@
      "rank": 20,
      "on_watchlist": false,
      "hv9": 45.1,
-     "avgvol": 9636
+     "avgvol": 9640
     },
     {
      "symbol": "ZLH.TO",
@@ -2315,7 +2315,7 @@
      "rank": 21,
      "on_watchlist": true,
      "hv9": 12.8,
-     "avgvol": 14892
+     "avgvol": 14890
     },
     {
      "symbol": "HSUV-U.TO",
@@ -2341,7 +2341,7 @@
      "rank": 22,
      "on_watchlist": true,
      "hv9": 0.7,
-     "avgvol": 13505
+     "avgvol": 13500
     },
     {
      "symbol": "BITI.TO",
@@ -2393,7 +2393,7 @@
      "rank": 24,
      "on_watchlist": true,
      "hv9": 15.0,
-     "avgvol": 22469
+     "avgvol": 22470
     },
     {
      "symbol": "MFUN.TO",
@@ -2419,7 +2419,7 @@
      "rank": 25,
      "on_watchlist": false,
      "hv9": 21.1,
-     "avgvol": 9895
+     "avgvol": 9900
     },
     {
      "symbol": "FCGS.NE",
@@ -2444,7 +2444,7 @@
      "medpct": 5.75,
      "rank": 26,
      "on_watchlist": false,
-     "hv9": 9.1,
+     "hv9": 9.0,
      "avgvol": 71576
     },
     {
@@ -2471,7 +2471,7 @@
      "rank": 27,
      "on_watchlist": true,
      "hv9": 20.8,
-     "avgvol": 142863
+     "avgvol": 142860
     },
     {
      "symbol": "WSHR.NE",
@@ -2523,7 +2523,7 @@
      "rank": 29,
      "on_watchlist": false,
      "hv9": 12.5,
-     "avgvol": 7865
+     "avgvol": 7860
     },
     {
      "symbol": "FGLS.NE",
@@ -2548,7 +2548,7 @@
      "medpct": 2.02,
      "rank": 30,
      "on_watchlist": true,
-     "hv9": 32.6,
+     "hv9": 29.2,
      "avgvol": 131298
     },
     {
@@ -2575,7 +2575,7 @@
      "rank": 31,
      "on_watchlist": true,
      "hv9": 19.4,
-     "avgvol": 15139
+     "avgvol": 15140
     },
     {
      "symbol": "FMAE.TO",
@@ -2601,7 +2601,7 @@
      "rank": 32,
      "on_watchlist": true,
      "hv9": 15.6,
-     "avgvol": 11791
+     "avgvol": 11790
     },
     {
      "symbol": "XEI.TO",
@@ -2627,7 +2627,7 @@
      "rank": 33,
      "on_watchlist": true,
      "hv9": 8.8,
-     "avgvol": 299014
+     "avgvol": 299010
     },
     {
      "symbol": "XST.TO",
@@ -2653,7 +2653,7 @@
      "rank": 34,
      "on_watchlist": true,
      "hv9": 16.0,
-     "avgvol": 102861
+     "avgvol": 102860
     },
     {
      "symbol": "ZDIV.TO",
@@ -2678,8 +2678,8 @@
      "medpct": 9.63,
      "rank": 35,
      "on_watchlist": false,
-     "hv9": 11.2,
-     "avgvol": 9890
+     "hv9": 10.4,
+     "avgvol": 9850
     },
     {
      "symbol": "CQLC.NE",
@@ -2704,7 +2704,7 @@
      "medpct": 7.3,
      "rank": 36,
      "on_watchlist": false,
-     "hv9": 10.4,
+     "hv9": 8.2,
      "avgvol": 903
     },
     {
@@ -2731,7 +2731,7 @@
      "rank": 37,
      "on_watchlist": false,
      "hv9": 25.4,
-     "avgvol": 17313
+     "avgvol": 17310
     },
     {
      "symbol": "ZUQ.TO",
@@ -2757,7 +2757,7 @@
      "rank": 38,
      "on_watchlist": true,
      "hv9": 27.3,
-     "avgvol": 22716
+     "avgvol": 22720
     },
     {
      "symbol": "CTUE-U.NE",
@@ -2782,7 +2782,7 @@
      "medpct": 3.73,
      "rank": 39,
      "on_watchlist": false,
-     "hv9": 1.7,
+     "hv9": 1.5,
      "avgvol": 7761
     },
     {
@@ -2809,7 +2809,7 @@
      "rank": 40,
      "on_watchlist": true,
      "hv9": 45.2,
-     "avgvol": 66669
+     "avgvol": 66670
     },
     {
      "symbol": "PFLS.TO",
@@ -2835,7 +2835,7 @@
      "rank": 41,
      "on_watchlist": true,
      "hv9": 18.5,
-     "avgvol": 11941
+     "avgvol": 11940
     },
     {
      "symbol": "HISA-L.NE",
@@ -2887,7 +2887,7 @@
      "rank": 43,
      "on_watchlist": true,
      "hv9": 13.9,
-     "avgvol": 29462
+     "avgvol": 29460
     },
     {
      "symbol": "TINF.TO",
@@ -2913,7 +2913,7 @@
      "rank": 44,
      "on_watchlist": true,
      "hv9": 13.5,
-     "avgvol": 76344
+     "avgvol": 76350
     },
     {
      "symbol": "GIGD.TO",
@@ -2939,7 +2939,7 @@
      "rank": 45,
      "on_watchlist": false,
      "hv9": 28.3,
-     "avgvol": 6307
+     "avgvol": 6310
     },
     {
      "symbol": "FCIL.NE",
@@ -2991,7 +2991,7 @@
      "rank": 47,
      "on_watchlist": true,
      "hv9": 5.8,
-     "avgvol": 1362019
+     "avgvol": 1362020
     },
     {
      "symbol": "ZEQ.TO",
@@ -3017,7 +3017,7 @@
      "rank": 48,
      "on_watchlist": false,
      "hv9": 17.7,
-     "avgvol": 6674
+     "avgvol": 6670
     },
     {
      "symbol": "FLVC.NE",
@@ -3042,7 +3042,7 @@
      "medpct": 9.32,
      "rank": 49,
      "on_watchlist": false,
-     "hv9": 5.9,
+     "hv9": 4.3,
      "avgvol": 3055
     },
     {
@@ -3321,7 +3321,7 @@
      "chg": -0.5,
      "indices": "RUT(1971):3,7/11",
      "hv9": 35.1,
-     "avgvol": 2812023
+     "avgvol": 2812020
     },
     {
      "rank": 2,
@@ -3336,7 +3336,7 @@
      "chg": 0.8,
      "indices": "RUT(1971):4,6/11",
      "hv9": 66.8,
-     "avgvol": 773208
+     "avgvol": 773210
     },
     {
      "rank": 3,
@@ -3351,7 +3351,7 @@
      "chg": 3.7,
      "indices": "RUT(1971):6,6/11",
      "hv9": 52.3,
-     "avgvol": 1492312
+     "avgvol": 1493110
     },
     {
      "rank": 4,
@@ -3366,7 +3366,7 @@
      "chg": 5.5,
      "indices": "RMC(817):3,6/11 \u00b7 SP400(399):3,10/11",
      "hv9": 59.6,
-     "avgvol": 3468054
+     "avgvol": 3468120
     },
     {
      "rank": 5,
@@ -3381,7 +3381,7 @@
      "chg": 2.2,
      "indices": "SP500(502):3,6/11",
      "hv9": 17.8,
-     "avgvol": 1228508
+     "avgvol": 1228510
     },
     {
      "rank": 6,
@@ -3396,7 +3396,7 @@
      "chg": 6.1,
      "indices": "RUT(1971):12,5/11",
      "hv9": 59.4,
-     "avgvol": 387373
+     "avgvol": 387370
     },
     {
      "rank": 7,
@@ -3411,7 +3411,7 @@
      "chg": 10.0,
      "indices": "RUT(1971):13,4/11",
      "hv9": 72.7,
-     "avgvol": 977357
+     "avgvol": 977890
     },
     {
      "rank": 8,
@@ -3426,7 +3426,7 @@
      "chg": 3.2,
      "indices": "SPIADR(144):1,10/11",
      "hv9": 41.7,
-     "avgvol": 3300352
+     "avgvol": 3300350
     },
     {
      "rank": 9,
@@ -3441,7 +3441,7 @@
      "chg": 1.1,
      "indices": "RUT(1971):14,7/11",
      "hv9": 78.8,
-     "avgvol": 2802397
+     "avgvol": 2802400
     },
     {
      "rank": 10,
@@ -3456,7 +3456,7 @@
      "chg": 0.2,
      "indices": "RUT(1971):16,6/11",
      "hv9": 39.5,
-     "avgvol": 1272680
+     "avgvol": 1274330
     },
     {
      "rank": 11,
@@ -3471,7 +3471,7 @@
      "chg": 3.3,
      "indices": "RUT(1971):16,4/11",
      "hv9": 49.8,
-     "avgvol": 1644878
+     "avgvol": 1648450
     },
     {
      "rank": 12,
@@ -3486,7 +3486,7 @@
      "chg": 0.3,
      "indices": "SP400(399):4,8/11 \u00b7 RMC(817):7,7/11",
      "hv9": 26.3,
-     "avgvol": 1734477
+     "avgvol": 1734480
     },
     {
      "rank": 13,
@@ -3501,7 +3501,7 @@
      "chg": 2.1,
      "indices": "RUT(1971):19,4/11",
      "hv9": 156.2,
-     "avgvol": 2944591
+     "avgvol": 2944600
     },
     {
      "rank": 14,
@@ -3516,7 +3516,7 @@
      "chg": 1.9,
      "indices": "RUT(1971):19,4/11",
      "hv9": 71.2,
-     "avgvol": 2496713
+     "avgvol": 2496760
     },
     {
      "rank": 15,
@@ -3531,7 +3531,7 @@
      "chg": 6.2,
      "indices": "SP500(502):5,6/11 \u00b7 RMC(817):9,5/11",
      "hv9": 70.1,
-     "avgvol": 10737087
+     "avgvol": 10737920
     },
     {
      "rank": 16,
@@ -3546,7 +3546,7 @@
      "chg": 3.1,
      "indices": "SP400(399):4,8/11 \u00b7 RUT(1971):23,2/11",
      "hv9": 17.6,
-     "avgvol": 458556
+     "avgvol": 459100
     },
     {
      "rank": 17,
@@ -3561,7 +3561,7 @@
      "chg": 0.9,
      "indices": "RUT(1971):21,3/11",
      "hv9": 28.4,
-     "avgvol": 856694
+     "avgvol": 861960
     },
     {
      "rank": 18,
@@ -3591,7 +3591,7 @@
      "chg": 2.4,
      "indices": "RUT(1971):22,2/11",
      "hv9": 42.8,
-     "avgvol": 127744
+     "avgvol": 127750
     },
     {
      "rank": 20,
@@ -3606,7 +3606,7 @@
      "chg": 1.7,
      "indices": "RUT(1971):24,4/11",
      "hv9": 32.7,
-     "avgvol": 953396
+     "avgvol": 953400
     },
     {
      "rank": 21,
@@ -3621,7 +3621,7 @@
      "chg": 2.4,
      "indices": "SP400(399):8,6/11 \u00b7 RMC(817):11,4/11",
      "hv9": 23.7,
-     "avgvol": 376428
+     "avgvol": 378640
     },
     {
      "rank": 22,
@@ -3636,7 +3636,7 @@
      "chg": 2.7,
      "indices": "SP500(502):7,6/11 \u00b7 RMC(817):15,3/11",
      "hv9": 20.0,
-     "avgvol": 708200
+     "avgvol": 710030
     },
     {
      "rank": 23,
@@ -3651,7 +3651,7 @@
      "chg": 1.4,
      "indices": "RUT(1971):28,3/11",
      "hv9": 64.5,
-     "avgvol": 1900849
+     "avgvol": 1900930
     },
     {
      "rank": 24,
@@ -3666,7 +3666,7 @@
      "chg": -1.6,
      "indices": "RUT(1971):28,3/11",
      "hv9": 56.6,
-     "avgvol": 1232060
+     "avgvol": 1232090
     },
     {
      "rank": 25,
@@ -3681,7 +3681,7 @@
      "chg": 15.6,
      "indices": "RMC(817):12,8/11",
      "hv9": 342.9,
-     "avgvol": 16259737
+     "avgvol": 16294900
     },
     {
      "rank": 26,
@@ -3696,7 +3696,7 @@
      "chg": 2.5,
      "indices": "RUT(1971):31,3/11",
      "hv9": 86.7,
-     "avgvol": 1424607
+     "avgvol": 1427170
     },
     {
      "rank": 27,
@@ -3711,7 +3711,7 @@
      "chg": 2.9,
      "indices": "SP400(399):8,10/11 \u00b7 RMC(817):13,10/11",
      "hv9": 35.4,
-     "avgvol": 6934895
+     "avgvol": 6934970
     },
     {
      "rank": 28,
@@ -3726,7 +3726,7 @@
      "chg": 3.5,
      "indices": "RUT(1971):34,2/11",
      "hv9": 32.7,
-     "avgvol": 1222717
+     "avgvol": 1222720
     },
     {
      "rank": 29,
@@ -3741,7 +3741,7 @@
      "chg": 9.3,
      "indices": "RUT(1971):34,2/11",
      "hv9": 58.7,
-     "avgvol": 3202267
+     "avgvol": 3202570
     },
     {
      "rank": 30,
@@ -3756,7 +3756,7 @@
      "chg": -1.1,
      "indices": "SP400(399):7,7/11 \u00b7 RUT(1971):62,1/11",
      "hv9": 106.8,
-     "avgvol": 1943370
+     "avgvol": 1943410
     },
     {
      "rank": 31,
@@ -3771,7 +3771,7 @@
      "chg": 2.2,
      "indices": "NDX100(101):2,8/11 \u00b7 SP500(502):9,5/11",
      "hv9": 36.0,
-     "avgvol": 859134
+     "avgvol": 860940
     },
     {
      "rank": 32,
@@ -3786,7 +3786,7 @@
      "chg": 0.2,
      "indices": "RMC(817):15,4/11",
      "hv9": 4.1,
-     "avgvol": 3343750
+     "avgvol": 3343780
     },
     {
      "rank": 33,
@@ -3801,7 +3801,7 @@
      "chg": 3.9,
      "indices": "RUT(1971):38,0/11",
      "hv9": 42.1,
-     "avgvol": 534476
+     "avgvol": 534490
     },
     {
      "rank": 34,
@@ -3816,7 +3816,7 @@
      "chg": -0.1,
      "indices": "RUT(1971):39,0/11",
      "hv9": 28.8,
-     "avgvol": 181083
+     "avgvol": 181080
     },
     {
      "rank": 35,
@@ -3831,7 +3831,7 @@
      "chg": 2.3,
      "indices": "SP500(502):10,5/11 \u00b7 RMC(817):32,2/11",
      "hv9": 20.8,
-     "avgvol": 2455774
+     "avgvol": 2455780
     },
     {
      "rank": 36,
@@ -3846,7 +3846,7 @@
      "chg": 2.4,
      "indices": "SP500(502):16,4/11 \u00b7 RMC(817):17,4/11",
      "hv9": 16.1,
-     "avgvol": 1050548
+     "avgvol": 1050550
     },
     {
      "rank": 37,
@@ -3861,7 +3861,7 @@
      "chg": 1.0,
      "indices": "RMC(817):17,6/11",
      "hv9": 41.8,
-     "avgvol": 2046772
+     "avgvol": 2050600
     },
     {
      "rank": 38,
@@ -3876,7 +3876,7 @@
      "chg": 0.6,
      "indices": "SPIADR(144):3,8/11",
      "hv9": 23.3,
-     "avgvol": 3794744
+     "avgvol": 3811440
     },
     {
      "rank": 39,
@@ -3891,7 +3891,7 @@
      "chg": 4.5,
      "indices": "RUT(1971):43,2/11",
      "hv9": 53.1,
-     "avgvol": 817550
+     "avgvol": 817580
     },
     {
      "rank": 40,
@@ -3906,7 +3906,7 @@
      "chg": 5.2,
      "indices": "SP500(502):11,4/11 \u00b7 RMC(817):41,3/11",
      "hv9": 57.2,
-     "avgvol": 761172
+     "avgvol": 761180
     },
     {
      "rank": 41,
@@ -3921,7 +3921,7 @@
      "chg": 4.2,
      "indices": "RUT(1971):44,2/11",
      "hv9": 55.2,
-     "avgvol": 1426846
+     "avgvol": 1426850
     },
     {
      "rank": 42,
@@ -3936,7 +3936,7 @@
      "chg": 13.9,
      "indices": "RUT(1971):46,3/11",
      "hv9": 66.9,
-     "avgvol": 4135307
+     "avgvol": 4135700
     },
     {
      "rank": 43,
@@ -3951,7 +3951,7 @@
      "chg": 10.6,
      "indices": "RUT(1971):47,2/11",
      "hv9": 58.8,
-     "avgvol": 285786
+     "avgvol": 285790
     },
     {
      "rank": 44,
@@ -3966,7 +3966,7 @@
      "chg": 0.3,
      "indices": "RUT(1971):47,0/11",
      "hv9": 59.2,
-     "avgvol": 2966473
+     "avgvol": 2968660
     },
     {
      "rank": 45,
@@ -3981,7 +3981,7 @@
      "chg": 1.3,
      "indices": "RUT(1971):50,2/11",
      "hv9": 10.2,
-     "avgvol": 125676
+     "avgvol": 125680
     },
     {
      "rank": 46,
@@ -3996,7 +3996,7 @@
      "chg": 0.2,
      "indices": "SP500(502):13,6/11",
      "hv9": 25.5,
-     "avgvol": 14086217
+     "avgvol": 14086480
     },
     {
      "rank": 47,
@@ -4011,7 +4011,7 @@
      "chg": 1.0,
      "indices": "SP500(502):13,4/11 \u00b7 RMC(817):32,1/11",
      "hv9": 21.4,
-     "avgvol": 1800802
+     "avgvol": 1800800
     },
     {
      "rank": 48,
@@ -4026,7 +4026,7 @@
      "chg": -0.7,
      "indices": "RUT(1971):52,1/11",
      "hv9": 40.3,
-     "avgvol": 6085915
+     "avgvol": 6085920
     },
     {
      "rank": 49,
@@ -4041,7 +4041,7 @@
      "chg": 1.5,
      "indices": "RUT(1971):52,0/11",
      "hv9": 43.3,
-     "avgvol": 307683
+     "avgvol": 307680
     },
     {
      "rank": 50,
@@ -4056,7 +4056,7 @@
      "chg": 5.9,
      "indices": "RUT(1971):53,2/11",
      "hv9": 89.3,
-     "avgvol": 5069178
+     "avgvol": 5086200
     }
    ],
    "cols": [
@@ -4248,7 +4248,7 @@
      "chg": 3.0,
      "indices": "TSX(217):1,9/11 \u00b7 XCS(231):3,9/11",
      "hv9": 18.0,
-     "avgvol": 131807
+     "avgvol": 132140
     },
     {
      "rank": 2,
@@ -4262,7 +4262,7 @@
      "price": 4.8,
      "chg": 11.6,
      "indices": "TSXV(141):2,8/11",
-     "hv9": 53.3,
+     "hv9": 23.3,
      "avgvol": 53411
     },
     {
@@ -4278,7 +4278,7 @@
      "chg": 1.6,
      "indices": "XCS(231):4,9/11 \u00b7 TSX(217):5,9/11",
      "hv9": 24.7,
-     "avgvol": 97785
+     "avgvol": 98000
     },
     {
      "rank": 4,
@@ -4293,7 +4293,7 @@
      "chg": 2.4,
      "indices": "XCS(231):4,8/11",
      "hv9": 33.1,
-     "avgvol": 75093
+     "avgvol": 75150
     },
     {
      "rank": 5,
@@ -4308,7 +4308,7 @@
      "chg": 2.8,
      "indices": "TSXV(141):3,10/11",
      "hv9": 112.1,
-     "avgvol": 175190
+     "avgvol": 175200
     },
     {
      "rank": 6,
@@ -4322,8 +4322,8 @@
      "price": 2.56,
      "chg": 5.8,
      "indices": "TSXV(141):4,9/11",
-     "hv9": 98.7,
-     "avgvol": 560440
+     "hv9": 89.1,
+     "avgvol": 538840
     },
     {
      "rank": 7,
@@ -4338,7 +4338,7 @@
      "chg": 4.2,
      "indices": "XCS(231):7,10/11",
      "hv9": 50.1,
-     "avgvol": 60725
+     "avgvol": 61010
     },
     {
      "rank": 8,
@@ -4353,7 +4353,7 @@
      "chg": -1.0,
      "indices": "TSX(217):7,5/11 \u00b7 XCS(231):11,6/11",
      "hv9": 29.8,
-     "avgvol": 203130
+     "avgvol": 205440
     },
     {
      "rank": 9,
@@ -4383,7 +4383,7 @@
      "chg": -0.1,
      "indices": "XCS(231):8,6/11",
      "hv9": 29.6,
-     "avgvol": 60941
+     "avgvol": 61000
     },
     {
      "rank": 11,
@@ -4397,7 +4397,7 @@
      "price": 0.71,
      "chg": 1.4,
      "indices": "TSXV(141):5,8/11",
-     "hv9": 71.4,
+     "hv9": 74.0,
      "avgvol": 657408
     },
     {
@@ -4413,7 +4413,7 @@
      "chg": 0.1,
      "indices": "TSX(217):8,7/11",
      "hv9": 13.2,
-     "avgvol": 813082
+     "avgvol": 813650
     },
     {
      "rank": 13,
@@ -4428,7 +4428,7 @@
      "chg": 0.2,
      "indices": "TSX60(61):3,9/11 \u00b7 TSX(217):13,6/11",
      "hv9": 12.8,
-     "avgvol": 213018
+     "avgvol": 213060
     },
     {
      "rank": 14,
@@ -4458,7 +4458,7 @@
      "chg": 0.9,
      "indices": "XCS(231):12,5/11",
      "hv9": 31.4,
-     "avgvol": 46758
+     "avgvol": 46770
     },
     {
      "rank": 16,
@@ -4472,7 +4472,7 @@
      "price": 1.1,
      "chg": 1.9,
      "indices": "TSXV(141):8,7/11",
-     "hv9": 56.6,
+     "hv9": 83.9,
      "avgvol": 419316
     },
     {
@@ -4488,7 +4488,7 @@
      "chg": 4.0,
      "indices": "TSX(217):13,5/11 \u00b7 XCS(231):17,5/11",
      "hv9": 45.6,
-     "avgvol": 739956
+     "avgvol": 741920
     },
     {
      "rank": 18,
@@ -4502,8 +4502,8 @@
      "price": 34.93,
      "chg": 2.7,
      "indices": "XCS(231):14,8/11",
-     "hv9": 51.1,
-     "avgvol": 22920
+     "hv9": 35.9,
+     "avgvol": 23390
     },
     {
      "rank": 19,
@@ -4518,7 +4518,7 @@
      "chg": 0.9,
      "indices": "XCS(231):14,7/11",
      "hv9": 61.3,
-     "avgvol": 230348
+     "avgvol": 230350
     },
     {
      "rank": 20,
@@ -4533,7 +4533,7 @@
      "chg": 1.5,
      "indices": "TSXV(141):9,8/11",
      "hv9": 24.8,
-     "avgvol": 101012
+     "avgvol": 101010
     },
     {
      "rank": 21,
@@ -4548,7 +4548,7 @@
      "chg": 0.3,
      "indices": "TSX60(61):4,9/11 \u00b7 TSX(217):15,6/11",
      "hv9": 20.6,
-     "avgvol": 61000
+     "avgvol": 61400
     },
     {
      "rank": 22,
@@ -4563,7 +4563,7 @@
      "chg": 1.1,
      "indices": "TSX60(61):5,9/11 \u00b7 TSX(217):15,5/11",
      "hv9": 18.1,
-     "avgvol": 631692
+     "avgvol": 632600
     },
     {
      "rank": 23,
@@ -4578,7 +4578,7 @@
      "chg": 3.6,
      "indices": "TSX(217):15,7/11",
      "hv9": 32.7,
-     "avgvol": 684259
+     "avgvol": 685920
     },
     {
      "rank": 24,
@@ -4593,7 +4593,7 @@
      "chg": 2.4,
      "indices": "XCS(231):16,7/11",
      "hv9": 82.0,
-     "avgvol": 153194
+     "avgvol": 153570
     },
     {
      "rank": 25,
@@ -4608,7 +4608,7 @@
      "chg": 3.8,
      "indices": "TSXV(141):11,7/11",
      "hv9": 69.8,
-     "avgvol": 627524
+     "avgvol": 627520
     },
     {
      "rank": 26,
@@ -4638,7 +4638,7 @@
      "chg": 4.0,
      "indices": "XCS(231):19,6/11",
      "hv9": 25.0,
-     "avgvol": 87505
+     "avgvol": 87540
     },
     {
      "rank": 28,
@@ -4653,7 +4653,7 @@
      "chg": -0.1,
      "indices": "XCS(231):19,4/11 \u00b7 TSX(217):24,2/11",
      "hv9": 12.7,
-     "avgvol": 351814
+     "avgvol": 352930
     },
     {
      "rank": 29,
@@ -4668,7 +4668,7 @@
      "chg": 2.5,
      "indices": "TSX(217):18,6/11 \u00b7 XCS(231):20,5/11",
      "hv9": 36.7,
-     "avgvol": 1012953
+     "avgvol": 1013120
     },
     {
      "rank": 30,
@@ -4683,7 +4683,7 @@
      "chg": 1.7,
      "indices": "XCS(231):20,7/11 \u00b7 TSX(217):22,6/11",
      "hv9": 59.3,
-     "avgvol": 346924
+     "avgvol": 347570
     },
     {
      "rank": 31,
@@ -4698,7 +4698,7 @@
      "chg": 1.9,
      "indices": "TSX(217):19,7/11 \u00b7 XCS(231):22,6/11",
      "hv9": 38.5,
-     "avgvol": 376759
+     "avgvol": 381010
     },
     {
      "rank": 32,
@@ -4713,7 +4713,7 @@
      "chg": -1.2,
      "indices": "XCS(231):22,2/11",
      "hv9": 28.9,
-     "avgvol": 88802
+     "avgvol": 88900
     },
     {
      "rank": 33,
@@ -4743,7 +4743,7 @@
      "chg": 3.4,
      "indices": "TSXV(141):14,5/11",
      "hv9": 49.3,
-     "avgvol": 194632
+     "avgvol": 194630
     },
     {
      "rank": 35,
@@ -4758,7 +4758,7 @@
      "chg": 1.6,
      "indices": "TSX60(61):8,10/11 \u00b7 TSX(217):22,4/11",
      "hv9": 19.6,
-     "avgvol": 127199
+     "avgvol": 127520
     },
     {
      "rank": 36,
@@ -4773,7 +4773,7 @@
      "chg": 6.3,
      "indices": "TSX(217):22,5/11",
      "hv9": 73.5,
-     "avgvol": 3097602
+     "avgvol": 3104230
     },
     {
      "rank": 37,
@@ -4788,7 +4788,7 @@
      "chg": 0.1,
      "indices": "XCS(231):24,1/11",
      "hv9": 30.6,
-     "avgvol": 385626
+     "avgvol": 386020
     },
     {
      "rank": 38,
@@ -4803,7 +4803,7 @@
      "chg": 0.9,
      "indices": "TSX(217):23,5/11",
      "hv9": 24.4,
-     "avgvol": 1273138
+     "avgvol": 1273120
     },
     {
      "rank": 39,
@@ -4832,7 +4832,7 @@
      "price": 1.08,
      "chg": 3.9,
      "indices": "TSXV(141):15,7/11",
-     "hv9": 47.6,
+     "hv9": 60.7,
      "avgvol": 132796
     },
     {
@@ -4848,7 +4848,7 @@
      "chg": 2.5,
      "indices": "XCS(231):25,1/11",
      "hv9": 36.8,
-     "avgvol": 161903
+     "avgvol": 161980
     },
     {
      "rank": 42,
@@ -4863,7 +4863,7 @@
      "chg": 2.7,
      "indices": "TSX(217):24,4/11",
      "hv9": 16.1,
-     "avgvol": 251405
+     "avgvol": 251880
     },
     {
      "rank": 43,
@@ -4878,7 +4878,7 @@
      "chg": 1.7,
      "indices": "TSX60(61):8,9/11 \u00b7 TSX(217):25,2/11",
      "hv9": 18.7,
-     "avgvol": 431458
+     "avgvol": 435670
     },
     {
      "rank": 44,
@@ -4893,7 +4893,7 @@
      "chg": -0.5,
      "indices": "TSX60(61):12,7/11 \u00b7 TSX(217):26,0/11",
      "hv9": 20.4,
-     "avgvol": 550758
+     "avgvol": 554650
     },
     {
      "rank": 45,
@@ -4908,7 +4908,7 @@
      "chg": 0.3,
      "indices": "TSX(217):26,2/11",
      "hv9": 22.6,
-     "avgvol": 1441954
+     "avgvol": 1455840
     },
     {
      "rank": 46,
@@ -4923,7 +4923,7 @@
      "chg": 0.9,
      "indices": "TSX60(61):9,7/11 \u00b7 TSX(217):27,2/11",
      "hv9": 14.6,
-     "avgvol": 624546
+     "avgvol": 625370
     },
     {
      "rank": 47,
@@ -4938,7 +4938,7 @@
      "chg": 0.7,
      "indices": "TSX60(61):11,7/11 \u00b7 TSX(217):27,1/11",
      "hv9": 7.2,
-     "avgvol": 2555314
+     "avgvol": 2555500
     },
     {
      "rank": 48,
@@ -4953,7 +4953,7 @@
      "chg": 0.3,
      "indices": "XCS(231):29,3/11 \u00b7 TSX(217):39,2/11",
      "hv9": 12.3,
-     "avgvol": 209504
+     "avgvol": 209650
     },
     {
      "rank": 49,
@@ -4968,7 +4968,7 @@
      "chg": 0.8,
      "indices": "TSXV(141):18,3/11",
      "hv9": 82.9,
-     "avgvol": 68092
+     "avgvol": 68080
     },
     {
      "rank": 50,
@@ -4983,7 +4983,7 @@
      "chg": 0.3,
      "indices": "TSX60(61):12,11/11 \u00b7 TSX(217):28,3/11",
      "hv9": 24.8,
-     "avgvol": 2676124
+     "avgvol": 2676770
     }
    ],
    "cols": [
@@ -5244,7 +5244,7 @@
        "rank": 3,
        "aumf": "$285M",
        "hv9": 0.7,
-       "avgvol": 49852
+       "avgvol": 49890
       },
       {
        "symbol": "BOXX",
@@ -5270,7 +5270,7 @@
        "rank": 4,
        "aumf": "$14.80B",
        "hv9": 0.4,
-       "avgvol": 4227068
+       "avgvol": 4227660
       },
       {
        "symbol": "CBOX",
@@ -5296,7 +5296,7 @@
        "rank": 5,
        "aumf": "$1.70B",
        "hv9": 0.6,
-       "avgvol": 234831
+       "avgvol": 234830
       },
       {
        "symbol": "EVNT",
@@ -5322,7 +5322,7 @@
        "rank": 6,
        "aumf": "$13M",
        "hv9": 9.6,
-       "avgvol": 4525
+       "avgvol": 4530
       },
       {
        "symbol": "MRGR",
@@ -5374,7 +5374,7 @@
        "rank": 8,
        "aumf": "$369M",
        "hv9": 20.0,
-       "avgvol": 95356
+       "avgvol": 95390
       },
       {
        "symbol": "FLSP",
@@ -5400,7 +5400,7 @@
        "rank": 9,
        "aumf": "$1.25B",
        "hv9": 6.0,
-       "avgvol": 259125
+       "avgvol": 259130
       },
       {
        "symbol": "MKTN",
@@ -5426,7 +5426,7 @@
        "rank": 10,
        "aumf": "$250M",
        "hv9": 10.4,
-       "avgvol": 187004
+       "avgvol": 187000
       },
       {
        "symbol": "PTH",
@@ -5478,7 +5478,7 @@
        "rank": 12,
        "aumf": "$2M",
        "hv9": 23.4,
-       "avgvol": 246
+       "avgvol": 250
       },
       {
        "symbol": "DBMF",
@@ -5504,7 +5504,7 @@
        "rank": 13,
        "aumf": "$5.12B",
        "hv9": 9.7,
-       "avgvol": 1696283
+       "avgvol": 1696780
       },
       {
        "symbol": "MNA",
@@ -5530,7 +5530,7 @@
        "rank": 14,
        "aumf": "$263M",
        "hv9": 4.7,
-       "avgvol": 42006
+       "avgvol": 42010
       },
       {
        "symbol": "AHLT",
@@ -5556,7 +5556,7 @@
        "rank": 15,
        "aumf": "$169M",
        "hv9": 17.4,
-       "avgvol": 15189
+       "avgvol": 15190
       },
       {
        "symbol": "SDMF",
@@ -5582,7 +5582,7 @@
        "rank": 16,
        "aumf": "$65M",
        "hv9": 10.2,
-       "avgvol": 21206
+       "avgvol": 21210
       },
       {
        "symbol": "TFFI",
@@ -5608,7 +5608,7 @@
        "rank": 17,
        "aumf": "$41M",
        "hv9": 13.9,
-       "avgvol": 19626
+       "avgvol": 19630
       },
       {
        "symbol": "NLSI",
@@ -5634,7 +5634,7 @@
        "rank": 18,
        "aumf": "$4M",
        "hv9": 50.8,
-       "avgvol": 1792
+       "avgvol": 1790
       },
       {
        "symbol": "FFUT",
@@ -5660,7 +5660,7 @@
        "rank": 19,
        "aumf": "$401M",
        "hv9": 10.9,
-       "avgvol": 39538
+       "avgvol": 39540
       },
       {
        "symbol": "CAOS",
@@ -5686,7 +5686,7 @@
        "rank": 20,
        "aumf": "$786M",
        "hv9": 14.0,
-       "avgvol": 163319
+       "avgvol": 163320
       },
       {
        "symbol": "ASMF",
@@ -5712,7 +5712,7 @@
        "rank": 21,
        "aumf": "$52M",
        "hv9": 11.2,
-       "avgvol": 7581
+       "avgvol": 7580
       },
       {
        "symbol": "PSL",
@@ -5738,7 +5738,7 @@
        "rank": 22,
        "aumf": "$81M",
        "hv9": 17.8,
-       "avgvol": 3509
+       "avgvol": 3520
       },
       {
        "symbol": "HXF",
@@ -5764,7 +5764,7 @@
        "rank": 23,
        "aumf": "$61M",
        "hv9": 7.3,
-       "avgvol": 8101
+       "avgvol": 8100
       },
       {
        "symbol": "DVOL",
@@ -5790,7 +5790,7 @@
        "rank": 24,
        "aumf": "$75M",
        "hv9": 21.3,
-       "avgvol": 2881
+       "avgvol": 2890
       },
       {
        "symbol": "BTAL",
@@ -5816,7 +5816,7 @@
        "rank": 25,
        "aumf": "$443M",
        "hv9": 29.1,
-       "avgvol": 2816429
+       "avgvol": 2816430
       },
       {
        "symbol": "FMF",
@@ -5842,7 +5842,7 @@
        "rank": 26,
        "aumf": "$309M",
        "hv9": 8.8,
-       "avgvol": 24853
+       "avgvol": 24850
       },
       {
        "symbol": "FV",
@@ -5868,7 +5868,7 @@
        "rank": 27,
        "aumf": "$3.65B",
        "hv9": 22.2,
-       "avgvol": 125018
+       "avgvol": 125040
       },
       {
        "symbol": "JEPI",
@@ -5894,7 +5894,7 @@
        "rank": 28,
        "aumf": "$46.05B",
        "hv9": 24.8,
-       "avgvol": 5396350
+       "avgvol": 5396510
       },
       {
        "symbol": "LBAY",
@@ -5920,7 +5920,7 @@
        "rank": 29,
        "aumf": "$17M",
        "hv9": 26.3,
-       "avgvol": 3597
+       "avgvol": 3600
       },
       {
        "symbol": "HTUS",
@@ -5946,7 +5946,7 @@
        "rank": 30,
        "aumf": "$182M",
        "hv9": 62.5,
-       "avgvol": 14853
+       "avgvol": 14850
       },
       {
        "symbol": "VMOT",
@@ -5998,7 +5998,7 @@
        "rank": 32,
        "aumf": "$152M",
        "hv9": 27.9,
-       "avgvol": 18541
+       "avgvol": 18540
       },
       {
        "symbol": "KMLM",
@@ -6024,7 +6024,7 @@
        "rank": 33,
        "aumf": "$481M",
        "hv9": 12.1,
-       "avgvol": 304305
+       "avgvol": 304310
       },
       {
        "symbol": "PEZ",
@@ -6050,7 +6050,7 @@
        "rank": 34,
        "aumf": "$22M",
        "hv9": 27.7,
-       "avgvol": 723
+       "avgvol": 720
       },
       {
        "symbol": "FFLS",
@@ -6076,7 +6076,7 @@
        "rank": 35,
        "aumf": "$44M",
        "hv9": 20.0,
-       "avgvol": 8686
+       "avgvol": 8690
       },
       {
        "symbol": "SPDF",
@@ -6102,7 +6102,7 @@
        "rank": 36,
        "aumf": "$37M",
        "hv9": 43.8,
-       "avgvol": 13549
+       "avgvol": 13550
       },
       {
        "symbol": "DDIV",
@@ -6128,7 +6128,7 @@
        "rank": 37,
        "aumf": "$71M",
        "hv9": 21.7,
-       "avgvol": 5177
+       "avgvol": 5180
       },
       {
        "symbol": "HDG",
@@ -6154,7 +6154,7 @@
        "rank": 38,
        "aumf": "$22M",
        "hv9": 12.5,
-       "avgvol": 1485
+       "avgvol": 1490
       },
       {
        "symbol": "QAI",
@@ -6180,7 +6180,7 @@
        "rank": 39,
        "aumf": "$986M",
        "hv9": 13.0,
-       "avgvol": 94756
+       "avgvol": 94760
       },
       {
        "symbol": "FMTM",
@@ -6206,7 +6206,7 @@
        "rank": 40,
        "aumf": "$260M",
        "hv9": 20.0,
-       "avgvol": 223378
+       "avgvol": 223380
       },
       {
        "symbol": "PUI",
@@ -6232,7 +6232,7 @@
        "rank": 41,
        "aumf": "$50M",
        "hv9": 15.3,
-       "avgvol": 6208
+       "avgvol": 6210
       },
       {
        "symbol": "FVC",
@@ -6258,7 +6258,7 @@
        "rank": 42,
        "aumf": "$105M",
        "hv9": 22.1,
-       "avgvol": 1684
+       "avgvol": 1680
       },
       {
        "symbol": "CSM",
@@ -6284,7 +6284,7 @@
        "rank": 43,
        "aumf": "$490M",
        "hv9": 37.3,
-       "avgvol": 11262
+       "avgvol": 11260
       },
       {
        "symbol": "WTLS",
@@ -6310,7 +6310,7 @@
        "rank": 44,
        "aumf": "$21M",
        "hv9": 53.4,
-       "avgvol": 2865
+       "avgvol": 2870
       },
       {
        "symbol": "XLSR",
@@ -6336,7 +6336,7 @@
        "rank": 45,
        "aumf": "$1.04B",
        "hv9": 36.0,
-       "avgvol": 60639
+       "avgvol": 60640
       },
       {
        "symbol": "GTR",
@@ -6362,7 +6362,7 @@
        "rank": 46,
        "aumf": "$70M",
        "hv9": 28.3,
-       "avgvol": 5257
+       "avgvol": 5260
       },
       {
        "symbol": "RLY",
@@ -6414,7 +6414,7 @@
        "rank": 48,
        "aumf": "$372M",
        "hv9": 35.1,
-       "avgvol": 11049
+       "avgvol": 11050
       },
       {
        "symbol": "PTMC",
@@ -6440,7 +6440,7 @@
        "rank": 49,
        "aumf": "$362M",
        "hv9": 27.3,
-       "avgvol": 28705
+       "avgvol": 28700
       },
       {
        "symbol": "PXI",
@@ -6492,7 +6492,7 @@
        "rank": 51,
        "aumf": "$2.61B",
        "hv9": 13.9,
-       "avgvol": 382795
+       "avgvol": 382800
       },
       {
        "symbol": "HFMF",
@@ -6518,7 +6518,7 @@
        "rank": 52,
        "aumf": "$24M",
        "hv9": 20.9,
-       "avgvol": 6721
+       "avgvol": 6720
       },
       {
        "symbol": "PTLC",
@@ -6544,7 +6544,7 @@
        "rank": 53,
        "aumf": "$3.12B",
        "hv9": 36.3,
-       "avgvol": 149874
+       "avgvol": 149870
       },
       {
        "symbol": "LFEQ",
@@ -6570,7 +6570,7 @@
        "rank": 54,
        "aumf": "$52M",
        "hv9": 37.5,
-       "avgvol": 1010
+       "avgvol": 890
       },
       {
        "symbol": "IMF",
@@ -6596,7 +6596,7 @@
        "rank": 55,
        "aumf": "$301M",
        "hv9": 13.4,
-       "avgvol": 12526
+       "avgvol": 12530
       },
       {
        "symbol": "PRN",
@@ -6622,7 +6622,7 @@
        "rank": 56,
        "aumf": "$294M",
        "hv9": 31.6,
-       "avgvol": 14992
+       "avgvol": 15000
       },
       {
        "symbol": "COM",
@@ -6648,7 +6648,7 @@
        "rank": 57,
        "aumf": "$192M",
        "hv9": 5.0,
-       "avgvol": 67951
+       "avgvol": 67950
       },
       {
        "symbol": "PDP",
@@ -6700,7 +6700,7 @@
        "rank": 59,
        "aumf": "$38M",
        "hv9": 65.2,
-       "avgvol": 9068
+       "avgvol": 9070
       },
       {
        "symbol": "SVXY",
@@ -6726,7 +6726,7 @@
        "rank": 60,
        "aumf": "$238M",
        "hv9": 72.6,
-       "avgvol": 1656728
+       "avgvol": 1656870
       },
       {
        "symbol": "DVLU",
@@ -6752,7 +6752,7 @@
        "rank": 61,
        "aumf": "$45M",
        "hv9": 22.2,
-       "avgvol": 5563
+       "avgvol": 5560
       },
       {
        "symbol": "PTF",
@@ -6778,7 +6778,7 @@
        "rank": 62,
        "aumf": "$472M",
        "hv9": 59.2,
-       "avgvol": 93079
+       "avgvol": 93080
       },
       {
        "symbol": "BITC",
@@ -6804,7 +6804,7 @@
        "rank": 63,
        "aumf": "$13M",
        "hv9": 0.6,
-       "avgvol": 2652
+       "avgvol": 2650
       },
       {
        "symbol": "SPYI",
@@ -6830,7 +6830,7 @@
        "rank": 64,
        "aumf": "$12.53B",
        "hv9": 35.5,
-       "avgvol": 4332721
+       "avgvol": 4334690
       },
       {
        "symbol": "TFPN",
@@ -6856,7 +6856,7 @@
        "rank": 65,
        "aumf": "$152M",
        "hv9": 21.8,
-       "avgvol": 15494
+       "avgvol": 15490
       },
       {
        "symbol": "DWUS",
@@ -6882,7 +6882,7 @@
        "rank": 66,
        "aumf": "$112M",
        "hv9": 34.0,
-       "avgvol": 582
+       "avgvol": 580
       },
       {
        "symbol": "ROMO",
@@ -6908,7 +6908,7 @@
        "rank": 67,
        "aumf": "$24M",
        "hv9": 28.0,
-       "avgvol": 645
+       "avgvol": 650
       },
       {
        "symbol": "PTEU",
@@ -6934,7 +6934,7 @@
        "rank": 68,
        "aumf": "$33M",
        "hv9": 24.9,
-       "avgvol": 5758
+       "avgvol": 5760
       },
       {
        "symbol": "HIDE",
@@ -6960,7 +6960,7 @@
        "rank": 69,
        "aumf": "$142M",
        "hv9": 6.3,
-       "avgvol": 38040
+       "avgvol": 38070
       },
       {
        "symbol": "HFEQ",
@@ -6985,8 +6985,8 @@
        "medpct": 54.47,
        "rank": 70,
        "aumf": "$10M",
-       "hv9": 35.2,
-       "avgvol": 5500
+       "hv9": 34.9,
+       "avgvol": 5390
       },
       {
        "symbol": "TAIL",
@@ -7012,7 +7012,7 @@
        "rank": 71,
        "aumf": "$171M",
        "hv9": 42.3,
-       "avgvol": 1036659
+       "avgvol": 1036760
       },
       {
        "symbol": "MFUT",
@@ -7038,7 +7038,7 @@
        "rank": 72,
        "aumf": "$73M",
        "hv9": 13.2,
-       "avgvol": 8074
+       "avgvol": 8070
       },
       {
        "symbol": "WAMA",
@@ -7064,7 +7064,7 @@
        "rank": 73,
        "aumf": "$191M",
        "hv9": 36.4,
-       "avgvol": 11902
+       "avgvol": 11900
       },
       {
        "symbol": "TRTY",
@@ -7116,7 +7116,7 @@
        "rank": 75,
        "aumf": "$85M",
        "hv9": 27.4,
-       "avgvol": 1513
+       "avgvol": 1510
       },
       {
        "symbol": "WTPI",
@@ -7142,7 +7142,7 @@
        "rank": 76,
        "aumf": "$545M",
        "hv9": 36.0,
-       "avgvol": 138772
+       "avgvol": 138770
       },
       {
        "symbol": "DALI",
@@ -7168,7 +7168,7 @@
        "rank": 77,
        "aumf": "$80M",
        "hv9": 28.4,
-       "avgvol": 63297
+       "avgvol": 63300
       },
       {
        "symbol": "ONOF",
@@ -7194,7 +7194,7 @@
        "rank": 78,
        "aumf": "$132M",
        "hv9": 37.6,
-       "avgvol": 7223
+       "avgvol": 7220
       },
       {
        "symbol": "WIMA",
@@ -7219,8 +7219,8 @@
        "medpct": 73.59,
        "rank": 79,
        "aumf": "$126M",
-       "hv9": 22.5,
-       "avgvol": 131114
+       "hv9": 22.6,
+       "avgvol": 131110
       },
       {
        "symbol": "TRND",
@@ -7246,7 +7246,7 @@
        "rank": 80,
        "aumf": "$59M",
        "hv9": 27.0,
-       "avgvol": 1669
+       "avgvol": 1670
       },
       {
        "symbol": "DRSK",
@@ -7272,7 +7272,7 @@
        "rank": 81,
        "aumf": "$1.39B",
        "hv9": 3.5,
-       "avgvol": 188888
+       "avgvol": 188890
       },
       {
        "symbol": "CBLS",
@@ -7298,7 +7298,7 @@
        "rank": 82,
        "aumf": "$19M",
        "hv9": 43.5,
-       "avgvol": 20426
+       "avgvol": 20430
       },
       {
        "symbol": "FDMO",
@@ -7324,7 +7324,7 @@
        "rank": 83,
        "aumf": "$744M",
        "hv9": 48.1,
-       "avgvol": 74686
+       "avgvol": 74690
       },
       {
        "symbol": "GMOM",
@@ -7350,7 +7350,7 @@
        "rank": 84,
        "aumf": "$68M",
        "hv9": 16.1,
-       "avgvol": 10939
+       "avgvol": 10940
       },
       {
        "symbol": "QMOM",
@@ -7376,7 +7376,7 @@
        "rank": 85,
        "aumf": "$380M",
        "hv9": 34.7,
-       "avgvol": 26188
+       "avgvol": 26200
       },
       {
        "symbol": "EZMO",
@@ -7402,7 +7402,7 @@
        "rank": 86,
        "aumf": "$10M",
        "hv9": 49.2,
-       "avgvol": 911
+       "avgvol": 910
       },
       {
        "symbol": "PTBD",
@@ -7428,7 +7428,7 @@
        "rank": 87,
        "aumf": "$78M",
        "hv9": 5.7,
-       "avgvol": 11845
+       "avgvol": 11850
       },
       {
        "symbol": "PFI",
@@ -7454,7 +7454,7 @@
        "rank": 88,
        "aumf": "$47M",
        "hv9": 29.2,
-       "avgvol": 2073
+       "avgvol": 2070
       },
       {
        "symbol": "VAMO",
@@ -7480,7 +7480,7 @@
        "rank": 89,
        "aumf": "$85M",
        "hv9": 12.1,
-       "avgvol": 4825
+       "avgvol": 4820
       },
       {
        "symbol": "ISMF",
@@ -7505,8 +7505,8 @@
        "medpct": 70.33,
        "rank": 90,
        "aumf": "$37M",
-       "hv9": 12.2,
-       "avgvol": 9270
+       "hv9": 11.8,
+       "avgvol": 4730
       },
       {
        "symbol": "HARD",
@@ -7532,7 +7532,7 @@
        "rank": 91,
        "aumf": "$44M",
        "hv9": 30.6,
-       "avgvol": 26324
+       "avgvol": 26320
       },
       {
        "symbol": "AADR",
@@ -7558,7 +7558,7 @@
        "rank": 92,
        "aumf": "$32M",
        "hv9": 32.0,
-       "avgvol": 3388
+       "avgvol": 3390
       },
       {
        "symbol": "PYZ",
@@ -7584,7 +7584,7 @@
        "rank": 93,
        "aumf": "$60M",
        "hv9": 40.4,
-       "avgvol": 1328
+       "avgvol": 1330
       },
       {
        "symbol": "PTIN",
@@ -7610,7 +7610,7 @@
        "rank": 94,
        "aumf": "$165M",
        "hv9": 30.9,
-       "avgvol": 12126
+       "avgvol": 12130
       },
       {
        "symbol": "XMMO",
@@ -7662,7 +7662,7 @@
        "rank": 96,
        "aumf": "$3.85B",
        "hv9": 30.1,
-       "avgvol": 737127
+       "avgvol": 737130
       },
       {
        "symbol": "JEPQ",
@@ -7688,7 +7688,7 @@
        "rank": 97,
        "aumf": "$40.77B",
        "hv9": 50.1,
-       "avgvol": 8240743
+       "avgvol": 8242940
       },
       {
        "symbol": "QQQI",
@@ -7714,7 +7714,7 @@
        "rank": 98,
        "aumf": "$14.51B",
        "hv9": 53.2,
-       "avgvol": 6540824
+       "avgvol": 6542360
       },
       {
        "symbol": "CTA",
@@ -7740,7 +7740,7 @@
        "rank": 99,
        "aumf": "$1.08B",
        "hv9": 30.8,
-       "avgvol": 502615
+       "avgvol": 502620
       },
       {
        "symbol": "WTMF",
@@ -7766,7 +7766,7 @@
        "rank": 100,
        "aumf": "$255M",
        "hv9": 6.1,
-       "avgvol": 31309
+       "avgvol": 31310
       },
       {
        "symbol": "CLSE",
@@ -7792,7 +7792,7 @@
        "rank": 101,
        "aumf": "$895M",
        "hv9": 20.4,
-       "avgvol": 458863
+       "avgvol": 458860
       },
       {
        "symbol": "SVIX",
@@ -7818,7 +7818,7 @@
        "rank": 102,
        "aumf": "$511M",
        "hv9": 142.0,
-       "avgvol": 13266981
+       "avgvol": 13269270
       },
       {
        "symbol": "THIR",
@@ -7844,7 +7844,7 @@
        "rank": 103,
        "aumf": "$174M",
        "hv9": 30.5,
-       "avgvol": 30426
+       "avgvol": 30430
       },
       {
        "symbol": "MTUM",
@@ -7870,7 +7870,7 @@
        "rank": 104,
        "aumf": "$15.64B",
        "hv9": 57.0,
-       "avgvol": 4203820
+       "avgvol": 4204110
       },
       {
        "symbol": "SPMO",
@@ -7896,7 +7896,7 @@
        "rank": 105,
        "aumf": "$19.43B",
        "hv9": 51.3,
-       "avgvol": 2253988
+       "avgvol": 2254220
       },
       {
        "symbol": "PIZ",
@@ -7922,7 +7922,7 @@
        "rank": 106,
        "aumf": "$514M",
        "hv9": 37.7,
-       "avgvol": 134714
+       "avgvol": 134750
       },
       {
        "symbol": "PIE",
@@ -7947,8 +7947,8 @@
        "medpct": 73.59,
        "rank": 107,
        "aumf": "$178M",
-       "hv9": 97.9,
-       "avgvol": 103647
+       "hv9": 98.0,
+       "avgvol": 103680
       },
       {
        "symbol": "QQQA",
@@ -7974,7 +7974,7 @@
        "rank": 108,
        "aumf": "$38M",
        "hv9": 70.0,
-       "avgvol": 15221
+       "avgvol": 15230
       },
       {
        "symbol": "BOUT",
@@ -8000,7 +8000,7 @@
        "rank": 109,
        "aumf": "$14M",
        "hv9": 28.6,
-       "avgvol": 1653
+       "avgvol": 1650
       },
       {
        "symbol": "IFV",
@@ -8026,7 +8026,7 @@
        "rank": 110,
        "aumf": "$170M",
        "hv9": 24.7,
-       "avgvol": 116951
+       "avgvol": 116950
       },
       {
        "symbol": "PTNQ",
@@ -8052,7 +8052,7 @@
        "rank": 111,
        "aumf": "$1.06B",
        "hv9": 41.4,
-       "avgvol": 31142
+       "avgvol": 31160
       },
       {
        "symbol": "FOXY",
@@ -8078,7 +8078,7 @@
        "rank": 112,
        "aumf": "$155M",
        "hv9": 11.7,
-       "avgvol": 82344
+       "avgvol": 82340
       },
       {
        "symbol": "QQWZ",
@@ -8104,7 +8104,7 @@
        "rank": 113,
        "aumf": "$25M",
        "hv9": 19.6,
-       "avgvol": 7124
+       "avgvol": 7140
       },
       {
        "symbol": "LSEQ",
@@ -8130,7 +8130,7 @@
        "rank": 114,
        "aumf": "$16M",
        "hv9": 22.0,
-       "avgvol": 4708
+       "avgvol": 4710
       },
       {
        "symbol": "SVOL",
@@ -8156,7 +8156,7 @@
        "rank": 115,
        "aumf": "$476M",
        "hv9": 55.9,
-       "avgvol": 858207
+       "avgvol": 858230
       },
       {
        "symbol": "FFTY",
@@ -8182,7 +8182,7 @@
        "rank": 116,
        "aumf": "$51M",
        "hv9": 30.5,
-       "avgvol": 39638
+       "avgvol": 39640
       },
       {
        "symbol": "ZVOL",
@@ -8208,7 +8208,7 @@
        "rank": 117,
        "aumf": "$21M",
        "hv9": 54.6,
-       "avgvol": 123851
+       "avgvol": 123850
       }
      ]
     },
@@ -8240,7 +8240,7 @@
        "medpct": 2.02,
        "rank": 1,
        "aumf": "C$67M",
-       "hv9": 32.6,
+       "hv9": 29.2,
        "avgvol": 131298
       },
       {
@@ -8267,7 +8267,7 @@
        "rank": 2,
        "aumf": "C$49M",
        "hv9": 15.6,
-       "avgvol": 11791
+       "avgvol": 11790
       },
       {
        "symbol": "PFLS.TO",
@@ -8293,7 +8293,7 @@
        "rank": 3,
        "aumf": "C$171M",
        "hv9": 18.5,
-       "avgvol": 11941
+       "avgvol": 11940
       },
       {
        "symbol": "FLSA.NE",
@@ -8318,7 +8318,7 @@
        "medpct": 10.4,
        "rank": 4,
        "aumf": "C$294M",
-       "hv9": 9.0,
+       "hv9": 8.8,
        "avgvol": 49354
       },
       {
@@ -8344,7 +8344,7 @@
        "medpct": 12.89,
        "rank": 5,
        "aumf": "C$5M",
-       "hv9": 9.3,
+       "hv9": 12.3,
        "avgvol": 170
       },
       {
@@ -8371,7 +8371,7 @@
        "rank": 6,
        "aumf": "C$2.21B",
        "hv9": 8.1,
-       "avgvol": 301231
+       "avgvol": 301230
       },
       {
        "symbol": "PFAE.TO",
@@ -8397,7 +8397,7 @@
        "rank": 7,
        "aumf": "C$73M",
        "hv9": 23.2,
-       "avgvol": 8907
+       "avgvol": 8910
       },
       {
        "symbol": "PFMN.TO",
@@ -8423,7 +8423,7 @@
        "rank": 8,
        "aumf": "C$701M",
        "hv9": 9.7,
-       "avgvol": 15424
+       "avgvol": 15420
       },
       {
        "symbol": "ZLSU.TO",
@@ -8448,7 +8448,7 @@
        "medpct": 13.2,
        "rank": 9,
        "aumf": "C$222M",
-       "hv9": 22.7,
+       "hv9": 23.2,
        "avgvol": 2027
       },
       {
@@ -8474,7 +8474,7 @@
        "medpct": 19.41,
        "rank": 10,
        "aumf": "C$348M",
-       "hv9": 5.5,
+       "hv9": 5.8,
        "avgvol": 6458
       },
       {
@@ -8501,7 +8501,7 @@
        "rank": 11,
        "aumf": "C$111M",
        "hv9": 25.8,
-       "avgvol": 10107
+       "avgvol": 10110
       },
       {
        "symbol": "QBTL.TO",
@@ -8527,7 +8527,7 @@
        "rank": 12,
        "aumf": "C$210M",
        "hv9": 35.0,
-       "avgvol": 4201
+       "avgvol": 4200
       },
       {
        "symbol": "ZWH.TO",
@@ -8553,7 +8553,7 @@
        "rank": 13,
        "aumf": "C$1.15B",
        "hv9": 25.7,
-       "avgvol": 16822
+       "avgvol": 16820
       },
       {
        "symbol": "HCA.TO",
@@ -8578,7 +8578,7 @@
        "medpct": 48.6,
        "rank": 14,
        "aumf": "C$94M",
-       "hv9": 29.1,
+       "hv9": 23.7,
        "avgvol": 1230
       },
       {
@@ -8604,7 +8604,7 @@
        "medpct": 55.28,
        "rank": 15,
        "aumf": "C$613M",
-       "hv9": 19.9,
+       "hv9": 14.6,
        "avgvol": 49797
       },
       {
@@ -8630,7 +8630,7 @@
        "medpct": 46.89,
        "rank": 16,
        "aumf": "C$2.44B",
-       "hv9": 18.4,
+       "hv9": 17.5,
        "avgvol": 13253
       },
       {
@@ -8657,7 +8657,7 @@
        "rank": 17,
        "aumf": "C$182M",
        "hv9": 2.6,
-       "avgvol": 27627
+       "avgvol": 27630
       },
       {
        "symbol": "ZXM.TO",
@@ -8682,7 +8682,7 @@
        "medpct": 54.81,
        "rank": 18,
        "aumf": "C$145M",
-       "hv9": 32.3,
+       "hv9": 30.4,
        "avgvol": 650
       },
       {
@@ -8709,7 +8709,7 @@
        "rank": 19,
        "aumf": "C$1.05B",
        "hv9": 22.1,
-       "avgvol": 18255
+       "avgvol": 18260
       },
       {
        "symbol": "XMTM.TO",
@@ -8735,7 +8735,7 @@
        "rank": 20,
        "aumf": "C$28M",
        "hv9": 55.3,
-       "avgvol": 4407
+       "avgvol": 4410
       },
       {
        "symbol": "VMO.TO",
@@ -8761,7 +8761,7 @@
        "rank": 21,
        "aumf": "C$472M",
        "hv9": 66.1,
-       "avgvol": 11685
+       "avgvol": 11683
       },
       {
        "symbol": "CCOM.TO",
@@ -8787,7 +8787,7 @@
        "rank": 22,
        "aumf": "C$357M",
        "hv9": 2.4,
-       "avgvol": 11125
+       "avgvol": 11120
       },
       {
        "symbol": "FCIM.NE",
@@ -8812,7 +8812,7 @@
        "medpct": 75.78,
        "rank": 23,
        "aumf": "C$1.70B",
-       "hv9": 25.0,
+       "hv9": 23.3,
        "avgvol": 381939
       }
      ]
@@ -9084,7 +9084,7 @@
        "rank": 1,
        "aumf": "C$759M",
        "hv9": 12.9,
-       "avgvol": 859543
+       "avgvol": 859540
       },
       {
        "symbol": "CDZ.TO",
@@ -9110,7 +9110,7 @@
        "rank": 2,
        "aumf": "C$1.27B",
        "hv9": 9.2,
-       "avgvol": 13205
+       "avgvol": 13200
       },
       {
        "symbol": "CUD.TO",
@@ -9136,7 +9136,7 @@
        "rank": 3,
        "aumf": "C$245M",
        "hv9": 11.8,
-       "avgvol": 991
+       "avgvol": 990
       },
       {
        "symbol": "XID.TO",
@@ -9162,7 +9162,7 @@
        "rank": 4,
        "aumf": "C$129M",
        "hv9": 21.3,
-       "avgvol": 3984
+       "avgvol": 3980
       },
       {
        "symbol": "XEI.TO",
@@ -9188,7 +9188,7 @@
        "rank": 5,
        "aumf": "C$4.42B",
        "hv9": 8.8,
-       "avgvol": 299014
+       "avgvol": 299010
       },
       {
        "symbol": "XST.TO",
@@ -9214,7 +9214,7 @@
        "rank": 6,
        "aumf": "C$446M",
        "hv9": 16.0,
-       "avgvol": 102861
+       "avgvol": 102860
       },
       {
        "symbol": "XDV.TO",
@@ -9240,7 +9240,7 @@
        "rank": 7,
        "aumf": "C$2.61B",
        "hv9": 12.5,
-       "avgvol": 41618
+       "avgvol": 41620
       },
       {
        "symbol": "XIU.TO",
@@ -9266,7 +9266,7 @@
        "rank": 8,
        "aumf": "C$23.16B",
        "hv9": 20.6,
-       "avgvol": 5510563
+       "avgvol": 5510560
       },
       {
        "symbol": "XIT.TO",
@@ -9292,7 +9292,7 @@
        "rank": 9,
        "aumf": "C$685M",
        "hv9": 48.6,
-       "avgvol": 17873
+       "avgvol": 17870
       },
       {
        "symbol": "XIC.TO",
@@ -9318,7 +9318,7 @@
        "rank": 10,
        "aumf": "C$35.34B",
        "hv9": 20.9,
-       "avgvol": 883609
+       "avgvol": 883610
       },
       {
        "symbol": "XUS.TO",
@@ -9370,7 +9370,7 @@
        "rank": 12,
        "aumf": "C$1.76B",
        "hv9": 32.3,
-       "avgvol": 63254
+       "avgvol": 63250
       },
       {
        "symbol": "XEQT.TO",
@@ -9396,7 +9396,7 @@
        "rank": 13,
        "aumf": "C$24.22B",
        "hv9": 28.8,
-       "avgvol": 1500635
+       "avgvol": 1500640
       },
       {
        "symbol": "XFN.TO",
@@ -9422,7 +9422,7 @@
        "rank": 14,
        "aumf": "C$2.13B",
        "hv9": 22.3,
-       "avgvol": 140148
+       "avgvol": 140220
       },
       {
        "symbol": "XEG.TO",
@@ -9448,7 +9448,7 @@
        "rank": 15,
        "aumf": "C$2.47B",
        "hv9": 15.9,
-       "avgvol": 1307739
+       "avgvol": 1307740
       },
       {
        "symbol": "XGRO.TO",
@@ -9474,7 +9474,7 @@
        "rank": 16,
        "aumf": "C$5.27B",
        "hv9": 25.6,
-       "avgvol": 148495
+       "avgvol": 148500
       },
       {
        "symbol": "FIE.TO",
@@ -9526,7 +9526,7 @@
        "rank": 18,
        "aumf": "C$3.55B",
        "hv9": 17.9,
-       "avgvol": 107417
+       "avgvol": 107420
       },
       {
        "symbol": "XEF.TO",
@@ -9578,7 +9578,7 @@
        "rank": 20,
        "aumf": "C$451M",
        "hv9": 11.0,
-       "avgvol": 22239
+       "avgvol": 22240
       },
       {
        "symbol": "GCNS.TO",
@@ -9604,7 +9604,7 @@
        "rank": 21,
        "aumf": "C$90M",
        "hv9": 13.9,
-       "avgvol": 982
+       "avgvol": 980
       },
       {
        "symbol": "XRE.TO",
@@ -9629,8 +9629,8 @@
        "medpct": 51.09,
        "rank": 22,
        "aumf": "C$1.06B",
-       "hv9": 11.3,
-       "avgvol": 351104
+       "hv9": 11.2,
+       "avgvol": 351100
       },
       {
        "symbol": "XINC.TO",
@@ -9655,8 +9655,8 @@
        "medpct": 53.26,
        "rank": 23,
        "aumf": "C$128M",
-       "hv9": 6.3,
-       "avgvol": 2980
+       "hv9": 5.8,
+       "avgvol": 2660
       },
       {
        "symbol": "XSP.TO",
@@ -9682,7 +9682,7 @@
        "rank": 24,
        "aumf": "C$15.78B",
        "hv9": 34.3,
-       "avgvol": 505991
+       "avgvol": 505990
       },
       {
        "symbol": "GBAL.TO",
@@ -9708,7 +9708,7 @@
        "rank": 25,
        "aumf": "C$301M",
        "hv9": 22.5,
-       "avgvol": 1196
+       "avgvol": 1200
       },
       {
        "symbol": "GGRO.TO",
@@ -9734,7 +9734,7 @@
        "rank": 26,
        "aumf": "C$274M",
        "hv9": 29.8,
-       "avgvol": 4214
+       "avgvol": 4210
       },
       {
        "symbol": "XGGB.NE",
@@ -9759,7 +9759,7 @@
        "medpct": 50.0,
        "rank": 27,
        "aumf": "C$351M",
-       "hv9": 6.7,
+       "hv9": 6.1,
        "avgvol": 26130
       },
       {
@@ -9786,7 +9786,7 @@
        "rank": 28,
        "aumf": "C$305M",
        "hv9": 38.7,
-       "avgvol": 4605
+       "avgvol": 4600
       },
       {
        "symbol": "CLF.TO",
@@ -9811,8 +9811,8 @@
        "medpct": 63.82,
        "rank": 29,
        "aumf": "C$782M",
-       "hv9": 2.9,
-       "avgvol": 15328
+       "hv9": 2.8,
+       "avgvol": 15330
       },
       {
        "symbol": "XBB.TO",
@@ -9838,7 +9838,7 @@
        "rank": 30,
        "aumf": "C$10.95B",
        "hv9": 6.2,
-       "avgvol": 233497
+       "avgvol": 233500
       },
       {
        "symbol": "CBO.TO",
@@ -9864,7 +9864,7 @@
        "rank": 31,
        "aumf": "C$940M",
        "hv9": 3.1,
-       "avgvol": 14124
+       "avgvol": 14120
       },
       {
        "symbol": "XCB.TO",
@@ -9890,7 +9890,7 @@
        "rank": 32,
        "aumf": "C$3.70B",
        "hv9": 4.2,
-       "avgvol": 199824
+       "avgvol": 199820
       },
       {
        "symbol": "XLB.TO",
@@ -9916,7 +9916,7 @@
        "rank": 33,
        "aumf": "C$858M",
        "hv9": 10.6,
-       "avgvol": 48425
+       "avgvol": 48420
       },
       {
        "symbol": "XEC.TO",
@@ -9942,7 +9942,7 @@
        "rank": 34,
        "aumf": "C$4.71B",
        "hv9": 53.8,
-       "avgvol": 112716
+       "avgvol": 112720
       },
       {
        "symbol": "XQQ.TO",
@@ -9968,7 +9968,7 @@
        "rank": 35,
        "aumf": "C$5.49B",
        "hv9": 52.3,
-       "avgvol": 609011
+       "avgvol": 609010
       },
       {
        "symbol": "XCH.TO",
@@ -9994,7 +9994,7 @@
        "rank": 36,
        "aumf": "C$167M",
        "hv9": 26.5,
-       "avgvol": 16676
+       "avgvol": 16680
       },
       {
        "symbol": "CGL.TO",
@@ -10020,7 +10020,7 @@
        "rank": 37,
        "aumf": "C$1.83B",
        "hv9": 38.6,
-       "avgvol": 263529
+       "avgvol": 263530
       },
       {
        "symbol": "SVR.TO",
@@ -10046,7 +10046,7 @@
        "rank": 38,
        "aumf": "C$334M",
        "hv9": 72.9,
-       "avgvol": 121026
+       "avgvol": 121030
       }
      ]
     }
@@ -10317,7 +10317,7 @@
        "rank": 1,
        "aumf": "$351M",
        "hv9": 43.4,
-       "avgvol": 211859
+       "avgvol": 211860
       },
       {
        "symbol": "TOPT",
@@ -10343,7 +10343,7 @@
        "rank": 2,
        "aumf": "$674M",
        "hv9": 49.0,
-       "avgvol": 710321
+       "avgvol": 710470
       },
       {
        "symbol": "FDN",
@@ -10369,7 +10369,7 @@
        "rank": 3,
        "aumf": "$4.83B",
        "hv9": 46.7,
-       "avgvol": 205911
+       "avgvol": 205910
       },
       {
        "symbol": "BWQG",
@@ -10395,7 +10395,7 @@
        "rank": 4,
        "aumf": "$30M",
        "hv9": 55.9,
-       "avgvol": 1151
+       "avgvol": 1150
       },
       {
        "symbol": "IVES",
@@ -10447,7 +10447,7 @@
        "rank": 6,
        "aumf": "$172M",
        "hv9": 63.0,
-       "avgvol": 21479
+       "avgvol": 21480
       },
       {
        "symbol": "FDND",
@@ -10473,7 +10473,7 @@
        "rank": 7,
        "aumf": "$9M",
        "hv9": 49.7,
-       "avgvol": 1358
+       "avgvol": 1360
       }
      ]
     },
@@ -10506,7 +10506,7 @@
        "rank": 1,
        "aumf": "C$759M",
        "hv9": 12.9,
-       "avgvol": 859543
+       "avgvol": 859540
       },
       {
        "symbol": "CDZ.TO",
@@ -10532,7 +10532,7 @@
        "rank": 2,
        "aumf": "C$1.27B",
        "hv9": 9.2,
-       "avgvol": 13205
+       "avgvol": 13200
       },
       {
        "symbol": "ZLB.TO",
@@ -10558,7 +10558,7 @@
        "rank": 3,
        "aumf": "C$6.30B",
        "hv9": 8.8,
-       "avgvol": 45033
+       "avgvol": 45030
       },
       {
        "symbol": "CUD.TO",
@@ -10584,7 +10584,7 @@
        "rank": 4,
        "aumf": "C$245M",
        "hv9": 11.8,
-       "avgvol": 991
+       "avgvol": 990
       },
       {
        "symbol": "XID.TO",
@@ -10610,7 +10610,7 @@
        "rank": 5,
        "aumf": "C$129M",
        "hv9": 21.3,
-       "avgvol": 3984
+       "avgvol": 3980
       },
       {
        "symbol": "XEI.TO",
@@ -10636,7 +10636,7 @@
        "rank": 6,
        "aumf": "C$4.42B",
        "hv9": 8.8,
-       "avgvol": 299014
+       "avgvol": 299010
       },
       {
        "symbol": "XST.TO",
@@ -10662,7 +10662,7 @@
        "rank": 7,
        "aumf": "C$446M",
        "hv9": 16.0,
-       "avgvol": 102861
+       "avgvol": 102860
       },
       {
        "symbol": "CWIN.TO",
@@ -10688,7 +10688,7 @@
        "rank": 8,
        "aumf": "C$21M",
        "hv9": 16.6,
-       "avgvol": 1392
+       "avgvol": 1390
       },
       {
        "symbol": "TTTX.TO",
@@ -10740,7 +10740,7 @@
        "rank": 10,
        "aumf": "C$710M",
        "hv9": 13.9,
-       "avgvol": 29462
+       "avgvol": 29460
       },
       {
        "symbol": "VVL.TO",
@@ -10792,7 +10792,7 @@
        "rank": 12,
        "aumf": "C$6.61B",
        "hv9": 5.5,
-       "avgvol": 248543
+       "avgvol": 248540
       },
       {
        "symbol": "ZDV.TO",
@@ -10818,7 +10818,7 @@
        "rank": 13,
        "aumf": "C$1.89B",
        "hv9": 14.2,
-       "avgvol": 112008
+       "avgvol": 112010
       },
       {
        "symbol": "XDV.TO",
@@ -10844,7 +10844,7 @@
        "rank": 14,
        "aumf": "C$2.61B",
        "hv9": 12.5,
-       "avgvol": 41618
+       "avgvol": 41620
       },
       {
        "symbol": "TQCD.TO",
@@ -10870,7 +10870,7 @@
        "rank": 15,
        "aumf": "C$3.82B",
        "hv9": 16.1,
-       "avgvol": 307688
+       "avgvol": 307690
       },
       {
        "symbol": "VIDY.TO",
@@ -10896,7 +10896,7 @@
        "rank": 16,
        "aumf": "C$2.33B",
        "hv9": 17.1,
-       "avgvol": 40038
+       "avgvol": 40040
       },
       {
        "symbol": "FCIV.TO",
@@ -10922,7 +10922,7 @@
        "rank": 17,
        "aumf": "C$2.76B",
        "hv9": 20.9,
-       "avgvol": 42212
+       "avgvol": 42210
       },
       {
        "symbol": "CLU.NE",
@@ -10947,7 +10947,7 @@
        "medpct": 22.52,
        "rank": 18,
        "aumf": "C$115M",
-       "hv9": 15.2,
+       "hv9": 15.1,
        "avgvol": 1300
       },
       {
@@ -10974,7 +10974,7 @@
        "rank": 19,
        "aumf": "C$23.16B",
        "hv9": 20.6,
-       "avgvol": 5510563
+       "avgvol": 5510560
       },
       {
        "symbol": "XIT.TO",
@@ -11000,7 +11000,7 @@
        "rank": 20,
        "aumf": "C$685M",
        "hv9": 48.6,
-       "avgvol": 17873
+       "avgvol": 17870
       },
       {
        "symbol": "VXM.TO",
@@ -11026,7 +11026,7 @@
        "rank": 21,
        "aumf": "C$1.31B",
        "hv9": 22.0,
-       "avgvol": 22998
+       "avgvol": 23000
       },
       {
        "symbol": "XIC.TO",
@@ -11052,7 +11052,7 @@
        "rank": 22,
        "aumf": "C$35.34B",
        "hv9": 20.9,
-       "avgvol": 883609
+       "avgvol": 883610
       },
       {
        "symbol": "ZCN.TO",
@@ -11078,7 +11078,7 @@
        "rank": 23,
        "aumf": "C$18.56B",
        "hv9": 22.1,
-       "avgvol": 335528
+       "avgvol": 335530
       },
       {
        "symbol": "VUN.TO",
@@ -11104,7 +11104,7 @@
        "rank": 24,
        "aumf": "C$20.30B",
        "hv9": 35.3,
-       "avgvol": 59217
+       "avgvol": 59220
       },
       {
        "symbol": "FCCV.TO",
@@ -11130,7 +11130,7 @@
        "rank": 25,
        "aumf": "C$1.41B",
        "hv9": 13.6,
-       "avgvol": 17195
+       "avgvol": 17200
       },
       {
        "symbol": "VDY.TO",
@@ -11156,7 +11156,7 @@
        "rank": 26,
        "aumf": "C$9.05B",
        "hv9": 14.7,
-       "avgvol": 190217
+       "avgvol": 190220
       },
       {
        "symbol": "XUS.TO",
@@ -11234,7 +11234,7 @@
        "rank": 29,
        "aumf": "C$6.50B",
        "hv9": 21.6,
-       "avgvol": 91568
+       "avgvol": 91570
       },
       {
        "symbol": "VFV.TO",
@@ -11260,7 +11260,7 @@
        "rank": 30,
        "aumf": "C$36.24B",
        "hv9": 35.6,
-       "avgvol": 458616
+       "avgvol": 458620
       },
       {
        "symbol": "VCN.TO",
@@ -11286,7 +11286,7 @@
        "rank": 31,
        "aumf": "C$18.03B",
        "hv9": 22.3,
-       "avgvol": 166754
+       "avgvol": 166750
       },
       {
        "symbol": "ZSP.TO",
@@ -11312,7 +11312,7 @@
        "rank": 32,
        "aumf": "C$25.11B",
        "hv9": 35.7,
-       "avgvol": 262725
+       "avgvol": 262730
       },
       {
        "symbol": "TPU.TO",
@@ -11338,7 +11338,7 @@
        "rank": 33,
        "aumf": "C$6.57B",
        "hv9": 35.4,
-       "avgvol": 69847
+       "avgvol": 69850
       },
       {
        "symbol": "VEQT.TO",
@@ -11364,7 +11364,7 @@
        "rank": 34,
        "aumf": "C$18.08B",
        "hv9": 29.3,
-       "avgvol": 782533
+       "avgvol": 782530
       },
       {
        "symbol": "XWD.TO",
@@ -11390,7 +11390,7 @@
        "rank": 35,
        "aumf": "C$1.76B",
        "hv9": 32.3,
-       "avgvol": 63254
+       "avgvol": 63250
       },
       {
        "symbol": "FINN.NE",
@@ -11415,7 +11415,7 @@
        "medpct": 15.68,
        "rank": 36,
        "aumf": "C$3.37B",
-       "hv9": 15.8,
+       "hv9": 15.5,
        "avgvol": 240752
       },
       {
@@ -11442,7 +11442,7 @@
        "rank": 37,
        "aumf": "C$4.63B",
        "hv9": 35.9,
-       "avgvol": 79735
+       "avgvol": 79730
       },
       {
        "symbol": "XEQT.TO",
@@ -11468,7 +11468,7 @@
        "rank": 38,
        "aumf": "C$24.22B",
        "hv9": 28.8,
-       "avgvol": 1500635
+       "avgvol": 1500640
       },
       {
        "symbol": "XFN.TO",
@@ -11494,7 +11494,7 @@
        "rank": 39,
        "aumf": "C$2.13B",
        "hv9": 22.3,
-       "avgvol": 140148
+       "avgvol": 140220
       },
       {
        "symbol": "XEG.TO",
@@ -11520,7 +11520,7 @@
        "rank": 40,
        "aumf": "C$2.47B",
        "hv9": 15.9,
-       "avgvol": 1307739
+       "avgvol": 1307740
       },
       {
        "symbol": "XGRO.TO",
@@ -11546,7 +11546,7 @@
        "rank": 41,
        "aumf": "C$5.27B",
        "hv9": 25.6,
-       "avgvol": 148495
+       "avgvol": 148500
       },
       {
        "symbol": "VGRO.TO",
@@ -11624,7 +11624,7 @@
        "rank": 44,
        "aumf": "C$3.55B",
        "hv9": 17.9,
-       "avgvol": 107417
+       "avgvol": 107420
       },
       {
        "symbol": "XAW.TO",
@@ -11650,7 +11650,7 @@
        "rank": 45,
        "aumf": "C$4.62B",
        "hv9": 36.9,
-       "avgvol": 114641
+       "avgvol": 114640
       },
       {
        "symbol": "TPE.TO",
@@ -11676,7 +11676,7 @@
        "rank": 46,
        "aumf": "C$5.99B",
        "hv9": 24.0,
-       "avgvol": 39792
+       "avgvol": 39790
       },
       {
        "symbol": "ZEA.TO",
@@ -11702,7 +11702,7 @@
        "rank": 47,
        "aumf": "C$12.74B",
        "hv9": 23.6,
-       "avgvol": 68657
+       "avgvol": 68660
       },
       {
        "symbol": "XEF.TO",
@@ -11754,7 +11754,7 @@
        "rank": 49,
        "aumf": "C$451M",
        "hv9": 11.0,
-       "avgvol": 22239
+       "avgvol": 22240
       },
       {
        "symbol": "FCUV.TO",
@@ -11780,7 +11780,7 @@
        "rank": 50,
        "aumf": "C$4.66B",
        "hv9": 28.8,
-       "avgvol": 117337
+       "avgvol": 117340
       },
       {
        "symbol": "GCNS.TO",
@@ -11806,7 +11806,7 @@
        "rank": 51,
        "aumf": "C$90M",
        "hv9": 13.9,
-       "avgvol": 982
+       "avgvol": 980
       },
       {
        "symbol": "XRE.TO",
@@ -11831,8 +11831,8 @@
        "medpct": 51.09,
        "rank": 52,
        "aumf": "C$1.06B",
-       "hv9": 11.3,
-       "avgvol": 351104
+       "hv9": 11.2,
+       "avgvol": 351100
       },
       {
        "symbol": "CDAY.NE",
@@ -11857,7 +11857,7 @@
        "medpct": 43.79,
        "rank": 53,
        "aumf": "C$602M",
-       "hv9": 11.0,
+       "hv9": 9.7,
        "avgvol": 75916
       },
       {
@@ -11883,8 +11883,8 @@
        "medpct": 30.43,
        "rank": 54,
        "aumf": "C$6M",
-       "hv9": 48.9,
-       "avgvol": 1190
+       "hv9": 48.1,
+       "avgvol": 1070
       },
       {
        "symbol": "VIU.TO",
@@ -11910,7 +11910,7 @@
        "rank": 55,
        "aumf": "C$11.32B",
        "hv9": 28.2,
-       "avgvol": 263443
+       "avgvol": 263440
       },
       {
        "symbol": "XINC.TO",
@@ -11935,8 +11935,8 @@
        "medpct": 53.26,
        "rank": 56,
        "aumf": "C$128M",
-       "hv9": 6.3,
-       "avgvol": 2980
+       "hv9": 5.8,
+       "avgvol": 2660
       },
       {
        "symbol": "XSP.TO",
@@ -11962,7 +11962,7 @@
        "rank": 57,
        "aumf": "C$15.78B",
        "hv9": 34.3,
-       "avgvol": 505991
+       "avgvol": 505990
       },
       {
        "symbol": "GBAL.TO",
@@ -11988,7 +11988,7 @@
        "rank": 58,
        "aumf": "C$301M",
        "hv9": 22.5,
-       "avgvol": 1196
+       "avgvol": 1200
       },
       {
        "symbol": "ZUE.TO",
@@ -12014,7 +12014,7 @@
        "rank": 59,
        "aumf": "C$4.71B",
        "hv9": 36.2,
-       "avgvol": 41905
+       "avgvol": 41910
       },
       {
        "symbol": "VSP.TO",
@@ -12040,7 +12040,7 @@
        "rank": 60,
        "aumf": "C$6.24B",
        "hv9": 35.0,
-       "avgvol": 133782
+       "avgvol": 133780
       },
       {
        "symbol": "ZEB.TO",
@@ -12066,7 +12066,7 @@
        "rank": 61,
        "aumf": "C$7.92B",
        "hv9": 24.0,
-       "avgvol": 1175939
+       "avgvol": 1175940
       },
       {
        "symbol": "GGRO.TO",
@@ -12092,7 +12092,7 @@
        "rank": 62,
        "aumf": "C$274M",
        "hv9": 29.8,
-       "avgvol": 4214
+       "avgvol": 4210
       },
       {
        "symbol": "GEQT.TO",
@@ -12118,7 +12118,7 @@
        "rank": 63,
        "aumf": "C$305M",
        "hv9": 38.7,
-       "avgvol": 4605
+       "avgvol": 4600
       },
       {
        "symbol": "QMVP.TO",
@@ -12144,7 +12144,7 @@
        "rank": 64,
        "aumf": "C$441M",
        "hv9": 65.0,
-       "avgvol": 36879
+       "avgvol": 36880
       },
       {
        "symbol": "HCAL.TO",
@@ -12170,7 +12170,7 @@
        "rank": 65,
        "aumf": "C$905M",
        "hv9": 29.8,
-       "avgvol": 119722
+       "avgvol": 119720
       },
       {
        "symbol": "TEC.TO",
@@ -12196,7 +12196,7 @@
        "rank": 66,
        "aumf": "C$4.97B",
        "hv9": 59.2,
-       "avgvol": 141229
+       "avgvol": 141230
       },
       {
        "symbol": "HDIV.TO",
@@ -12222,7 +12222,7 @@
        "rank": 67,
        "aumf": "C$1.89B",
        "hv9": 29.9,
-       "avgvol": 230293
+       "avgvol": 230290
       },
       {
        "symbol": "XCS.TO",
@@ -12248,7 +12248,7 @@
        "rank": 68,
        "aumf": "C$227M",
        "hv9": 23.9,
-       "avgvol": 13658
+       "avgvol": 13660
       },
       {
        "symbol": "HMAX.TO",
@@ -12274,7 +12274,7 @@
        "rank": 69,
        "aumf": "C$2.55B",
        "hv9": 23.0,
-       "avgvol": 519588
+       "avgvol": 519590
       },
       {
        "symbol": "XEC.TO",
@@ -12300,7 +12300,7 @@
        "rank": 70,
        "aumf": "C$4.71B",
        "hv9": 53.8,
-       "avgvol": 112716
+       "avgvol": 112720
       },
       {
        "symbol": "ZWT.TO",
@@ -12326,7 +12326,7 @@
        "rank": 71,
        "aumf": "C$199M",
        "hv9": 65.6,
-       "avgvol": 7233
+       "avgvol": 7230
       },
       {
        "symbol": "AIQ.TO",
@@ -12352,7 +12352,7 @@
        "rank": 72,
        "aumf": "C$39M",
        "hv9": 65.7,
-       "avgvol": 7458
+       "avgvol": 7460
       },
       {
        "symbol": "XQQ.TO",
@@ -12378,7 +12378,7 @@
        "rank": 73,
        "aumf": "C$5.49B",
        "hv9": 52.3,
-       "avgvol": 609011
+       "avgvol": 609010
       },
       {
        "symbol": "TECX.TO",
@@ -12404,7 +12404,7 @@
        "rank": 74,
        "aumf": "C$16M",
        "hv9": 56.1,
-       "avgvol": 9231
+       "avgvol": 9230
       },
       {
        "symbol": "ZXLK.TO",
@@ -12430,7 +12430,7 @@
        "rank": 75,
        "aumf": "C$36M",
        "hv9": 71.2,
-       "avgvol": 42637
+       "avgvol": 42640
       },
       {
        "symbol": "INAI.TO",
@@ -12508,7 +12508,7 @@
        "rank": 78,
        "aumf": "C$19M",
        "hv9": 130.9,
-       "avgvol": 37535
+       "avgvol": 37530
       },
       {
        "symbol": "HTA.TO",
@@ -12534,7 +12534,7 @@
        "rank": 79,
        "aumf": "C$757M",
        "hv9": 72.4,
-       "avgvol": 78038
+       "avgvol": 78040
       },
       {
        "symbol": "XCHP.TO",
@@ -12586,7 +12586,7 @@
        "rank": 81,
        "aumf": "C$152M",
        "hv9": 68.9,
-       "avgvol": 8666
+       "avgvol": 8670
       },
       {
        "symbol": "MTRX.TO",
@@ -12612,7 +12612,7 @@
        "rank": 82,
        "aumf": "C$60M",
        "hv9": 74.9,
-       "avgvol": 6301
+       "avgvol": 6300
       },
       {
        "symbol": "ZGIN.NE",
@@ -12637,7 +12637,7 @@
        "medpct": 69.25,
        "rank": 83,
        "aumf": "C$24M",
-       "hv9": 47.5,
+       "hv9": 46.8,
        "avgvol": 6029
       },
       {
@@ -12690,7 +12690,7 @@
        "rank": 85,
        "aumf": "C$100M",
        "hv9": 88.2,
-       "avgvol": 50511
+       "avgvol": 50510
       },
       {
        "symbol": "CHPS.TO",
@@ -12716,7 +12716,7 @@
        "rank": 86,
        "aumf": "C$336M",
        "hv9": 109.9,
-       "avgvol": 129576
+       "avgvol": 129580
       },
       {
        "symbol": "TXF.TO",
@@ -12742,7 +12742,7 @@
        "rank": 87,
        "aumf": "C$761M",
        "hv9": 69.2,
-       "avgvol": 92248
+       "avgvol": 92250
       },
       {
        "symbol": "ZGLD.TO",
@@ -12768,7 +12768,7 @@
        "rank": 88,
        "aumf": "C$1.66B",
        "hv9": 38.2,
-       "avgvol": 48036
+       "avgvol": 48040
       },
       {
        "symbol": "SVR.TO",
@@ -12794,7 +12794,7 @@
        "rank": 89,
        "aumf": "C$334M",
        "hv9": 72.9,
-       "avgvol": 121026
+       "avgvol": 121030
       }
      ]
     }
@@ -13464,7 +13464,7 @@
        "funds": "1 of 15",
        "passing": 1,
        "total": 15,
-       "vs_avg": -2.09,
+       "vs_avg": -2.1,
        "z": -0.23,
        "vs_high": 6.73,
        "members": "IMVP (-2.1%)",
@@ -13578,7 +13578,7 @@
        "name": "TELUS Corporation",
        "rank": 1,
        "hv9": 33.4,
-       "avgvol": 11601984
+       "avgvol": 11601970
       },
       {
        "symbol": "WSP.TO",
@@ -13591,7 +13591,7 @@
        "name": "WSP Global Inc.",
        "rank": 2,
        "hv9": 34.3,
-       "avgvol": 534551
+       "avgvol": 535450
       },
       {
        "symbol": "ENB.TO",
@@ -13604,7 +13604,7 @@
        "name": "Enbridge Inc.",
        "rank": 3,
        "hv9": 12.7,
-       "avgvol": 11040861
+       "avgvol": 11042000
       }
      ]
     },
@@ -13627,7 +13627,7 @@
        "name": "Colliers International Group Inc.",
        "rank": 1,
        "hv9": 24.5,
-       "avgvol": 81518
+       "avgvol": 81740
       },
       {
        "symbol": "PBH.TO",
@@ -13640,7 +13640,7 @@
        "name": "Premium Brands Holdings Corporation",
        "rank": 2,
        "hv9": 18.9,
-       "avgvol": 190172
+       "avgvol": 190310
       },
       {
        "symbol": "T.TO",
@@ -13653,7 +13653,7 @@
        "name": "TELUS Corporation",
        "rank": 3,
        "hv9": 33.4,
-       "avgvol": 11601984
+       "avgvol": 11601970
       },
       {
        "symbol": "WSP.TO",
@@ -13666,7 +13666,7 @@
        "name": "WSP Global Inc.",
        "rank": 4,
        "hv9": 34.3,
-       "avgvol": 534551
+       "avgvol": 535450
       },
       {
        "symbol": "ENB.TO",
@@ -13679,7 +13679,7 @@
        "name": "Enbridge Inc.",
        "rank": 5,
        "hv9": 12.7,
-       "avgvol": 11040861
+       "avgvol": 11042000
       },
       {
        "symbol": "BBUC.TO",
@@ -13692,7 +13692,7 @@
        "name": "Brookfield Business Corporation",
        "rank": 6,
        "hv9": 14.6,
-       "avgvol": 101004
+       "avgvol": 101620
       },
       {
        "symbol": "DOO.TO",
@@ -13705,7 +13705,7 @@
        "name": "BRP Inc.",
        "rank": 7,
        "hv9": 24.1,
-       "avgvol": 197023
+       "avgvol": 197000
       },
       {
        "symbol": "RBA.TO",
@@ -13744,7 +13744,7 @@
        "name": "Empire Company Limited",
        "rank": 10,
        "hv9": 30.7,
-       "avgvol": 415865
+       "avgvol": 416450
       },
       {
        "symbol": "RCH.TO",
@@ -13757,7 +13757,7 @@
        "name": "Richelieu Hardware Ltd.",
        "rank": 11,
        "hv9": 23.6,
-       "avgvol": 83015
+       "avgvol": 83350
       },
       {
        "symbol": "SIA.TO",
@@ -13770,7 +13770,7 @@
        "name": "Sienna Senior Living Inc.",
        "rank": 12,
        "hv9": 17.9,
-       "avgvol": 522946
+       "avgvol": 523460
       },
       {
        "symbol": "AQN.TO",
@@ -13783,7 +13783,20 @@
        "name": "Algonquin Power & Utilities Corp.",
        "rank": 13,
        "hv9": 13.0,
-       "avgvol": 2986078
+       "avgvol": 3000200
+      },
+      {
+       "symbol": "KMP-UN.TO",
+       "price": 17.49,
+       "chg": -0.23,
+       "vs_avg": -0.12,
+       "z": -0.02,
+       "high_ref": 17.32,
+       "vs_high": 0.98,
+       "name": "Killam Apartment REIT",
+       "rank": 14,
+       "hv9": 15.6,
+       "avgvol": 253854
       }
      ]
     },
@@ -13806,7 +13819,7 @@
        "name": "American Express Company",
        "rank": 1,
        "hv9": 25.7,
-       "avgvol": 2861270
+       "avgvol": 2861370
       },
       {
        "symbol": "MCD",
@@ -13819,7 +13832,7 @@
        "name": "McDonald's Corporation",
        "rank": 2,
        "hv9": 24.5,
-       "avgvol": 4679218
+       "avgvol": 4767600
       },
       {
        "symbol": "IBM",
@@ -13832,7 +13845,7 @@
        "name": "International Business Machines Corporation",
        "rank": 3,
        "hv9": 30.9,
-       "avgvol": 4883543
+       "avgvol": 4883860
       }
      ]
     },
@@ -13855,7 +13868,7 @@
        "name": "T-Mobile US, Inc.",
        "rank": 1,
        "hv9": 19.3,
-       "avgvol": 5095018
+       "avgvol": 5127230
       },
       {
        "symbol": "ISRG",
@@ -13868,7 +13881,7 @@
        "name": "Intuitive Surgical, Inc.",
        "rank": 2,
        "hv9": 44.9,
-       "avgvol": 2330432
+       "avgvol": 2330480
       },
       {
        "symbol": "CMCSA",
@@ -13881,7 +13894,7 @@
        "name": "Comcast Corporation",
        "rank": 3,
        "hv9": 23.8,
-       "avgvol": 27771623
+       "avgvol": 27773150
       },
       {
        "symbol": "AXP",
@@ -13894,7 +13907,7 @@
        "name": "American Express Company",
        "rank": 4,
        "hv9": 25.7,
-       "avgvol": 2861270
+       "avgvol": 2861370
       },
       {
        "symbol": "PEP",
@@ -13907,7 +13920,7 @@
        "name": "PepsiCo, Inc.",
        "rank": 5,
        "hv9": 20.0,
-       "avgvol": 8523535
+       "avgvol": 8525570
       },
       {
        "symbol": "MCD",
@@ -13920,7 +13933,7 @@
        "name": "McDonald's Corporation",
        "rank": 6,
        "hv9": 24.5,
-       "avgvol": 4679218
+       "avgvol": 4767600
       },
       {
        "symbol": "IBM",
@@ -13933,7 +13946,7 @@
        "name": "International Business Machines Corporation",
        "rank": 7,
        "hv9": 30.9,
-       "avgvol": 4883543
+       "avgvol": 4883860
       }
      ]
     },
@@ -13956,7 +13969,7 @@
        "name": "CoStar Group, Inc.",
        "rank": 1,
        "hv9": 67.4,
-       "avgvol": 5528490
+       "avgvol": 5561710
       },
       {
        "symbol": "CPRT",
@@ -13969,7 +13982,7 @@
        "name": "Copart, Inc.",
        "rank": 2,
        "hv9": 44.8,
-       "avgvol": 12739912
+       "avgvol": 12766450
       },
       {
        "symbol": "CHTR",
@@ -13982,7 +13995,7 @@
        "name": "Charter Communications, Inc.",
        "rank": 3,
        "hv9": 72.5,
-       "avgvol": 3582796
+       "avgvol": 3583510
       },
       {
        "symbol": "TMUS",
@@ -13995,7 +14008,7 @@
        "name": "T-Mobile US, Inc.",
        "rank": 4,
        "hv9": 19.3,
-       "avgvol": 5095018
+       "avgvol": 5127230
       },
       {
        "symbol": "PDD",
@@ -14008,7 +14021,7 @@
        "name": "PDD Holdings Inc.",
        "rank": 5,
        "hv9": 62.8,
-       "avgvol": 11396178
+       "avgvol": 11479740
       },
       {
        "symbol": "ISRG",
@@ -14021,7 +14034,7 @@
        "name": "Intuitive Surgical, Inc.",
        "rank": 6,
        "hv9": 44.9,
-       "avgvol": 2330432
+       "avgvol": 2330480
       },
       {
        "symbol": "CDNS",
@@ -14034,7 +14047,7 @@
        "name": "Cadence Design Systems, Inc.",
        "rank": 7,
        "hv9": 67.5,
-       "avgvol": 2213856
+       "avgvol": 2219130
       },
       {
        "symbol": "ODFL",
@@ -14047,7 +14060,7 @@
        "name": "Old Dominion Freight Line, Inc.",
        "rank": 8,
        "hv9": 35.0,
-       "avgvol": 2032824
+       "avgvol": 2045410
       },
       {
        "symbol": "SNPS",
@@ -14060,7 +14073,7 @@
        "name": "Synopsys, Inc.",
        "rank": 9,
        "hv9": 72.1,
-       "avgvol": 1601989
+       "avgvol": 1622260
       },
       {
        "symbol": "APP",
@@ -14073,7 +14086,7 @@
        "name": "AppLovin Corporation",
        "rank": 10,
        "hv9": 76.1,
-       "avgvol": 4251017
+       "avgvol": 4251270
       },
       {
        "symbol": "CMCSA",
@@ -14086,7 +14099,7 @@
        "name": "Comcast Corporation",
        "rank": 11,
        "hv9": 23.8,
-       "avgvol": 27771623
+       "avgvol": 27773150
       },
       {
        "symbol": "PEP",
@@ -14099,7 +14112,7 @@
        "name": "PepsiCo, Inc.",
        "rank": 12,
        "hv9": 20.0,
-       "avgvol": 8523535
+       "avgvol": 8525570
       },
       {
        "symbol": "FER",
@@ -14112,12 +14125,12 @@
        "name": "Ferrovial N.V.",
        "rank": 13,
        "hv9": 36.6,
-       "avgvol": 3347396
+       "avgvol": 3351310
       }
      ]
     }
    ],
-   "count": 29,
+   "count": 30,
    "cols": [
     {
      "k": "rank",
@@ -14201,14 +14214,14 @@
        "name": "Tesla (TSLA) Yield Shares Purpose ETF",
        "category": "Consumer Discretionary",
        "aum": 424896700,
-       "price": 17.91,
-       "chg": 2.34,
-       "vs_avg": -8.22,
-       "z": -0.45,
+       "price": 17.5,
+       "chg": 0.0,
+       "vs_avg": -10.46,
+       "z": -0.57,
        "high_ref": 16.74,
-       "vs_high": 6.99,
+       "vs_high": 4.54,
        "rank": 1,
-       "hv9": 32.0,
+       "hv9": 31.0,
        "avgvol": 235560
       },
       {
@@ -14224,22 +14237,22 @@
        "vs_high": 6.36,
        "rank": 2,
        "hv9": 26.2,
-       "avgvol": 1187871
+       "avgvol": 1187870
       },
       {
        "symbol": "XRE.TO",
        "name": "iShares S&P/TSX Capped REIT Index ETF",
        "category": "Real Estate",
        "aum": 1055891140,
-       "price": 15.955,
-       "chg": -0.03,
-       "vs_avg": -1.36,
+       "price": 15.96,
+       "chg": 0.0,
+       "vs_avg": -1.33,
        "z": -0.35,
        "high_ref": 15.65,
-       "vs_high": 1.95,
+       "vs_high": 1.98,
        "rank": 3,
-       "hv9": 11.3,
-       "avgvol": 351104
+       "hv9": 11.2,
+       "avgvol": 351100
       },
       {
        "symbol": "MREL.TO",
@@ -14254,7 +14267,7 @@
        "vs_high": 0.93,
        "rank": 4,
        "hv9": 12.3,
-       "avgvol": 11754
+       "avgvol": 11750
       }
      ]
     }
@@ -14368,7 +14381,7 @@
        "vs_high": 8.72,
        "rank": 1,
        "hv9": 148.0,
-       "avgvol": 20243440
+       "avgvol": 20245430
       },
       {
        "symbol": "ITA",
@@ -14383,7 +14396,7 @@
        "vs_high": 0.17,
        "rank": 2,
        "hv9": 31.6,
-       "avgvol": 1962838
+       "avgvol": 1962880
       },
       {
        "symbol": "XHB",
@@ -14413,22 +14426,22 @@
        "vs_high": 0.96,
        "rank": 4,
        "hv9": 30.8,
-       "avgvol": 371368
+       "avgvol": 371390
       },
       {
        "symbol": "IMVP",
        "name": "Invesco India ETF",
        "category": "India Equity",
        "aum": 95074280,
-       "price": 20.7809,
-       "chg": -0.33,
-       "vs_avg": -2.09,
+       "price": 20.78,
+       "chg": -0.34,
+       "vs_avg": -2.1,
        "z": -0.23,
        "high_ref": 19.47,
        "vs_high": 6.73,
        "rank": 5,
        "hv9": 20.0,
-       "avgvol": 66001
+       "avgvol": 66000
       },
       {
        "symbol": "ITB",
@@ -14443,14 +14456,14 @@
        "vs_high": 3.64,
        "rank": 6,
        "hv9": 31.8,
-       "avgvol": 2000212
+       "avgvol": 2000800
       },
       {
        "symbol": "SMCO",
        "name": "Hilton Small-Midcap Opportunity ETF",
        "category": "Mid-Cap Blend",
        "aum": 147822530,
-       "price": 28.2098,
+       "price": 28.21,
        "chg": 0.81,
        "vs_avg": -1.82,
        "z": -0.48,
@@ -14458,7 +14471,7 @@
        "vs_high": 0.18,
        "rank": 7,
        "hv9": 27.1,
-       "avgvol": 37769
+       "avgvol": 37770
       },
       {
        "symbol": "FLMX",
@@ -14473,7 +14486,7 @@
        "vs_high": 0.12,
        "rank": 8,
        "hv9": 17.7,
-       "avgvol": 26122
+       "avgvol": 26120
       },
       {
        "symbol": "PSP",
@@ -14488,7 +14501,7 @@
        "vs_high": 1.1,
        "rank": 9,
        "hv9": 30.7,
-       "avgvol": 31364
+       "avgvol": 31360
       },
       {
        "symbol": "GQRE",
@@ -14503,14 +14516,14 @@
        "vs_high": 0.78,
        "rank": 10,
        "hv9": 15.6,
-       "avgvol": 22854
+       "avgvol": 22850
       },
       {
        "symbol": "FXG",
        "name": "First Trust Consumer Staples AlphaDEX Fund",
        "category": "Consumer Defensive",
        "aum": 228351730,
-       "price": 62.921,
+       "price": 62.92,
        "chg": 1.35,
        "vs_avg": -0.59,
        "z": -0.16,
@@ -14518,7 +14531,7 @@
        "vs_high": 3.28,
        "rank": 11,
        "hv9": 17.9,
-       "avgvol": 23588
+       "avgvol": 23590
       },
       {
        "symbol": "UTES",
@@ -14533,7 +14546,7 @@
        "vs_high": 8.79,
        "rank": 12,
        "hv9": 27.7,
-       "avgvol": 180491
+       "avgvol": 180490
       },
       {
        "symbol": "GPZ",
@@ -14548,7 +14561,7 @@
        "vs_high": 2.26,
        "rank": 13,
        "hv9": 34.1,
-       "avgvol": 269314
+       "avgvol": 269310
       },
       {
        "symbol": "QAT",
@@ -14563,7 +14576,7 @@
        "vs_high": 8.28,
        "rank": 14,
        "hv9": 11.2,
-       "avgvol": 14998
+       "avgvol": 15000
       },
       {
        "symbol": "CAPE",
@@ -14578,7 +14591,7 @@
        "vs_high": 1.04,
        "rank": 15,
        "hv9": 22.7,
-       "avgvol": 13632
+       "avgvol": 13630
       },
       {
        "symbol": "JEPI",
@@ -14593,7 +14606,7 @@
        "vs_high": 0.44,
        "rank": 16,
        "hv9": 24.8,
-       "avgvol": 5396350
+       "avgvol": 5396510
       },
       {
        "symbol": "TPZ",
@@ -14608,7 +14621,7 @@
        "vs_high": 1.47,
        "rank": 17,
        "hv9": 29.8,
-       "avgvol": 6554
+       "avgvol": 6550
       },
       {
        "symbol": "PAVE",
@@ -14638,7 +14651,7 @@
        "vs_high": 0.1,
        "rank": 19,
        "hv9": 33.1,
-       "avgvol": 9453271
+       "avgvol": 9456330
       }
      ]
     }
@@ -14744,15 +14757,15 @@
        "name": "iShares S&P/TSX Capped REIT Index ETF",
        "category": "Real Estate",
        "aum": 1055891140,
-       "price": 15.955,
-       "chg": -0.03,
-       "vs_avg": -1.36,
+       "price": 15.96,
+       "chg": 0.0,
+       "vs_avg": -1.33,
        "z": -0.35,
        "high_ref": 15.65,
-       "vs_high": 1.95,
+       "vs_high": 1.98,
        "rank": 1,
-       "hv9": 11.3,
-       "avgvol": 351104
+       "hv9": 11.2,
+       "avgvol": 351100
       }
      ]
     }
@@ -14851,7 +14864,7 @@
     {
      "title": "85-day breakout",
      "currency": "CAD",
-     "universe": 36,
+     "universe": 37,
      "rows": [
       {
        "symbol": "CDZ.TO",
@@ -14860,7 +14873,7 @@
        "aum": 1271613600,
        "price": 47.28,
        "chg": 0.51,
-       "avgvol": 13205,
+       "avgvol": 13200,
        "high_today": 47.44,
        "high_ref": 47.26,
        "vs_high": 0.38,
@@ -14876,10 +14889,10 @@
        "aum": 758917500,
        "price": 38.9,
        "chg": 0.83,
-       "avgvol": 859543,
-       "high_today": 39.065,
+       "avgvol": 859540,
+       "high_today": 39.07,
        "high_ref": 39.04,
-       "vs_high": 0.06,
+       "vs_high": 0.08,
        "close_vs_high": -0.36,
        "closed_above": false,
        "rank": 2,
@@ -14970,7 +14983,189 @@
     "title": "How funds are selected",
     "logic": [
      "A fund qualifies when the latest High (the high of the latest session, intraday included) is above the highest daily High of the 85 sessions before the latest bar (the latest bar is not part of the channel). Sorted by how far the latest high sits above that level; the close is shown alongside.",
-     "Universe: the 38 RBC / iShares ETFs on the Trending RBC ETFs tab (36 have a current Yahoo price and 86+ bars). No AUM, volume or bond filter, because the list is hardcoded; edit CUSTOM in .tools/trending_etf_top.py to change it."
+     "Universe: the 38 RBC / iShares ETFs on the Trending RBC ETFs tab (37 have a current Yahoo price and 86+ bars). No AUM, volume or bond filter, because the list is hardcoded; edit CUSTOM in .tools/trending_etf_top.py to change it."
+    ]
+   },
+   "foot": "Yahoo Finance daily prices as of 2026-12-02 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
+  },
+  {
+   "name": "Mawer Breakout",
+   "rows": [],
+   "sections": [
+    {
+     "title": "85-day breakout",
+     "currency": "local",
+     "universe": 130,
+     "rows": [
+      {
+       "symbol": "SN",
+       "name": "SharkNinja Inc",
+       "currency": "USD",
+       "funds": "Mawer U.S. Mid Cap Equity Fund",
+       "price": 256.05,
+       "chg": 6.5,
+       "avgvol": 3468120,
+       "high_ref": 240.71,
+       "vs_high": 6.37,
+       "also": "50D, 85D, 100D, 150D",
+       "rank": 1,
+       "hv9": 59.6
+      },
+      {
+       "symbol": "KXS.TO",
+       "name": "KINAXIS INC",
+       "currency": "CAD",
+       "funds": "Mawer New Canada Fund",
+       "price": 244.93,
+       "chg": 3.04,
+       "avgvol": 132140,
+       "high_ref": 239.22,
+       "vs_high": 2.39,
+       "also": "50D, 85D, 100D, 150D",
+       "rank": 2,
+       "hv9": 18.0
+      },
+      {
+       "symbol": "CME",
+       "name": "CME Group Inc",
+       "currency": "USD",
+       "funds": "Mawer U.S. Equity Fund",
+       "price": 323.63,
+       "chg": 1.51,
+       "avgvol": 2142600,
+       "high_ref": 321.39,
+       "vs_high": 0.7,
+       "also": "50D, 85D, 100D, 150D",
+       "rank": 3,
+       "hv9": 16.2
+      },
+      {
+       "symbol": "CMPGF",
+       "name": "Compass Group PLC",
+       "currency": "USD",
+       "funds": "Mawer EAFE Large Cap Fund; Mawer International Equity Fund",
+       "price": 36.196,
+       "chg": 1.91,
+       "avgvol": 950,
+       "high_ref": 35.996,
+       "vs_high": 0.56,
+       "also": "50D, 85D, 100D, 150D",
+       "rank": 4,
+       "hv9": 26.6
+      },
+      {
+       "symbol": "ONEX.TO",
+       "name": "ONEX CORPORATION",
+       "currency": "CAD",
+       "funds": "Mawer Canadian Equity Fund",
+       "price": 120.32,
+       "chg": 0.82,
+       "avgvol": 186820,
+       "high_ref": 119.79,
+       "vs_high": 0.44,
+       "also": "50D, 85D, 100D, 150D",
+       "rank": 5,
+       "hv9": 20.7
+      },
+      {
+       "symbol": "SO",
+       "name": "Southern Co/The",
+       "currency": "USD",
+       "funds": "Mawer U.S. Equity Fund; Mawer U.S. Mid Cap Equity Fund",
+       "price": 95.89,
+       "chg": 1.92,
+       "avgvol": 6039860,
+       "high_ref": 95.72,
+       "vs_high": 0.18,
+       "also": "50D, 85D",
+       "rank": 6,
+       "hv9": 15.3
+      }
+     ]
+    }
+   ],
+   "count": 6,
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "symbol",
+     "t": "Symbol",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "name",
+     "t": "Company",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "funds",
+     "t": "Mawer fund(s)",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "currency",
+     "t": "Ccy",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "price",
+     "t": "Close (local)",
+     "type": "price"
+    },
+    {
+     "k": "chg",
+     "t": "% chg",
+     "type": "pct2"
+    },
+    {
+     "k": "hv9",
+     "t": "HV 9D",
+     "type": "plain"
+    },
+    {
+     "k": "avgvol",
+     "t": "Avg vol 10D",
+     "type": "vol"
+    },
+    {
+     "k": "high_ref",
+     "t": "85D high",
+     "type": "price"
+    },
+    {
+     "k": "vs_high",
+     "t": "Close vs 85D high",
+     "type": "pct"
+    },
+    {
+     "k": "also",
+     "t": "Also above",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    }
+   ],
+   "defaultSort": "vs_high",
+   "defaultDir": -1,
+   "sub": "Stocks held in the top-25 holdings of the Mawer equity and balanced funds whose latest close is above the highest daily high of the previous 85 trading sessions (an 85-day Donchian breakout). The Mawer fund(s) column shows which fund holds the name; Also above lists the other lookbacks (50, 100, 150 days) the close clears.",
+   "method": {
+    "title": "How names are selected",
+    "logic": [
+     "A name qualifies when the latest close is above the highest daily High of the 85 sessions before the latest bar (the latest bar is not part of the channel). Sorted by how far the close sits above that level.",
+     "Universe: 140 tickers resolved from the published top-25 holdings of every Mawer equity / balanced mutual fund (130 have a current Yahoo price and 86+ bars). Holdings refresh monthly (PersonalTrading_MawerMonthly); only the top 25 per fund are disclosed. No volume or price filter."
     ]
    },
    "foot": "Yahoo Finance daily prices as of 2026-12-02 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
@@ -14997,7 +15192,7 @@
        "to": "2026-11-02",
        "rank": 1,
        "hv9": 14.7,
-       "avgvol": 32348870
+       "avgvol": 32362530
       },
       {
        "symbol": "XLB",
@@ -15012,7 +15207,7 @@
        "to": "2026-11-02",
        "rank": 2,
        "hv9": 29.2,
-       "avgvol": 12039360
+       "avgvol": 12049500
       },
       {
        "symbol": "XLK",
@@ -15027,7 +15222,7 @@
        "to": "2026-11-02",
        "rank": 3,
        "hv9": 71.2,
-       "avgvol": 17897775
+       "avgvol": 17900510
       },
       {
        "symbol": "XLV",
@@ -15042,7 +15237,7 @@
        "to": "2026-11-02",
        "rank": 4,
        "hv9": 24.7,
-       "avgvol": 14261994
+       "avgvol": 14264730
       },
       {
        "symbol": "XLP",
@@ -15057,7 +15252,7 @@
        "to": "2026-11-02",
        "rank": 5,
        "hv9": 18.1,
-       "avgvol": 22902380
+       "avgvol": 22911410
       },
       {
        "symbol": "XLI",
@@ -15072,7 +15267,7 @@
        "to": "2026-11-02",
        "rank": 6,
        "hv9": 33.1,
-       "avgvol": 9453271
+       "avgvol": 9456330
       },
       {
        "symbol": "XLF",
@@ -15087,7 +15282,7 @@
        "to": "2026-11-02",
        "rank": 7,
        "hv9": 19.8,
-       "avgvol": 42907434
+       "avgvol": 42916300
       },
       {
        "symbol": "XLRE",
@@ -15102,7 +15297,7 @@
        "to": "2026-11-02",
        "rank": 8,
        "hv9": 17.1,
-       "avgvol": 8248633
+       "avgvol": 8249040
       },
       {
        "symbol": "XLU",
@@ -15117,7 +15312,7 @@
        "to": "2026-11-02",
        "rank": 9,
        "hv9": 14.5,
-       "avgvol": 23332764
+       "avgvol": 23355880
       },
       {
        "symbol": "XLY",
@@ -15132,7 +15327,7 @@
        "to": "2026-11-02",
        "rank": 10,
        "hv9": 34.4,
-       "avgvol": 9029271
+       "avgvol": 9029280
       },
       {
        "symbol": "XLC",
@@ -15147,7 +15342,7 @@
        "to": "2026-11-02",
        "rank": 11,
        "hv9": 33.1,
-       "avgvol": 6652143
+       "avgvol": 6652680
       }
      ]
     },
@@ -15169,7 +15364,7 @@
        "to": "2026-11-02",
        "rank": 1,
        "hv9": 19.4,
-       "avgvol": 73161
+       "avgvol": 73160
       },
       {
        "symbol": "RSPT",
@@ -15184,7 +15379,7 @@
        "to": "2026-11-02",
        "rank": 2,
        "hv9": 60.2,
-       "avgvol": 1232064
+       "avgvol": 1232100
       },
       {
        "symbol": "RSPH",
@@ -15199,7 +15394,7 @@
        "to": "2026-11-02",
        "rank": 3,
        "hv9": 24.0,
-       "avgvol": 1046359
+       "avgvol": 1046360
       },
       {
        "symbol": "RSPM",
@@ -15214,7 +15409,7 @@
        "to": "2026-11-02",
        "rank": 4,
        "hv9": 28.7,
-       "avgvol": 16462
+       "avgvol": 16460
       },
       {
        "symbol": "RSPF",
@@ -15229,7 +15424,7 @@
        "to": "2026-11-02",
        "rank": 5,
        "hv9": 20.4,
-       "avgvol": 66624
+       "avgvol": 66620
       },
       {
        "symbol": "RSPN",
@@ -15244,7 +15439,7 @@
        "to": "2026-11-02",
        "rank": 6,
        "hv9": 26.8,
-       "avgvol": 444439
+       "avgvol": 444440
       },
       {
        "symbol": "RSPS",
@@ -15259,7 +15454,7 @@
        "to": "2026-11-02",
        "rank": 7,
        "hv9": 18.2,
-       "avgvol": 661575
+       "avgvol": 661580
       },
       {
        "symbol": "RSPR",
@@ -15274,7 +15469,7 @@
        "to": "2026-11-02",
        "rank": 8,
        "hv9": 19.4,
-       "avgvol": 23008
+       "avgvol": 23010
       },
       {
        "symbol": "RSPU",
@@ -15289,7 +15484,7 @@
        "to": "2026-11-02",
        "rank": 9,
        "hv9": 13.5,
-       "avgvol": 74199
+       "avgvol": 74200
       },
       {
        "symbol": "RSPD",
@@ -15304,14 +15499,14 @@
        "to": "2026-11-02",
        "rank": 10,
        "hv9": 28.6,
-       "avgvol": 289569
+       "avgvol": 289570
       },
       {
        "symbol": "RSPC",
        "sector": "Communication Services",
        "name": "Invesco S&P 500 Equal Weight Communication Services ETF",
-       "price": 37.13,
-       "chg": 0.2,
+       "price": 37.14,
+       "chg": 0.22,
        "mom": -11.43,
        "p_252": 38.31,
        "p_21": 34.17,
@@ -15319,7 +15514,7 @@
        "to": "2026-11-02",
        "rank": 11,
        "hv9": 30.0,
-       "avgvol": 13987
+       "avgvol": 13990
       }
      ]
     },
@@ -15341,7 +15536,7 @@
        "to": "2026-11-03",
        "rank": 1,
        "hv9": 16.7,
-       "avgvol": 455
+       "avgvol": 460
       },
       {
        "symbol": "ZXLK.TO",
@@ -15356,7 +15551,7 @@
        "to": "2026-11-03",
        "rank": 2,
        "hv9": 71.2,
-       "avgvol": 42637
+       "avgvol": 42640
       },
       {
        "symbol": "ZXLB.TO",
@@ -15386,7 +15581,7 @@
        "to": "2026-11-03",
        "rank": 4,
        "hv9": 24.3,
-       "avgvol": 5422
+       "avgvol": 5420
       },
       {
        "symbol": "ZXLP.TO",
@@ -15401,7 +15596,7 @@
        "to": "2026-11-03",
        "rank": 5,
        "hv9": 18.3,
-       "avgvol": 1624
+       "avgvol": 1620
       },
       {
        "symbol": "ZXLI.TO",
@@ -15416,7 +15611,7 @@
        "to": "2026-11-03",
        "rank": 6,
        "hv9": 31.4,
-       "avgvol": 1207
+       "avgvol": 1210
       },
       {
        "symbol": "ZXLF.TO",
@@ -15431,7 +15626,7 @@
        "to": "2026-11-03",
        "rank": 7,
        "hv9": 13.9,
-       "avgvol": 325
+       "avgvol": 330
       },
       {
        "symbol": "ZXLR.TO",
@@ -15476,22 +15671,22 @@
        "to": "2026-11-03",
        "rank": 10,
        "hv9": 38.6,
-       "avgvol": 555
+       "avgvol": 560
       },
       {
        "symbol": "ZXLC.TO",
        "sector": "Communication Services",
        "name": "BMO SPDR Communication Services Select Sector Index ETF",
-       "price": 31.55,
-       "chg": 0.0,
+       "price": 31.95,
+       "chg": 1.27,
        "mom": -12.81,
        "p_252": 32.2,
        "p_21": 28.33,
        "from": "2025-12-01",
        "to": "2026-11-03",
        "rank": 11,
-       "hv9": 36.1,
-       "avgvol": 220
+       "hv9": 31.1,
+       "avgvol": 210
       }
      ]
     },
@@ -15504,60 +15699,60 @@
        "symbol": "ZXLE-F.TO",
        "sector": "Energy",
        "name": "BMO SPDR Energy Select Sector Index ETF",
-       "price": 41.91,
-       "chg": 0.0,
+       "price": 42.41,
+       "chg": 1.19,
        "mom": 39.34,
        "p_252": 30.37,
        "p_21": 45.01,
        "from": "2025-12-01",
        "to": "2026-11-03",
        "rank": 1,
-       "hv9": 16.3,
-       "avgvol": 340
+       "hv9": 16.7,
+       "avgvol": 190
       },
       {
        "symbol": "ZXLK-F.TO",
        "sector": "Technology",
        "name": "BMO SPDR Technology Select Sector Index ETF",
-       "price": 41.34,
-       "chg": 0.0,
+       "price": 42.13,
+       "chg": 1.91,
        "mom": 19.56,
        "p_252": 37.15,
        "p_21": 45.18,
        "from": "2025-12-01",
        "to": "2026-11-03",
        "rank": 2,
-       "hv9": 76.0,
-       "avgvol": 5930
+       "hv9": 76.4,
+       "avgvol": 5520
       },
       {
        "symbol": "ZXLB-F.TO",
        "sector": "Materials",
        "name": "BMO S&P US Materials Index ETF (CAD Hedged)",
-       "price": 34.01,
-       "chg": 0.0,
+       "price": 33.88,
+       "chg": -0.38,
        "mom": 17.09,
        "p_252": 29.66,
        "p_21": 35.19,
        "from": "2025-12-01",
        "to": "2026-11-03",
        "rank": 3,
-       "hv9": 31.9,
+       "hv9": 31.6,
        "avgvol": 230
       },
       {
        "symbol": "ZXLV-F.TO",
        "sector": "Health Care",
        "name": "BMO SPDR Health Care Select Sector Index ETF",
-       "price": 36.26,
-       "chg": 1.77,
+       "price": 35.63,
+       "chg": 0.0,
        "mom": 14.14,
        "p_252": 31.48,
        "p_21": 36.26,
        "from": "2025-12-01",
        "to": "2026-11-03",
        "rank": 4,
-       "hv9": 22.4,
+       "hv9": 24.1,
        "avgvol": 955
       },
       {
@@ -15594,30 +15789,30 @@
        "symbol": "ZXLF-F.TO",
        "sector": "Financials",
        "name": "BMO SPDR Financials Select Sector Index ETF",
-       "price": 32.65,
-       "chg": 0.83,
+       "price": 32.38,
+       "chg": 0.0,
        "mom": 8.06,
        "p_252": 29.76,
        "p_21": 32.26,
        "from": "2025-12-01",
        "to": "2026-11-03",
        "rank": 7,
-       "hv9": 32.1,
+       "hv9": 31.7,
        "avgvol": 918
       },
       {
        "symbol": "ZXLR-F.TO",
        "sector": "Real Estate",
        "name": "BMO SPDR Real Estate Select Sector Index ETF",
-       "price": 30.64,
-       "chg": 0.0,
+       "price": 30.46,
+       "chg": -0.59,
        "mom": 5.5,
        "p_252": 28.91,
        "p_21": 30.54,
        "from": "2025-12-01",
        "to": "2026-11-03",
        "rank": 8,
-       "hv9": 17.4,
+       "hv9": 17.7,
        "avgvol": 0
       },
       {
@@ -15647,22 +15842,22 @@
        "from": "2025-12-01",
        "to": "2026-11-03",
        "rank": 10,
-       "hv9": 11.4,
+       "hv9": 11.1,
        "avgvol": 300
       },
       {
        "symbol": "ZXLC-F.TO",
        "sector": "Communication Services",
        "name": "BMO SPDR Communication Services Select Sector Index ETF",
-       "price": 31.28,
-       "chg": 4.48,
+       "price": 29.94,
+       "chg": 0.0,
        "mom": -11.66,
        "p_252": 32.01,
        "p_21": 28.49,
        "from": "2025-12-01",
        "to": "2026-11-03",
        "rank": 11,
-       "hv9": 45.4,
+       "hv9": 39.1,
        "avgvol": 680
       }
      ]
