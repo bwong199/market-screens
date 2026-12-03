@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-03 13:40",
+ "generated": "2026-12-03 14:40",
  "fear_greed": 47.0,
  "stock_cap": 47,
- "count": 281,
+ "count": 280,
  "stocks": 93,
- "etfs": 188,
+ "etfs": 187,
  "by_source": {
   "country": 13,
   "pinned": 104,
   "short-list": 45,
-  "spmo": 30,
-  "theme": 18,
+  "spmo": 27,
+  "theme": 17,
   "top20-etf": 40,
-  "trending-etf": 7,
-  "trending-stock": 23,
+  "trending-etf": 6,
+  "trending-stock": 26,
   "ytd50": 33
  },
  "rows": [
@@ -230,22 +230,6 @@
    "name": ""
   },
   {
-   "symbol": "CARL",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "CASY",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "CBO.TO",
    "type": "etf",
    "sources": [
@@ -258,6 +242,14 @@
    "type": "stock",
    "sources": [
     "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "CCEP",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -492,14 +484,6 @@
    "name": ""
   },
   {
-   "symbol": "CTC-A.TO",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "CTVA",
    "type": "stock",
    "sources": [
@@ -645,6 +629,14 @@
     "top20-etf"
    ],
    "name": "Fidelity Canadian Large Cap Fund"
+  },
+  {
+   "symbol": "FCUL.NE",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": "Fidelity U.S. Low Volatility ETF"
   },
   {
    "symbol": "FCUV.TO",
@@ -842,6 +834,14 @@
    "name": ""
   },
   {
+   "symbol": "GAL.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "GIB-A.TO",
    "type": "stock",
    "sources": [
@@ -886,6 +886,14 @@
    "type": "etf",
    "sources": [
     "ytd50"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "GSI.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -968,14 +976,6 @@
    "type": "stock",
    "sources": [
     "short-list"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "HWM",
-   "type": "stock",
-   "sources": [
-    "spmo"
    ],
    "name": ""
   },
@@ -1086,14 +1086,6 @@
    "name": ""
   },
   {
-   "symbol": "KEYS",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "KMLM",
    "type": "etf",
    "sources": [
@@ -1106,6 +1098,22 @@
    "type": "stock",
    "sources": [
     "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "LMN.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "LTC.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -1215,14 +1223,6 @@
    "name": ""
   },
   {
-   "symbol": "NFRA",
-   "type": "etf",
-   "sources": [
-    "trending-etf"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "NKE",
    "type": "stock",
    "sources": [
@@ -1234,7 +1234,6 @@
    "symbol": "NNRG.TO",
    "type": "etf",
    "sources": [
-    "theme",
     "ytd50"
    ],
    "name": "Ninepoint Energy Fund"
@@ -1455,6 +1454,14 @@
    "type": "etf",
    "sources": [
     "pinned"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "QSR.TO",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -1831,14 +1838,6 @@
    "name": ""
   },
   {
-   "symbol": "WJX.TO",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "WMT",
    "type": "stock",
    "sources": [
@@ -1934,14 +1933,6 @@
     "pinned"
    ],
    "name": "iShares Core MSCI Canadian Quality Dividend Index ETF"
-  },
-  {
-   "symbol": "XDU-U.TO",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": "iShares Core MSCI US Quality Dividend Index ETF"
   },
   {
    "symbol": "XDU.TO",
@@ -2433,7 +2424,14 @@
    ]
   },
   {
-   "symbol": "WAFD",
+   "symbol": "TRMK",
+   "reason": "pending acquisition",
+   "sources": [
+    "short-list"
+   ]
+  },
+  {
+   "symbol": "TCBK",
    "reason": "pending acquisition",
    "sources": [
     "short-list"
@@ -2447,14 +2445,7 @@
    ]
   },
   {
-   "symbol": "TCBK",
-   "reason": "pending acquisition",
-   "sources": [
-    "short-list"
-   ]
-  },
-  {
-   "symbol": "TRMK",
+   "symbol": "WAFD",
    "reason": "pending acquisition",
    "sources": [
     "short-list"
@@ -2580,6 +2571,13 @@
    ]
   },
   {
+   "symbol": "STT",
+   "reason": "stock cap 47 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
    "symbol": "HPE",
    "reason": "stock cap 47 (Fear & Greed)",
    "sources": [
@@ -2587,7 +2585,21 @@
    ]
   },
   {
-   "symbol": "STT",
+   "symbol": "KEYS",
+   "reason": "stock cap 47 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "HWM",
+   "reason": "stock cap 47 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "CASY",
    "reason": "stock cap 47 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2596,18 +2608,18 @@
  ],
  "notes": [
   "fear_greed=47.0 stock_cap=47",
-  "trending-stock: 24",
-  "trending-etf: 7",
+  "trending-stock: 27",
+  "trending-etf: 6",
   "ytd50: 49",
   "short-list: 48",
   "country: 5",
   "country: 10",
-  "theme: 18",
+  "theme: 17",
   "spmo: 50",
   "top20-etf: 20",
   "top20-etf: 20",
   "pinned: 104",
-  "stock cap 47: kept 47, trimmed 19",
+  "stock cap 47: kept 47, trimmed 22",
   "holder-etf: 0"
  ]
 }
