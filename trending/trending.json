@@ -16022,14 +16022,14 @@
        "funds": "CI International Value (VXM)",
        "price": 34.54,
        "chg": 0.64,
-       "avgvol": 99074,
+       "avgvol": 99409,
        "high_ref": 34.32,
        "vs_high": 0.64,
        "also": "50D, 85D, 100D, 150D",
        "show": "LKFT",
        "adr": "ADR of LKFT.AS (local line)",
        "rank": 5,
-       "hv9": 17.2
+       "hv9": 18.3
       },
       {
        "symbol": "QBE.AX",
@@ -16054,14 +16054,14 @@
        "funds": "CI International Value (VXM)",
        "price": 17.57,
        "chg": 0.57,
-       "avgvol": 3284689,
+       "avgvol": 3296107,
        "high_ref": 17.55,
        "vs_high": 0.11,
        "also": "50D, 85D, 100D, 150D",
        "show": "PGE.WA",
        "adr": "PPOEF (OTC ordinary)",
        "rank": 7,
-       "hv9": 53.8
+       "hv9": 53.5
       }
      ]
     }
