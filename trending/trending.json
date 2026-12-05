@@ -15187,6 +15187,135 @@
    "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for distributions). Not imported to any watchlist."
   },
   {
+   "name": "Mean reversion ETFs (RBC 50/20)",
+   "rows": [],
+   "sections": [
+    {
+     "title": "50 / 20",
+     "currency": "CAD",
+     "universe": 30,
+     "rows": [
+      {
+       "symbol": "XEC.TO",
+       "name": "iShares Core MSCI Emerging Markets IMI Index ETF",
+       "category": "Total Market",
+       "aum": 4915490300,
+       "price": 39.97,
+       "chg": -2.67,
+       "vs_avg": -4.36,
+       "z": -0.75,
+       "high_ref": 39.84,
+       "vs_high": 0.33,
+       "rank": 1,
+       "hv9": 32.7,
+       "avgvol": 108090
+      },
+      {
+       "symbol": "XGRO.TO",
+       "name": "iShares Core Growth ETF Portfolio",
+       "category": "Target Outcome",
+       "aum": 5337088500,
+       "price": 38.13,
+       "chg": 0.11,
+       "vs_avg": -0.33,
+       "z": -0.21,
+       "high_ref": 37.99,
+       "vs_high": 0.37,
+       "rank": 2,
+       "hv9": 12.6,
+       "avgvol": 125920
+      }
+     ]
+    }
+   ],
+   "count": 2,
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "symbol",
+     "t": "Symbol",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "name",
+     "t": "Fund",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "category",
+     "t": "Category",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "price",
+     "t": "Close (CAD)",
+     "type": "price"
+    },
+    {
+     "k": "chg",
+     "t": "% chg",
+     "type": "pct2"
+    },
+    {
+     "k": "hv9",
+     "t": "HV 9D",
+     "type": "plain"
+    },
+    {
+     "k": "avgvol",
+     "t": "Avg vol 10D",
+     "type": "vol"
+    },
+    {
+     "k": "aum",
+     "t": "AUM (CAD)",
+     "type": "moneyc"
+    },
+    {
+     "k": "vs_avg",
+     "t": "vs average",
+     "type": "pct"
+    },
+    {
+     "k": "z",
+     "t": "Z-score",
+     "type": "z"
+    },
+    {
+     "k": "high_ref",
+     "t": "Reference high (T-1 less 50)",
+     "type": "price"
+    },
+    {
+     "k": "vs_high",
+     "t": "Level vs that high",
+     "type": "pct"
+    }
+   ],
+   "defaultSort": "vs_avg",
+   "defaultDir": 1,
+   "sub": "The hardcoded RBC / iShares Canada ETFs on the Trending RBC ETFs tab that sit below their 50-day average but have closed above the High they set 20 sessions ago. Latest close only: yesterday's High is not used. An empty table means no fund qualifies.",
+   "method": {
+    "title": "How funds are selected",
+    "logic": [
+     "A fund qualifies when all three hold on the latest close: (1) the close is below the mean of the last 50 daily closes; (2) its z-score over the same 50 days is below 0; (3) the close is above the intraday High of the bar 20 trading sessions ago. N = 50, LAG = 20. Only the latest close is tested (no yesterday's High), so a name that pushed through yesterday and slipped back does not count.",
+     "Universe: the 38 RBC / iShares ETFs on the Trending RBC ETFs tab (30 have a current Yahoo price and 10-day average volume of at least 6,500). No AUM or bond filter. The 250 / 50 version is on the Mean reversion ETFs (RBC) tab."
+    ]
+   },
+   "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for distributions). Not imported to any watchlist."
+  },
+  {
    "name": "Donchian 85D (RBC)",
    "rows": [],
    "sections": [
