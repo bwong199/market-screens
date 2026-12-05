@@ -15318,6 +15318,121 @@
    "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
   },
   {
+   "name": "Donchian 205D (RBC)",
+   "rows": [],
+   "sections": [
+    {
+     "title": "205-day breakout",
+     "currency": "CAD",
+     "universe": 37,
+     "rows": [
+      {
+       "symbol": "XUT.TO",
+       "name": "iShares S&P/TSX Capped Utilities Index ETF",
+       "category": "Utilities",
+       "aum": 722399040,
+       "price": 39.75,
+       "chg": 0.3,
+       "avgvol": 810320,
+       "high_today": 39.7,
+       "high_ref": 39.07,
+       "vs_high": 1.74,
+       "close_vs_high": 1.74,
+       "closed_above": true,
+       "rank": 1,
+       "hv9": 15.0
+      }
+     ]
+    }
+   ],
+   "count": 1,
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "symbol",
+     "t": "Symbol",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "name",
+     "t": "Fund",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "category",
+     "t": "Category",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "price",
+     "t": "Close (CAD)",
+     "type": "price"
+    },
+    {
+     "k": "chg",
+     "t": "% chg",
+     "type": "pct2"
+    },
+    {
+     "k": "hv9",
+     "t": "HV 9D",
+     "type": "plain"
+    },
+    {
+     "k": "avgvol",
+     "t": "Avg vol 10D",
+     "type": "vol"
+    },
+    {
+     "k": "aum",
+     "t": "AUM (CAD)",
+     "type": "moneyc"
+    },
+    {
+     "k": "high_today",
+     "t": "Yesterday's high",
+     "type": "price"
+    },
+    {
+     "k": "high_ref",
+     "t": "205D high",
+     "type": "price"
+    },
+    {
+     "k": "vs_high",
+     "t": "Level vs 205D high",
+     "type": "pct"
+    },
+    {
+     "k": "close_vs_high",
+     "t": "Close vs 205D high",
+     "type": "pct"
+    }
+   ],
+   "defaultSort": "vs_high",
+   "defaultDir": -1,
+   "sub": "The hardcoded RBC / iShares Canada ETFs on the Trending RBC ETFs tab where the higher of the latest close and yesterday's High is above the highest daily high of the 205 sessions ending the day before yesterday (a Donchian-channel breakout that is not wiped out by an intraday pullback). An empty table means no fund is above its 205-day high.",
+   "method": {
+    "title": "How funds are selected",
+    "logic": [
+     "A fund qualifies when the higher of (1) the latest close and (2) yesterday's High (T-1) is above the highest daily High of the 205 sessions ending the day before yesterday (T-2). A fund that pushed through the channel yesterday therefore stays on the list if today's close slips back, instead of being wiped out intraday. The Close vs high column measures that higher level against the channel high; Close is the latest close. Sorted by how far that level sits above the channel high.",
+     "Universe: the 38 RBC / iShares ETFs on the Trending RBC ETFs tab (37 have a current Yahoo price and enough bars). No AUM, volume or bond filter, because the list is hardcoded; edit CUSTOM in .tools/trending_etf_top.py to change it."
+    ]
+   },
+   "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
+  },
+  {
    "name": "Fundamentals Breakout",
    "rows": [],
    "sections": [
