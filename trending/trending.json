@@ -13163,9 +13163,9 @@
       },
       {
        "country": "Japan",
-       "funds": "1 of 21",
+       "funds": "1 of 20",
        "passing": 1,
-       "total": 21,
+       "total": 20,
        "vs_avg": -6.45,
        "z": -1.27,
        "vs_high": 2.09,
@@ -14262,7 +14262,7 @@
     {
      "title": "100-day breakout",
      "currency": "local",
-     "universe": 208,
+     "universe": 214,
      "rows": [
       {
        "symbol": "LKFT.AS",
@@ -14596,12 +14596,12 @@
    ],
    "defaultSort": "vs_high",
    "defaultDir": -1,
-   "sub": "Stocks held in the Mawer equity and balanced funds, CI Canada Value (FXM), CI International Value (VXM), TD Canadian Small-Cap Equity and BMO U.S. Small Cap where the higher of the latest close and yesterday's High is above the highest daily high of the 100 sessions ending the day before yesterday (a 100-day Donchian breakout). The Fund(s) column shows which fund(s) hold the name; Also above lists the other lookbacks (50, 85, 100, 150 days) the close clears.",
+   "sub": "Stocks held in the Mawer equity and balanced funds, CI Canada Value (FXM), CI International Value (VXM), TD Canadian Small-Cap Equity, BMO U.S. Small Cap and Pender Small Cap Opportunities (top 10) where the higher of the latest close and yesterday's High is above the highest daily high of the 100 sessions ending the day before yesterday (a 100-day Donchian breakout). The Fund(s) column shows which fund(s) hold the name; Also above lists the other lookbacks (50, 85, 100, 150 days) the close clears.",
    "method": {
     "title": "How names are selected",
     "logic": [
      "A name qualifies when the higher of (1) the latest close and (2) yesterday's High (T-1) is above the highest daily High of the 100 sessions ending the day before yesterday (T-2). A name that pushed through the channel yesterday therefore stays on the list if today's close slips back, instead of being wiped out intraday. The Close vs high column measures that higher level against the channel high; Close is the latest close. Sorted by how far that level sits above the channel high.",
-     "Universe: 213 tickers from the published holdings of the Mawer equity / balanced funds (top 25 each), FXM, VXM, TD Canadian Small-Cap Equity and BMO U.S. Small Cap (208 have a current Yahoo price and enough bars). Only the disclosed top holdings are screened (FXM 25 of 32, VXM 25 of ~418, TD 25, BMO 10 of ~146), so a name not on the list is simply not covered. Holdings refresh on the 5th of each month; prices update with every run. Prices are in the local currency of each listing (Ccy column). No volume or price filter."
+     "Universe: 219 tickers from the published holdings of the Mawer equity / balanced funds (top 25 each), FXM, VXM, TD Canadian Small-Cap Equity, BMO U.S. Small Cap and Pender Small Cap Opportunities (top 10) (214 have a current Yahoo price and enough bars). Only the disclosed top holdings are screened (FXM 25 of 32, VXM 25 of ~418, TD 25, BMO 10 of ~146), so a name not on the list is simply not covered. Holdings refresh on the 5th of each month; prices update with every run. Prices are in the local currency of each listing (Ccy column). No volume or price filter."
     ]
    },
    "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
@@ -15378,7 +15378,7 @@
     {
      "title": "250 / 20",
      "currency": "local",
-     "universe": 205,
+     "universe": 211,
      "rows": [
       {
        "symbol": "BWXT",
@@ -15487,7 +15487,7 @@
        "symbol": "TVK.TO",
        "name": "TERRAVEST INDUSTRIES INC",
        "currency": "CAD",
-       "funds": "Mawer New Canada Fund",
+       "funds": "Mawer New Canada Fund; Pender Small Cap Opportunities Fund",
        "price": 124.57,
        "chg": -0.09,
        "avgvol": 56580,
@@ -15657,12 +15657,12 @@
    ],
    "defaultSort": "vs_avg",
    "defaultDir": 1,
-   "sub": "Holdings of the Mawer funds, FXM, VXM, TD Canadian Small-Cap Equity and BMO U.S. Small Cap that sit below their 250-day average but have got through the High they set 20 sessions before yesterday: a base lifting inside a longer downtrend. Same universe as the Fundamentals Breakout tab.",
+   "sub": "Holdings of the Mawer funds, FXM, VXM, TD Canadian Small-Cap Equity, BMO U.S. Small Cap and Pender Small Cap Opportunities (top 10) that sit below their 250-day average but have got through the High they set 20 sessions before yesterday: a base lifting inside a longer downtrend. Same universe as the Fundamentals Breakout tab.",
    "method": {
     "title": "How names are selected",
     "logic": [
      "A name qualifies when all three hold on the latest close: (1) the close is below the 250-day average, the mean of the last 250 daily closes; (2) its z-score against that window is below 0; (3) the higher of the latest close and yesterday's High is above the daily High of the bar 20 sessions before yesterday. Sorted by how far the close sits below the average.",
-     "Universe: 213 tickers from the published holdings of the Mawer equity / balanced funds (top 25 each), FXM, VXM, TD Canadian Small-Cap Equity and BMO U.S. Small Cap. 205 were screened; 3 have under 251 daily bars and 5 have no bar on the latest date (mostly foreign lines that did not trade), so they are skipped. Prices are in the local currency of each listing; the Symbol column shows the ADR ticker where one exists."
+     "Universe: 219 tickers from the published holdings of the Mawer equity / balanced funds (top 25 each), FXM, VXM, TD Canadian Small-Cap Equity, BMO U.S. Small Cap and Pender Small Cap Opportunities (top 10). 211 were screened; 3 have under 251 daily bars and 5 have no bar on the latest date (mostly foreign lines that did not trade), so they are skipped. Prices are in the local currency of each listing; the Symbol column shows the ADR ticker where one exists."
     ]
    },
    "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for dividends). Not imported to any watchlist."
