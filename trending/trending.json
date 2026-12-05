@@ -14397,6 +14397,208 @@
    "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for distributions). Not imported to any watchlist."
   },
   {
+   "name": "Mean-Reversion Hedge Fund Strategies",
+   "rows": [],
+   "sections": [
+    {
+     "title": "US CTA / trend / long-short ETFs (250 / 22)",
+     "currency": "USD",
+     "universe": 85,
+     "rows": [
+      {
+       "symbol": "XMMO",
+       "mkt": "us",
+       "name": "Invesco S&P MidCap Momentum ETF",
+       "category": "Mid-Cap Blend",
+       "aum": 6174534000,
+       "price": 135.9,
+       "chg": -1.35,
+       "vs_avg": -9.7,
+       "z": -1.3,
+       "high_ref": 137.71,
+       "vs_high": 0.74,
+       "rank": 1,
+       "hv9": 30.7,
+       "avgvol": 389020
+      },
+      {
+       "symbol": "TAIL",
+       "mkt": "us",
+       "name": "Cambria Tail Risk ETF",
+       "category": "Trading--Inverse Equity",
+       "aum": 180101170,
+       "price": 10.22,
+       "chg": 1.79,
+       "vs_avg": -5.52,
+       "z": -0.94,
+       "high_ref": 10.17,
+       "vs_high": 0.49,
+       "rank": 2,
+       "hv9": 29.8,
+       "avgvol": 1135640
+      },
+      {
+       "symbol": "PRN",
+       "mkt": "us",
+       "name": "Invesco Dorsey Wright Industrials Momentum ETF",
+       "category": "Industrials",
+       "aum": 298849300,
+       "price": 197.24,
+       "chg": 0.12,
+       "vs_avg": -5.49,
+       "z": -0.54,
+       "high_ref": 196.9,
+       "vs_high": 0.24,
+       "rank": 3,
+       "hv9": 21.4,
+       "avgvol": 13120
+      },
+      {
+       "symbol": "PUI",
+       "mkt": "us",
+       "name": "Invesco Dorsey Wright Utilities Momentum ETF",
+       "category": "Utilities",
+       "aum": 49691750,
+       "price": 44.26,
+       "chg": -0.45,
+       "vs_avg": -2.56,
+       "z": -0.6,
+       "high_ref": 44.38,
+       "vs_high": 0.18,
+       "rank": 4,
+       "hv9": 10.1,
+       "avgvol": 6870
+      },
+      {
+       "symbol": "DWAS",
+       "mkt": "us",
+       "name": "Invesco DWA SmallCap Momentum ETF",
+       "category": "Small Blend",
+       "aum": 376024450,
+       "price": 105.35,
+       "chg": 0.28,
+       "vs_avg": -2.05,
+       "z": -0.29,
+       "high_ref": 104.62,
+       "vs_high": 0.8,
+       "rank": 5,
+       "hv9": 21.6,
+       "avgvol": 9900
+      }
+     ]
+    },
+    {
+     "title": "Canadian CTA / trend / long-short ETFs (250 / 22)",
+     "currency": "CAD",
+     "universe": 85,
+     "rows": [
+      {
+       "symbol": "DANC.TO",
+       "mkt": "ca",
+       "name": "Desjardins Market Neutral ETF CA$ Unhedged",
+       "category": "Long/Short",
+       "aum": 183176590,
+       "price": 22.09,
+       "chg": 0.0,
+       "vs_avg": -0.55,
+       "z": -0.84,
+       "high_ref": 21.97,
+       "vs_high": 0.55,
+       "rank": 1,
+       "hv9": 4.0,
+       "avgvol": 27920
+      }
+     ]
+    }
+   ],
+   "count": 6,
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "symbol",
+     "t": "Symbol",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "name",
+     "t": "Fund",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "category",
+     "t": "Category",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "price",
+     "t": "Close",
+     "type": "price"
+    },
+    {
+     "k": "chg",
+     "t": "% chg",
+     "type": "pct2"
+    },
+    {
+     "k": "hv9",
+     "t": "HV 9D",
+     "type": "plain"
+    },
+    {
+     "k": "avgvol",
+     "t": "Avg vol 10D",
+     "type": "vol"
+    },
+    {
+     "k": "aum",
+     "t": "AUM",
+     "type": "moneyc"
+    },
+    {
+     "k": "vs_avg",
+     "t": "vs average",
+     "type": "pct"
+    },
+    {
+     "k": "z",
+     "t": "Z-score",
+     "type": "z"
+    },
+    {
+     "k": "high_ref",
+     "t": "Reference high (T-1 less 50)",
+     "type": "price"
+    },
+    {
+     "k": "vs_high",
+     "t": "Level vs that high",
+     "type": "pct"
+    }
+   ],
+   "defaultSort": "vs_avg",
+   "defaultDir": 1,
+   "sub": "The hedge fund strategy ETFs on the Trending Hedge Fund Strategies tab that sit below their 250-day average but whose higher of the latest close and yesterday's High is above the High they set 22 sessions before yesterday. An empty table means no fund qualifies.",
+   "method": {
+    "title": "How funds are selected",
+    "logic": [
+     "A fund qualifies when all three hold: (1) the latest close is below the mean of the last 250 daily closes; (2) its z-score over the same 250 days is below 0; (3) the higher of the latest close and yesterday's High (T-1) is above the daily High of the bar 22 sessions before yesterday. N = 250, LAG = 22. Yesterday's High keeps a fund that pushed through yesterday on the list if today's close slips back. Level vs that high measures the higher level against the reference High.",
+     "Universe: the 141 US and Canadian funds on the Trending Hedge Fund Strategies tab (85 have a current Yahoo price, 251+ bars and 10-day average volume of at least 6,500). No AUM or bond filter, because the list is hardcoded."
+    ]
+   },
+   "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for distributions). Not imported to any watchlist."
+  },
+  {
    "name": "Donchian 100D (RBC)",
    "rows": [],
    "sections": [
