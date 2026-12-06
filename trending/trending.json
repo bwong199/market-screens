@@ -16385,7 +16385,7 @@
        "funds": "BMO U.S. Small Cap Fund",
        "price": 424.31,
        "chg": -10.2,
-       "avgvol": 744120,
+       "avgvol": null,
        "avg": 516.0963,
        "vs_avg": -17.78,
        "z": -0.66,
@@ -16393,7 +16393,7 @@
        "vs_high": 3.76,
        "show": "SITM",
        "rank": 1,
-       "hv9": 161.4
+       "hv9": null
       },
       {
        "symbol": "XP",
