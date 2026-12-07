@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-07 10:08",
- "fear_greed": 33.0,
- "stock_cap": 33,
- "count": 253,
- "stocks": 73,
- "etfs": 180,
+ "generated": "2026-12-07 11:08",
+ "fear_greed": 32.0,
+ "stock_cap": 32,
+ "count": 264,
+ "stocks": 81,
+ "etfs": 183,
  "by_source": {
   "country": 12,
   "pinned": 104,
-  "short-list": 39,
+  "short-list": 49,
   "spmo": 29,
-  "theme": 20,
-  "top20-etf": 39,
+  "theme": 19,
+  "top20-etf": 40,
   "trending-etf": 6,
-  "trending-stock": 9,
+  "trending-stock": 8,
   "ytd50": 32
  },
  "rows": [
@@ -22,14 +22,6 @@
    "type": "stock",
    "sources": [
     "short-list"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "AGNG",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
    ],
    "name": ""
   },
@@ -59,10 +51,10 @@
    "name": "Global X Artificial Intelligence & Technology Index ETF"
   },
   {
-   "symbol": "AMD",
+   "symbol": "ARE",
    "type": "stock",
    "sources": [
-    "spmo"
+    "short-list"
    ],
    "name": ""
   },
@@ -104,6 +96,14 @@
    "type": "etf",
    "sources": [
     "top20-etf"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "BIG.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -242,7 +242,6 @@
    "symbol": "CIBR",
    "type": "etf",
    "sources": [
-    "top20-etf",
     "ytd50"
    ],
    "name": ""
@@ -347,14 +346,6 @@
    "name": ""
   },
   {
-   "symbol": "CRWD.TO",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "CSCO",
    "type": "stock",
    "sources": [
@@ -414,6 +405,14 @@
    "name": ""
   },
   {
+   "symbol": "DECK",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "DIS",
    "type": "stock",
    "sources": [
@@ -434,14 +433,6 @@
    "type": "etf",
    "sources": [
     "ytd50"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "DTOL.TO",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
    ],
    "name": ""
   },
@@ -723,6 +714,14 @@
    "name": ""
   },
   {
+   "symbol": "GEND",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "GIB-A.TO",
    "type": "stock",
    "sources": [
@@ -732,6 +731,14 @@
   },
   {
    "symbol": "GIL.TO",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "GLXY",
    "type": "stock",
    "sources": [
     "short-list"
@@ -755,6 +762,14 @@
    "name": ""
   },
   {
+   "symbol": "GOLS",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "GREK",
    "type": "etf",
    "sources": [
@@ -771,12 +786,28 @@
    "name": ""
   },
   {
+   "symbol": "GSI.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "HACK",
    "type": "etf",
    "sources": [
     "theme",
     "top20-etf",
     "ytd50"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "HBAN",
+   "type": "stock",
+   "sources": [
+    "short-list"
    ],
    "name": ""
   },
@@ -803,6 +834,14 @@
     "theme"
    ],
    "name": "Harvest Healthcare Leaders Enhanced Income ETF"
+  },
+  {
+   "symbol": "HOPE",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
   },
   {
    "symbol": "HST",
@@ -845,18 +884,18 @@
    "name": ""
   },
   {
-   "symbol": "HUBG",
-   "type": "stock",
-   "sources": [
-    "short-list"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "HWM",
    "type": "stock",
    "sources": [
     "spmo"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "IBIT",
+   "type": "etf",
+   "sources": [
+    "short-list"
    ],
    "name": ""
   },
@@ -1016,6 +1055,14 @@
    "name": ""
   },
   {
+   "symbol": "MBLY",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "MKOR",
    "type": "etf",
    "sources": [
@@ -1105,6 +1152,14 @@
    "name": ""
   },
   {
+   "symbol": "NTR.TO",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "NUE",
    "type": "stock",
    "sources": [
@@ -1114,6 +1169,22 @@
   },
   {
    "symbol": "NVDA",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "ONB",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "OPEN",
    "type": "stock",
    "sources": [
     "short-list"
@@ -1141,6 +1212,14 @@
    "type": "stock",
    "sources": [
     "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "PBCS",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
    ],
    "name": ""
   },
@@ -1181,8 +1260,7 @@
    "symbol": "PFMN.TO",
    "type": "etf",
    "sources": [
-    "pinned",
-    "theme"
+    "pinned"
    ],
    "name": ""
   },
@@ -1210,14 +1288,6 @@
     "trending-etf"
    ],
    "name": "Global X Equal Weight Canadian Pipelines Index ETF"
-  },
-  {
-   "symbol": "PSCH",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": ""
   },
   {
    "symbol": "PSX",
@@ -1268,14 +1338,6 @@
    "name": ""
   },
   {
-   "symbol": "ROIV",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "RTEC.NE",
    "type": "etf",
    "sources": [
@@ -1285,6 +1347,14 @@
   },
   {
    "symbol": "SCHW",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "SCR.TO",
    "type": "stock",
    "sources": [
     "short-list"
@@ -1365,28 +1435,20 @@
    "name": ""
   },
   {
+   "symbol": "STT",
+   "type": "stock",
+   "sources": [
+    "spmo"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "SVR.TO",
    "type": "etf",
    "sources": [
     "pinned"
    ],
    "name": "iShares Silver Bullion ETF"
-  },
-  {
-   "symbol": "TCLV.TO",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": "TD Q Canadian Low Volatility ETF"
-  },
-  {
-   "symbol": "TD.TO",
-   "type": "stock",
-   "sources": [
-    "short-list"
-   ],
-   "name": ""
   },
   {
    "symbol": "TDOC.TO",
@@ -1503,10 +1565,26 @@
    "name": ""
   },
   {
+   "symbol": "USDU",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "UUP",
    "type": "etf",
    "sources": [
     "top20-etf"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "UVSP",
+   "type": "stock",
+   "sources": [
+    "short-list"
    ],
    "name": ""
   },
@@ -1877,6 +1955,14 @@
    "name": ""
   },
   {
+   "symbol": "XMW.TO",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": "iShares MSCI Min Vol Global Index ETF"
+  },
+  {
    "symbol": "XQQ.TO",
    "type": "etf",
    "sources": [
@@ -2081,10 +2167,10 @@
  ],
  "removed": [
   {
-   "symbol": "BITI",
+   "symbol": "ABNB.TO",
    "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
    "sources": [
-    "top20-etf"
+    "trending-stock"
    ]
   },
   {
@@ -2179,6 +2265,13 @@
    ]
   },
   {
+   "symbol": "RSSX.NE",
+   "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
+   "sources": [
+    "ytd50"
+   ]
+  },
+  {
    "symbol": "SPAM",
    "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
    "sources": [
@@ -2243,166 +2336,159 @@
   },
   {
    "symbol": "LRCX",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "AMAT",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "TER",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "CAT",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "STX",
-   "reason": "stock cap 33 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "MRVL",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "FIX",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "MRVL",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "WDC",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "CIEN",
-   "reason": "stock cap 33 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "ROST",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "KLAC",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
-   "symbol": "GOOG",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "symbol": "ROST",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "MU",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "GOOG",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "GOOGL",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "DELL",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
-   "symbol": "HONA.TO",
-   "reason": "stock cap 33 (Fear & Greed)",
-   "sources": [
-    "trending-stock"
-   ]
-  },
-  {
    "symbol": "COHR",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "KEYS",
-   "reason": "stock cap 33 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "STT",
-   "reason": "stock cap 33 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "HPE",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "BE",
-   "reason": "stock cap 33 (Fear & Greed)",
+   "reason": "stock cap 32 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "HPE",
+   "reason": "stock cap 32 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "AMD",
+   "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   }
  ],
  "notes": [
-  "fear_greed=33.0 stock_cap=33",
-  "trending-stock: 10",
+  "fear_greed=32.0 stock_cap=32",
+  "trending-stock: 9",
   "trending-etf: 6",
-  "ytd50: 49",
-  "short-list: 40",
+  "ytd50: 50",
+  "short-list: 50",
   "country: 5",
   "country: 10",
-  "theme: 20",
+  "theme: 19",
   "spmo: 50",
   "top20-etf: 20",
   "top20-etf: 20",
   "pinned: 104",
-  "stock cap 33: kept 33, trimmed 21",
+  "stock cap 32: kept 32, trimmed 20",
   "holder-etf: 0"
  ]
 }
