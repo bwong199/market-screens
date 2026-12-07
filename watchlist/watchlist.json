@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-07 13:38",
+ "generated": "2026-12-07 14:37",
  "fear_greed": 32.0,
  "stock_cap": 32,
  "count": 296,
- "stocks": 91,
- "etfs": 205,
+ "stocks": 92,
+ "etfs": 204,
  "by_source": {
   "country": 12,
   "pinned": 104,
-  "short-list": 58,
-  "spmo": 28,
+  "short-list": 59,
+  "spmo": 26,
   "theme": 47,
   "top20-etf": 40,
   "trending-etf": 7,
-  "trending-stock": 9,
+  "trending-stock": 11,
   "ytd50": 32
  },
  "rows": [
@@ -50,14 +50,6 @@
    "name": "Global X Artificial Intelligence & Technology Index ETF"
   },
   {
-   "symbol": "ARGX",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "ARKG",
    "type": "etf",
    "sources": [
@@ -92,14 +84,6 @@
    "name": ""
   },
   {
-   "symbol": "BCE.TO",
-   "type": "stock",
-   "sources": [
-    "short-list"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "BHDG",
    "type": "etf",
    "sources": [
@@ -125,7 +109,7 @@
    "name": ""
   },
   {
-   "symbol": "BNS.TO",
+   "symbol": "BLBD",
    "type": "stock",
    "sources": [
     "short-list"
@@ -133,10 +117,10 @@
    "name": ""
   },
   {
-   "symbol": "BNY",
+   "symbol": "BNS.TO",
    "type": "stock",
    "sources": [
-    "spmo"
+    "short-list"
    ],
    "name": ""
   },
@@ -362,6 +346,14 @@
    "name": ""
   },
   {
+   "symbol": "CP.TO",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "CRAK",
    "type": "etf",
    "sources": [
@@ -473,14 +465,6 @@
    "type": "etf",
    "sources": [
     "country"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "DXT.TO",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
    ],
    "name": ""
   },
@@ -819,10 +803,10 @@
    "name": ""
   },
   {
-   "symbol": "GEND",
-   "type": "etf",
+   "symbol": "GIB-A.TO",
+   "type": "stock",
    "sources": [
-    "top20-etf"
+    "trending-stock"
    ],
    "name": ""
   },
@@ -880,6 +864,14 @@
    "type": "etf",
    "sources": [
     "ytd50"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "GSI.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -1075,6 +1067,14 @@
    "name": ""
   },
   {
+   "symbol": "IHG",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "IHI",
    "type": "etf",
    "sources": [
@@ -1132,14 +1132,6 @@
    "name": ""
   },
   {
-   "symbol": "JBHT",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "JNJ",
    "type": "stock",
    "sources": [
@@ -1160,14 +1152,6 @@
    "type": "stock",
    "sources": [
     "short-list"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "KFR.VN",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
    ],
    "name": ""
   },
@@ -1325,6 +1309,14 @@
    "name": ""
   },
   {
+   "symbol": "NTR.TO",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "NUE",
    "type": "stock",
    "sources": [
@@ -1458,6 +1450,14 @@
    "type": "etf",
    "sources": [
     "theme"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "PPL.TO",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -1984,7 +1984,8 @@
    "symbol": "XBOX",
    "type": "etf",
    "sources": [
-    "pinned"
+    "pinned",
+    "top20-etf"
    ],
    "name": "Roundhill Box Spread ETF"
   },
@@ -2457,6 +2458,13 @@
    ]
   },
   {
+   "symbol": "ENA.VN",
+   "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
+   "sources": [
+    "trending-stock"
+   ]
+  },
+  {
    "symbol": "FBT.TO",
    "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
    "sources": [
@@ -2577,17 +2585,17 @@
    ]
   },
   {
-   "symbol": "TRMK",
-   "reason": "pending acquisition",
-   "sources": [
-    "short-list"
-   ]
-  },
-  {
    "symbol": "LITE",
    "reason": "pending acquisition",
    "sources": [
     "spmo"
+   ]
+  },
+  {
+   "symbol": "TRMK",
+   "reason": "pending acquisition",
+   "sources": [
+    "short-list"
    ]
   },
   {
@@ -2605,14 +2613,14 @@
    ]
   },
   {
-   "symbol": "TER",
+   "symbol": "AMAT",
    "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
-   "symbol": "AMAT",
+   "symbol": "TER",
    "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2717,7 +2725,28 @@
    ]
   },
   {
+   "symbol": "HPE",
+   "reason": "stock cap 32 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
    "symbol": "BE",
+   "reason": "stock cap 32 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "RECO.VN",
+   "reason": "stock cap 32 (Fear & Greed)",
+   "sources": [
+    "trending-stock"
+   ]
+  },
+  {
+   "symbol": "AMD",
    "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2731,14 +2760,14 @@
    ]
   },
   {
-   "symbol": "HPE",
+   "symbol": "JBHT",
    "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
-   "symbol": "AMD",
+   "symbol": "BNY",
    "reason": "stock cap 32 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2747,10 +2776,10 @@
  ],
  "notes": [
   "fear_greed=32.0 stock_cap=32",
-  "trending-stock: 9",
+  "trending-stock: 13",
   "trending-etf: 7",
   "ytd50: 50",
-  "short-list: 60",
+  "short-list: 61",
   "country: 5",
   "country: 10",
   "theme: 48",
@@ -2758,7 +2787,7 @@
   "top20-etf: 20",
   "top20-etf: 20",
   "pinned: 104",
-  "stock cap 32: kept 32, trimmed 21",
+  "stock cap 32: kept 32, trimmed 24",
   "holder-etf: 0"
  ]
 }
