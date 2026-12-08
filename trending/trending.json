@@ -330,7 +330,7 @@
        "rank": 2,
        "on_watchlist": false,
        "hv9": 28.5,
-       "avgvol": 155099,
+       "avgvol": 155151,
        "aumf": "$82M"
       },
       {
@@ -356,8 +356,8 @@
        "medpct": 0.1,
        "rank": 3,
        "on_watchlist": false,
-       "hv9": 14.6,
-       "avgvol": 186290,
+       "hv9": 14.8,
+       "avgvol": 186712,
        "aumf": "$2.23B"
       },
       {
@@ -384,7 +384,7 @@
        "rank": 4,
        "on_watchlist": false,
        "hv9": 8.4,
-       "avgvol": 34975,
+       "avgvol": 35056,
        "aumf": "$1.62B"
       },
       {
@@ -411,7 +411,7 @@
        "rank": 5,
        "on_watchlist": false,
        "hv9": 11.1,
-       "avgvol": 150612,
+       "avgvol": 151158,
        "aumf": "$3.70B"
       },
       {
@@ -438,7 +438,7 @@
        "rank": 6,
        "on_watchlist": false,
        "hv9": 77.6,
-       "avgvol": 83413,
+       "avgvol": 83524,
        "aumf": "$91M"
       },
       {
@@ -464,8 +464,8 @@
        "medpct": 0.26,
        "rank": 7,
        "on_watchlist": false,
-       "hv9": 54.0,
-       "avgvol": 33801,
+       "hv9": 54.4,
+       "avgvol": 34311,
        "aumf": "$53M"
       },
       {
@@ -492,7 +492,7 @@
        "rank": 8,
        "on_watchlist": false,
        "hv9": 19.7,
-       "avgvol": 26482,
+       "avgvol": 26844,
        "aumf": "$113M"
       },
       {
@@ -518,8 +518,8 @@
        "medpct": 0.33,
        "rank": 9,
        "on_watchlist": false,
-       "hv9": 77.2,
-       "avgvol": 12912,
+       "hv9": 76.3,
+       "avgvol": 12967,
        "aumf": "$28M"
       },
       {
@@ -545,8 +545,8 @@
        "medpct": 0.23,
        "rank": 10,
        "on_watchlist": false,
-       "hv9": 52.9,
-       "avgvol": 12681,
+       "hv9": 53.3,
+       "avgvol": 12722,
        "aumf": "$16M"
       },
       {
@@ -573,7 +573,7 @@
        "rank": 11,
        "on_watchlist": false,
        "hv9": 13.5,
-       "avgvol": 7232,
+       "avgvol": 7250,
        "aumf": "$11M"
       },
       {
@@ -599,8 +599,8 @@
        "medpct": 0.53,
        "rank": 12,
        "on_watchlist": true,
-       "hv9": 88.3,
-       "avgvol": 17800,
+       "hv9": 89.1,
+       "avgvol": 17927,
        "aumf": "$19M"
       },
       {
@@ -626,8 +626,8 @@
        "medpct": 0.73,
        "rank": 13,
        "on_watchlist": true,
-       "hv9": 19.4,
-       "avgvol": 32348,
+       "hv9": 18.5,
+       "avgvol": 32380,
        "aumf": "$602M"
       },
       {
@@ -653,8 +653,8 @@
        "medpct": 0.66,
        "rank": 14,
        "on_watchlist": true,
-       "hv9": 51.4,
-       "avgvol": 404158,
+       "hv9": 52.0,
+       "avgvol": 408466,
        "aumf": "$1.44B"
       },
       {
@@ -680,8 +680,8 @@
        "medpct": 0.89,
        "rank": 15,
        "on_watchlist": true,
-       "hv9": 55.8,
-       "avgvol": 635175,
+       "hv9": 56.5,
+       "avgvol": 644366,
        "aumf": "$4.23B"
       },
       {
@@ -707,8 +707,8 @@
        "medpct": 0.96,
        "rank": 16,
        "on_watchlist": true,
-       "hv9": 14.6,
-       "avgvol": 270021,
+       "hv9": 14.2,
+       "avgvol": 270628,
        "aumf": "$383M"
       },
       {
@@ -735,7 +735,7 @@
        "rank": 17,
        "on_watchlist": true,
        "hv9": 15.8,
-       "avgvol": 149309,
+       "avgvol": 149315,
        "aumf": "$1.44B"
       },
       {
@@ -761,8 +761,8 @@
        "medpct": 0.76,
        "rank": 18,
        "on_watchlist": true,
-       "hv9": 66.4,
-       "avgvol": 5884002,
+       "hv9": 67.2,
+       "avgvol": 5968672,
        "aumf": "$3.24B"
       },
       {
@@ -788,8 +788,8 @@
        "medpct": 0.83,
        "rank": 19,
        "on_watchlist": true,
-       "hv9": 66.2,
-       "avgvol": 206511,
+       "hv9": 67.4,
+       "avgvol": 210802,
        "aumf": "$311M"
       },
       {
@@ -842,8 +842,8 @@
        "medpct": 1.39,
        "rank": 21,
        "on_watchlist": false,
-       "hv9": 9.5,
-       "avgvol": 8731,
+       "hv9": 9.3,
+       "avgvol": 8750,
        "aumf": "$39M"
       },
       {
@@ -869,8 +869,8 @@
        "medpct": 1.46,
        "rank": 22,
        "on_watchlist": true,
-       "hv9": 15.5,
-       "avgvol": 171910,
+       "hv9": 15.2,
+       "avgvol": 171993,
        "aumf": "$1.13B"
       },
       {
@@ -897,7 +897,7 @@
        "rank": 23,
        "on_watchlist": false,
        "hv9": 77.2,
-       "avgvol": 878580,
+       "avgvol": 881984,
        "aumf": "$122M"
       },
       {
@@ -923,8 +923,8 @@
        "medpct": 1.79,
        "rank": 24,
        "on_watchlist": true,
-       "hv9": 18.5,
-       "avgvol": 64389,
+       "hv9": 18.2,
+       "avgvol": 65040,
        "aumf": "$3.21B"
       },
       {
@@ -950,8 +950,8 @@
        "medpct": 1.72,
        "rank": 25,
        "on_watchlist": true,
-       "hv9": 50.7,
-       "avgvol": 2959539,
+       "hv9": 51.3,
+       "avgvol": 2986458,
        "aumf": "$20.30B"
       },
       {
@@ -977,8 +977,8 @@
        "medpct": 1.75,
        "rank": 26,
        "on_watchlist": true,
-       "hv9": 19.8,
-       "avgvol": 16963,
+       "hv9": 19.1,
+       "avgvol": 16986,
        "aumf": "$199M"
       },
       {
@@ -1005,7 +1005,7 @@
        "rank": 27,
        "on_watchlist": true,
        "hv9": 3.7,
-       "avgvol": 1828858,
+       "avgvol": 1832429,
        "aumf": "$510M"
       },
       {
@@ -1031,8 +1031,8 @@
        "medpct": 1.75,
        "rank": 28,
        "on_watchlist": true,
-       "hv9": 8.5,
-       "avgvol": 10048,
+       "hv9": 8.6,
+       "avgvol": 10297,
        "aumf": "$274M"
       },
       {
@@ -1059,7 +1059,7 @@
        "rank": 29,
        "on_watchlist": true,
        "hv9": 1.7,
-       "avgvol": 546712,
+       "avgvol": 547704,
        "aumf": "$359M"
       },
       {
@@ -1085,8 +1085,8 @@
        "medpct": 1.92,
        "rank": 30,
        "on_watchlist": true,
-       "hv9": 16.7,
-       "avgvol": 271672,
+       "hv9": 16.5,
+       "avgvol": 272990,
        "aumf": "$1.75B"
       },
       {
@@ -1113,7 +1113,7 @@
        "rank": 31,
        "on_watchlist": true,
        "hv9": 11.8,
-       "avgvol": 79047,
+       "avgvol": 79147,
        "aumf": "$286M"
       },
       {
@@ -1140,7 +1140,7 @@
        "rank": 32,
        "on_watchlist": true,
        "hv9": 0.8,
-       "avgvol": 40705,
+       "avgvol": 41048,
        "aumf": "$283M"
       },
       {
@@ -1166,8 +1166,8 @@
        "medpct": 2.09,
        "rank": 33,
        "on_watchlist": true,
-       "hv9": 14.8,
-       "avgvol": 384540,
+       "hv9": 14.6,
+       "avgvol": 386062,
        "aumf": "$846M"
       },
       {
@@ -1194,7 +1194,7 @@
        "rank": 34,
        "on_watchlist": true,
        "hv9": 0.2,
-       "avgvol": 23560,
+       "avgvol": 23586,
        "aumf": "$493M"
       },
       {
@@ -1220,8 +1220,8 @@
        "medpct": 1.01,
        "rank": 35,
        "on_watchlist": true,
-       "hv9": 14.5,
-       "avgvol": 273106,
+       "hv9": 14.2,
+       "avgvol": 276206,
        "aumf": "$1.28B"
       },
       {
@@ -1247,8 +1247,8 @@
        "medpct": 1.75,
        "rank": 36,
        "on_watchlist": true,
-       "hv9": 19.4,
-       "avgvol": 2269621,
+       "hv9": 18.9,
+       "avgvol": 2274734,
        "aumf": "$12.07B"
       },
       {
@@ -1275,7 +1275,7 @@
        "rank": 37,
        "on_watchlist": true,
        "hv9": 13.7,
-       "avgvol": 11359,
+       "avgvol": 11396,
        "aumf": "$97M"
       },
       {
@@ -1301,8 +1301,8 @@
        "medpct": 0.7,
        "rank": 38,
        "on_watchlist": false,
-       "hv9": 65.3,
-       "avgvol": 8252,
+       "hv9": 67.3,
+       "avgvol": 8318,
        "aumf": "$10M"
       },
       {
@@ -1328,8 +1328,8 @@
        "medpct": 1.95,
        "rank": 39,
        "on_watchlist": true,
-       "hv9": 12.3,
-       "avgvol": 86093,
+       "hv9": 12.0,
+       "avgvol": 87046,
        "aumf": "$2.18B"
       },
       {
@@ -1356,7 +1356,7 @@
        "rank": 40,
        "on_watchlist": false,
        "hv9": 13.6,
-       "avgvol": 9912,
+       "avgvol": 9937,
        "aumf": "$235M"
       },
       {
@@ -1383,7 +1383,7 @@
        "rank": 41,
        "on_watchlist": true,
        "hv9": 13.9,
-       "avgvol": 23350,
+       "avgvol": 23365,
        "aumf": "$88M"
       },
       {
@@ -1410,7 +1410,7 @@
        "rank": 42,
        "on_watchlist": true,
        "hv9": 15.6,
-       "avgvol": 346269,
+       "avgvol": 346429,
        "aumf": "$4.67B"
       },
       {
@@ -1436,8 +1436,8 @@
        "medpct": 2.78,
        "rank": 43,
        "on_watchlist": true,
-       "hv9": 18.0,
-       "avgvol": 37704,
+       "hv9": 17.8,
+       "avgvol": 37866,
        "aumf": "$628M"
       },
       {
@@ -1463,8 +1463,8 @@
        "medpct": 1.49,
        "rank": 44,
        "on_watchlist": true,
-       "hv9": 15.6,
-       "avgvol": 233853,
+       "hv9": 15.5,
+       "avgvol": 234502,
        "aumf": "$4.06B"
       },
       {
@@ -1491,7 +1491,7 @@
        "rank": 45,
        "on_watchlist": false,
        "hv9": 0.3,
-       "avgvol": 38055,
+       "avgvol": 38060,
        "aumf": "$1.72B"
       },
       {
@@ -1517,8 +1517,8 @@
        "medpct": 1.32,
        "rank": 46,
        "on_watchlist": true,
-       "hv9": 16.1,
-       "avgvol": 10788924,
+       "hv9": 16.2,
+       "avgvol": 10865685,
        "aumf": "$47.09B"
       },
       {
@@ -1544,8 +1544,8 @@
        "medpct": 2.19,
        "rank": 47,
        "on_watchlist": true,
-       "hv9": 20.7,
-       "avgvol": 73035,
+       "hv9": 19.7,
+       "avgvol": 73376,
        "aumf": "$150M"
       },
       {
@@ -1571,8 +1571,8 @@
        "medpct": 1.49,
        "rank": 48,
        "on_watchlist": true,
-       "hv9": 15.6,
-       "avgvol": 726710,
+       "hv9": 15.7,
+       "avgvol": 727326,
        "aumf": "$4.83B"
       },
       {
@@ -1599,7 +1599,7 @@
        "rank": 49,
        "on_watchlist": true,
        "hv9": 14.9,
-       "avgvol": 241137,
+       "avgvol": 241533,
        "aumf": "$21.10B"
       },
       {
@@ -1626,7 +1626,7 @@
        "rank": 50,
        "on_watchlist": false,
        "hv9": 10.7,
-       "avgvol": 8692,
+       "avgvol": 8750,
        "aumf": "$48M"
       },
       {
@@ -1652,8 +1652,8 @@
        "medpct": 55.53,
        "rank": 1658,
        "on_watchlist": false,
-       "hv9": 4.6,
-       "avgvol": 201306,
+       "hv9": 4.7,
+       "avgvol": 203676,
        "aumf": "$368M"
       },
       {
@@ -1680,7 +1680,7 @@
        "rank": 1845,
        "on_watchlist": false,
        "hv9": 4.4,
-       "avgvol": 18791,
+       "avgvol": 18793,
        "aumf": "$62M"
       },
       {
@@ -1707,7 +1707,7 @@
        "rank": 2276,
        "on_watchlist": false,
        "hv9": 4.1,
-       "avgvol": 61374,
+       "avgvol": 62291,
        "aumf": "$86M"
       },
       {
@@ -1734,7 +1734,7 @@
        "rank": 2368,
        "on_watchlist": false,
        "hv9": 6.3,
-       "avgvol": 146108,
+       "avgvol": 146201,
        "aumf": "$445M"
       },
       {
@@ -1761,7 +1761,7 @@
        "rank": 2417,
        "on_watchlist": false,
        "hv9": 4.5,
-       "avgvol": 62312,
+       "avgvol": 62602,
        "aumf": "$315M"
       },
       {
@@ -1788,7 +1788,7 @@
        "rank": 2548,
        "on_watchlist": false,
        "hv9": 5.1,
-       "avgvol": 15496,
+       "avgvol": 15561,
        "aumf": "$85M"
       }
      ]
@@ -1823,8 +1823,8 @@
        "medpct": 0.78,
        "rank": 1,
        "on_watchlist": true,
-       "hv9": 70.3,
-       "avgvol": 29131,
+       "hv9": 70.4,
+       "avgvol": 29152,
        "aumf": "C$16M"
       },
       {
@@ -1850,8 +1850,8 @@
        "medpct": 1.1,
        "rank": 2,
        "on_watchlist": true,
-       "hv9": 17.3,
-       "avgvol": 61419,
+       "hv9": 17.0,
+       "avgvol": 61499,
        "aumf": "C$742M"
       },
       {
@@ -1877,8 +1877,8 @@
        "medpct": 1.25,
        "rank": 3,
        "on_watchlist": true,
-       "hv9": 13.9,
-       "avgvol": 637558,
+       "hv9": 14.0,
+       "avgvol": 643996,
        "aumf": "C$752M"
       },
       {
@@ -1931,8 +1931,8 @@
        "medpct": 0.78,
        "rank": 5,
        "on_watchlist": false,
-       "hv9": 53.6,
-       "avgvol": 9015,
+       "hv9": 54.4,
+       "avgvol": 9042,
        "aumf": "C$52M"
       },
       {
@@ -1985,8 +1985,8 @@
        "medpct": 2.35,
        "rank": 7,
        "on_watchlist": true,
-       "hv9": 8.8,
-       "avgvol": 17489,
+       "hv9": 8.7,
+       "avgvol": 17519,
        "aumf": "C$2.77B"
       },
       {
@@ -2012,8 +2012,8 @@
        "medpct": 2.04,
        "rank": 8,
        "on_watchlist": false,
-       "hv9": 65.2,
-       "avgvol": 11396,
+       "hv9": 65.8,
+       "avgvol": 11592,
        "aumf": "C$266M"
       },
       {
@@ -2094,7 +2094,7 @@
        "rank": 11,
        "on_watchlist": true,
        "hv9": 7.3,
-       "avgvol": 120158,
+       "avgvol": 120168,
        "aumf": "C$1.01B"
       },
       {
@@ -2201,8 +2201,8 @@
        "medpct": 3.29,
        "rank": 15,
        "on_watchlist": true,
-       "hv9": 6.4,
-       "avgvol": 42083,
+       "hv9": 6.3,
+       "avgvol": 42106,
        "aumf": "C$6.34B"
       },
       {
@@ -2363,8 +2363,8 @@
        "medpct": 4.39,
        "rank": 21,
        "on_watchlist": false,
-       "hv9": 9.8,
-       "avgvol": 11380,
+       "hv9": 10.6,
+       "avgvol": 10981,
        "aumf": "C$145M"
       },
       {
@@ -2499,7 +2499,7 @@
        "rank": 26,
        "on_watchlist": false,
        "hv9": 7.6,
-       "avgvol": 118052,
+       "avgvol": 118076,
        "aumf": "C$1.25B"
       },
       {
@@ -2526,7 +2526,7 @@
        "rank": 27,
        "on_watchlist": true,
        "hv9": 5.6,
-       "avgvol": 17939,
+       "avgvol": 17949,
        "aumf": "C$569M"
       },
       {
@@ -2553,7 +2553,7 @@
        "rank": 28,
        "on_watchlist": true,
        "hv9": 13.8,
-       "avgvol": 76228,
+       "avgvol": 76844,
        "aumf": "C$440M"
       },
       {
@@ -2633,8 +2633,8 @@
        "medpct": 10.5,
        "rank": 31,
        "on_watchlist": false,
-       "hv9": 8.8,
-       "avgvol": 1280,
+       "hv9": 8.4,
+       "avgvol": 1670,
        "aumf": "C$11M"
       },
       {
@@ -2660,8 +2660,8 @@
        "medpct": 7.05,
        "rank": 32,
        "on_watchlist": false,
-       "hv9": 6.5,
-       "avgvol": 6670,
+       "hv9": 6.6,
+       "avgvol": 5644,
        "aumf": "C$549M"
       },
       {
@@ -2715,7 +2715,7 @@
        "rank": 34,
        "on_watchlist": true,
        "hv9": 7.1,
-       "avgvol": 188334,
+       "avgvol": 189216,
        "aumf": "C$4.50B"
       },
       {
@@ -2823,7 +2823,7 @@
        "rank": 38,
        "on_watchlist": true,
        "hv9": 15.7,
-       "avgvol": 14165,
+       "avgvol": 14230,
        "aumf": "C$293M"
       },
       {
@@ -2850,7 +2850,7 @@
        "rank": 39,
        "on_watchlist": true,
        "hv9": 8.7,
-       "avgvol": 102508,
+       "avgvol": 102524,
        "aumf": "C$2.15B"
       },
       {
@@ -2877,7 +2877,7 @@
        "rank": 40,
        "on_watchlist": true,
        "hv9": 3.4,
-       "avgvol": 1177957,
+       "avgvol": 1196371,
        "aumf": "C$317M"
       },
       {
@@ -2930,8 +2930,8 @@
        "medpct": 9.72,
        "rank": 42,
        "on_watchlist": true,
-       "hv9": 8.9,
-       "avgvol": 54706,
+       "hv9": 8.4,
+       "avgvol": 54830,
        "aumf": "C$516M"
       },
       {
@@ -2957,7 +2957,7 @@
        "medpct": 5.96,
        "rank": 43,
        "on_watchlist": true,
-       "hv9": 12.5,
+       "hv9": 12.4,
        "avgvol": 12810,
        "aumf": "C$50M"
       },
@@ -2984,8 +2984,8 @@
        "medpct": 9.4,
        "rank": 44,
        "on_watchlist": true,
-       "hv9": 16.4,
-       "avgvol": 22637,
+       "hv9": 16.5,
+       "avgvol": 23033,
        "aumf": "C$261M"
       },
       {
@@ -3038,8 +3038,8 @@
        "medpct": 9.09,
        "rank": 46,
        "on_watchlist": true,
-       "hv9": 8.4,
-       "avgvol": 32780,
+       "hv9": 8.2,
+       "avgvol": 31903,
        "aumf": "C$727M"
       },
       {
@@ -3066,7 +3066,7 @@
        "rank": 47,
        "on_watchlist": true,
        "hv9": 8.8,
-       "avgvol": 267959,
+       "avgvol": 268394,
        "aumf": "C$2.26B"
       },
       {
@@ -3146,8 +3146,8 @@
        "medpct": 8.93,
        "rank": 50,
        "on_watchlist": false,
-       "hv9": 6.8,
-       "avgvol": 11371,
+       "hv9": 5.4,
+       "avgvol": 9586,
        "aumf": "C$15M"
       }
      ]
@@ -3364,8 +3364,8 @@
        "price": 5.04,
        "chg": 1034.1,
        "indices": "RUT(1971):2,9/11",
-       "hv9": 188.7,
-       "avgvol": 255958
+       "hv9": 198.4,
+       "avgvol": 263836
       },
       {
        "rank": 2,
@@ -3379,8 +3379,8 @@
        "price": 18.47,
        "chg": -2.0,
        "indices": "RUT(1971):4,6/11",
-       "hv9": 34.7,
-       "avgvol": 2224388
+       "hv9": 34.1,
+       "avgvol": 2238205
       },
       {
        "rank": 3,
@@ -3394,8 +3394,8 @@
        "price": 258.22,
        "chg": -2.6,
        "indices": "SP400(399):1,9/11 \u00b7 RMC(817):4,6/11",
-       "hv9": 36.6,
-       "avgvol": 3291930
+       "hv9": 36.7,
+       "avgvol": 3306141
       },
       {
        "rank": 4,
@@ -3409,8 +3409,8 @@
        "price": 15.02,
        "chg": 1.0,
        "indices": "RUT(1971):8,5/11",
-       "hv9": 27.1,
-       "avgvol": 1514416
+       "hv9": 27.3,
+       "avgvol": 1518675
       },
       {
        "rank": 5,
@@ -3424,8 +3424,8 @@
        "price": 9.9,
        "chg": -0.4,
        "indices": "RUT(1971):10,6/11",
-       "hv9": 37.4,
-       "avgvol": 1150083
+       "hv9": 41.0,
+       "avgvol": 1157360
       },
       {
        "rank": 6,
@@ -3439,8 +3439,8 @@
        "price": 25.89,
        "chg": -3.8,
        "indices": "RUT(1971):11,6/11",
-       "hv9": 56.4,
-       "avgvol": 2465649
+       "hv9": 59.6,
+       "avgvol": 2481508
       },
       {
        "rank": 7,
@@ -3454,8 +3454,8 @@
        "price": 113.61,
        "chg": -2.2,
        "indices": "RUT(1971):13,4/11",
-       "hv9": 45.7,
-       "avgvol": 664003
+       "hv9": 46.9,
+       "avgvol": 667767
       },
       {
        "rank": 8,
@@ -3469,8 +3469,8 @@
        "price": 55.83,
        "chg": -0.7,
        "indices": "SPIADR(144):1,6/11",
-       "hv9": 37.9,
-       "avgvol": 4324974
+       "hv9": 37.5,
+       "avgvol": 4406637
       },
       {
        "rank": 9,
@@ -3484,8 +3484,8 @@
        "price": 25.84,
        "chg": -0.6,
        "indices": "RUT(1971):14,9/11",
-       "hv9": 59.4,
-       "avgvol": 305151
+       "hv9": 56.5,
+       "avgvol": 306534
       },
       {
        "rank": 10,
@@ -3499,8 +3499,8 @@
        "price": null,
        "chg": 0.5,
        "indices": "NDX100(101):2,11/11 \u00b7 SP500(502):4,9/11",
-       "hv9": 21.5,
-       "avgvol": 838027
+       "hv9": 21.4,
+       "avgvol": 842783
       },
       {
        "rank": 11,
@@ -3514,8 +3514,8 @@
        "price": 9.54,
        "chg": 1.4,
        "indices": "RUT(1971):17,6/11",
-       "hv9": 72.7,
-       "avgvol": 1178783
+       "hv9": 72.8,
+       "avgvol": 1185752
       },
       {
        "rank": 12,
@@ -3530,7 +3530,7 @@
        "chg": 0.1,
        "indices": "RUT(1971):17,4/11",
        "hv9": 59.9,
-       "avgvol": 1084398
+       "avgvol": 1100500
       },
       {
        "rank": 13,
@@ -3544,8 +3544,8 @@
        "price": 61.62,
        "chg": 0.8,
        "indices": "RUT(1971):19,4/11",
-       "hv9": 24.6,
-       "avgvol": 111992
+       "hv9": 25.2,
+       "avgvol": 112461
       },
       {
        "rank": 14,
@@ -3559,8 +3559,8 @@
        "price": 33.91,
        "chg": 6.0,
        "indices": "RMC(817):8,9/11",
-       "hv9": 92.1,
-       "avgvol": 16114534
+       "hv9": 92.2,
+       "avgvol": 16284536
       },
       {
        "rank": 15,
@@ -3574,8 +3574,8 @@
        "price": 38.17,
        "chg": -2.4,
        "indices": "RUT(1971):20,5/11",
-       "hv9": 43.6,
-       "avgvol": 2414530
+       "hv9": 41.9,
+       "avgvol": 2422928
       },
       {
        "rank": 16,
@@ -3589,8 +3589,8 @@
        "price": 265.6,
        "chg": -2.0,
        "indices": "RUT(1971):20,3/11",
-       "hv9": 18.6,
-       "avgvol": 752486
+       "hv9": 16.6,
+       "avgvol": 756242
       },
       {
        "rank": 17,
@@ -3604,8 +3604,8 @@
        "price": 45.8,
        "chg": -0.3,
        "indices": "SP400(399):5,6/11 \u00b7 RMC(817):12,4/11",
-       "hv9": 20.7,
-       "avgvol": 1559344
+       "hv9": 20.6,
+       "avgvol": 1563051
       },
       {
        "rank": 18,
@@ -3619,8 +3619,8 @@
        "price": 8.54,
        "chg": -1.2,
        "indices": "RUT(1971):26,4/11",
-       "hv9": 80.4,
-       "avgvol": 662185
+       "hv9": 77.6,
+       "avgvol": 665832
       },
       {
        "rank": 19,
@@ -3635,7 +3635,7 @@
        "chg": -2.9,
        "indices": "SP500(502):7,5/11 \u00b7 RMC(817):13,5/11",
        "hv9": 59.9,
-       "avgvol": 9709429
+       "avgvol": 9738618
       },
       {
        "rank": 20,
@@ -3649,8 +3649,8 @@
        "price": 61.97,
        "chg": -0.3,
        "indices": "RUT(1971):29,0/11",
-       "hv9": 20.5,
-       "avgvol": 573349
+       "hv9": 20.6,
+       "avgvol": 575752
       },
       {
        "rank": 21,
@@ -3664,8 +3664,8 @@
        "price": 12.1,
        "chg": -1.6,
        "indices": "RUT(1971):31,3/11",
-       "hv9": 52.6,
-       "avgvol": 543688
+       "hv9": 52.5,
+       "avgvol": 545615
       },
       {
        "rank": 22,
@@ -3679,8 +3679,8 @@
        "price": 30.47,
        "chg": 0.6,
        "indices": "RUT(1971):32,2/11",
-       "hv9": 34.8,
-       "avgvol": 1223018
+       "hv9": 35.9,
+       "avgvol": 1229115
       },
       {
        "rank": 23,
@@ -3694,8 +3694,8 @@
        "price": 110.41,
        "chg": 4.5,
        "indices": "SP400(399):7,10/11 \u00b7 RMC(817):17,8/11",
-       "hv9": 57.9,
-       "avgvol": 2318403
+       "hv9": 59.8,
+       "avgvol": 2372693
       },
       {
        "rank": 24,
@@ -3709,8 +3709,8 @@
        "price": 133.35,
        "chg": 0.3,
        "indices": "SP500(502):9,7/11",
-       "hv9": 18.5,
-       "avgvol": 12022328
+       "hv9": 18.4,
+       "avgvol": 12072207
       },
       {
        "rank": 25,
@@ -3724,8 +3724,8 @@
        "price": 168.41,
        "chg": 0.9,
        "indices": "SP400(399):8,8/11 \u00b7 RMC(817):15,5/11",
-       "hv9": 66.8,
-       "avgvol": 642657
+       "hv9": 66.7,
+       "avgvol": 644367
       },
       {
        "rank": 26,
@@ -3739,8 +3739,8 @@
        "price": 211.64,
        "chg": -0.1,
        "indices": "SP400(399):9,5/11 \u00b7 RMC(817):15,4/11",
-       "hv9": 23.9,
-       "avgvol": 301202
+       "hv9": 23.8,
+       "avgvol": 303068
       },
       {
        "rank": 27,
@@ -3754,8 +3754,8 @@
        "price": 26.85,
        "chg": -4.7,
        "indices": "RMC(817):15,8/11",
-       "hv9": 346.4,
-       "avgvol": 16589918
+       "hv9": 349.7,
+       "avgvol": 16695434
       },
       {
        "rank": 28,
@@ -3769,8 +3769,8 @@
        "price": 19.89,
        "chg": 2.2,
        "indices": "RUT(1971):38,2/11",
-       "hv9": 55.4,
-       "avgvol": 1788464
+       "hv9": 55.7,
+       "avgvol": 1798312
       },
       {
        "rank": 29,
@@ -3785,7 +3785,7 @@
        "chg": 0.0,
        "indices": "RMC(817):16,4/11",
        "hv9": 3.9,
-       "avgvol": 3341287
+       "avgvol": 3348250
       },
       {
        "rank": 30,
@@ -3799,8 +3799,8 @@
        "price": 44.05,
        "chg": -1.4,
        "indices": "RUT(1971):39,1/11",
-       "hv9": 28.8,
-       "avgvol": 835544
+       "hv9": 27.9,
+       "avgvol": 839658
       },
       {
        "rank": 31,
@@ -3814,8 +3814,8 @@
        "price": 26.23,
        "chg": 3.8,
        "indices": "RUT(1971):39,0/11",
-       "hv9": 32.1,
-       "avgvol": 437086
+       "hv9": 32.5,
+       "avgvol": 439493
       },
       {
        "rank": 32,
@@ -3829,8 +3829,8 @@
        "price": 470.55,
        "chg": 4.0,
        "indices": "NDX100(101):3,11/11 \u00b7 SP500(502):10,8/11",
-       "hv9": 81.4,
-       "avgvol": 8446267
+       "hv9": 81.5,
+       "avgvol": 8510382
       },
       {
        "rank": 33,
@@ -3844,8 +3844,8 @@
        "price": 49.39,
        "chg": 0.6,
        "indices": "RUT(1971):42,1/11",
-       "hv9": 66.6,
-       "avgvol": 3462744
+       "hv9": 66.5,
+       "avgvol": 3475135
       },
       {
        "rank": 34,
@@ -3859,8 +3859,8 @@
        "price": 37.85,
        "chg": 1.2,
        "indices": "RUT(1971):43,0/11",
-       "hv9": 32.0,
-       "avgvol": 964923
+       "hv9": 32.1,
+       "avgvol": 966825
       },
       {
        "rank": 35,
@@ -3874,8 +3874,8 @@
        "price": 37.84,
        "chg": -2.1,
        "indices": "RUT(1971):44,2/11",
-       "hv9": 52.0,
-       "avgvol": 1344652
+       "hv9": 52.7,
+       "avgvol": 1348358
       },
       {
        "rank": 36,
@@ -3889,8 +3889,8 @@
        "price": 45.31,
        "chg": 0.9,
        "indices": "RUT(1971):48,0/11",
-       "hv9": 38.3,
-       "avgvol": 152809
+       "hv9": 38.7,
+       "avgvol": 153635
       },
       {
        "rank": 37,
@@ -3905,7 +3905,7 @@
        "chg": 1.1,
        "indices": "SP400(399):15,8/11 \u00b7 RMC(817):20,3/11",
        "hv9": 30.5,
-       "avgvol": 469954
+       "avgvol": 471879
       },
       {
        "rank": 38,
@@ -3920,7 +3920,7 @@
        "chg": 1.9,
        "indices": "RMC(817):20,5/11",
        "hv9": 32.3,
-       "avgvol": 2211398
+       "avgvol": 2216749
       },
       {
        "rank": 39,
@@ -3934,8 +3934,8 @@
        "price": 22.88,
        "chg": 2.7,
        "indices": "RUT(1971):49,0/11",
-       "hv9": 44.4,
-       "avgvol": 756948
+       "hv9": 45.2,
+       "avgvol": 762204
       },
       {
        "rank": 40,
@@ -3949,8 +3949,8 @@
        "price": 93.37,
        "chg": 0.6,
        "indices": "SP400(399):10,6/11 \u00b7 RUT(1971):62,1/11",
-       "hv9": 20.9,
-       "avgvol": 394045
+       "hv9": 21.1,
+       "avgvol": 395722
       },
       {
        "rank": 41,
@@ -3964,8 +3964,8 @@
        "price": 168.42,
        "chg": -0.5,
        "indices": "RMC(817):21,3/11",
-       "hv9": 21.4,
-       "avgvol": 672877
+       "hv9": 21.8,
+       "avgvol": 682623
       },
       {
        "rank": 42,
@@ -3979,8 +3979,8 @@
        "price": 107.2,
        "chg": -3.4,
        "indices": "RUT(1971):51,0/11",
-       "hv9": 35.0,
-       "avgvol": 555618
+       "hv9": 34.6,
+       "avgvol": 557800
       },
       {
        "rank": 43,
@@ -3994,8 +3994,8 @@
        "price": 30.91,
        "chg": 2.2,
        "indices": "RUT(1971):54,1/11",
-       "hv9": 23.7,
-       "avgvol": 2210795
+       "hv9": 23.8,
+       "avgvol": 2235794
       },
       {
        "rank": 44,
@@ -4009,8 +4009,8 @@
        "price": 127.14,
        "chg": -0.7,
        "indices": "SP400(399):11,4/11 \u00b7 RUT(1971):68,1/11",
-       "hv9": 27.8,
-       "avgvol": 459824
+       "hv9": 27.6,
+       "avgvol": 461136
       },
       {
        "rank": 45,
@@ -4024,8 +4024,8 @@
        "price": 452.89,
        "chg": 0.1,
        "indices": "SPIADR(144):4,11/11",
-       "hv9": 21.1,
-       "avgvol": 281393
+       "hv9": 20.7,
+       "avgvol": 284424
       },
       {
        "rank": 46,
@@ -4039,8 +4039,8 @@
        "price": 22.59,
        "chg": -0.3,
        "indices": "SPIADR(144):4,9/11",
-       "hv9": 24.1,
-       "avgvol": 3413900
+       "hv9": 23.4,
+       "avgvol": 3425922
       },
       {
        "rank": 47,
@@ -4070,7 +4070,7 @@
        "chg": -0.1,
        "indices": "RUT(1971):56,0/11",
        "hv9": 24.7,
-       "avgvol": 191948
+       "avgvol": 192324
       },
       {
        "rank": 49,
@@ -4084,8 +4084,8 @@
        "price": 22.48,
        "chg": -0.5,
        "indices": "RUT(1971):56,1/11",
-       "hv9": 13.5,
-       "avgvol": 720715
+       "hv9": 14.4,
+       "avgvol": 725302
       },
       {
        "rank": 50,
@@ -4099,8 +4099,8 @@
        "price": 16.25,
        "chg": -0.2,
        "indices": "RUT(1971):57,1/11",
-       "hv9": 15.6,
-       "avgvol": 522784
+       "hv9": 15.2,
+       "avgvol": 524941
       }
      ]
     },
@@ -4123,8 +4123,8 @@
        "price": 243.76,
        "chg": 0.4,
        "indices": "TSX(217):2,7/11 \u00b7 XCS(231):4,8/11",
-       "hv9": 18.8,
-       "avgvol": 117174
+       "hv9": 19.2,
+       "avgvol": 117450
       },
       {
        "rank": 2,
@@ -4138,8 +4138,8 @@
        "price": 8.28,
        "chg": 1.0,
        "indices": "TSXV(141):2,10/11",
-       "hv9": 23.7,
-       "avgvol": 155362
+       "hv9": 23.3,
+       "avgvol": 155832
       },
       {
        "rank": 3,
@@ -4154,7 +4154,7 @@
        "chg": -0.7,
        "indices": "TSX60(61):1,8/11 \u00b7 TSX(217):8,7/11",
        "hv9": 64.9,
-       "avgvol": 2797904
+       "avgvol": 2803108
       },
       {
        "rank": 4,
@@ -4168,8 +4168,8 @@
        "price": 117.85,
        "chg": 0.3,
        "indices": "TSX(217):4,9/11 \u00b7 XCS(231):7,9/11",
-       "hv9": 21.0,
-       "avgvol": 75096
+       "hv9": 21.1,
+       "avgvol": 75306
       },
       {
        "rank": 5,
@@ -4183,8 +4183,8 @@
        "price": 0.78,
        "chg": 2.6,
        "indices": "TSXV(141):3,8/11",
-       "hv9": 39.2,
-       "avgvol": 497483
+       "hv9": 38.8,
+       "avgvol": 497583
       },
       {
        "rank": 6,
@@ -4199,7 +4199,7 @@
        "chg": -0.2,
        "indices": "TSX(217):5,10/11",
        "hv9": 93.0,
-       "avgvol": 1164156
+       "avgvol": 1173668
       },
       {
        "rank": 7,
@@ -4213,8 +4213,8 @@
        "price": 12.8,
        "chg": -0.4,
        "indices": "XCS(231):6,8/11",
-       "hv9": 22.7,
-       "avgvol": 72131
+       "hv9": 20.7,
+       "avgvol": 73001
       },
       {
        "rank": 8,
@@ -4228,8 +4228,8 @@
        "price": 64.16,
        "chg": 0.2,
        "indices": "TSX(217):7,8/11",
-       "hv9": 12.2,
-       "avgvol": 642007
+       "hv9": 12.0,
+       "avgvol": 645029
       },
       {
        "rank": 9,
@@ -4243,8 +4243,8 @@
        "price": 49.56,
        "chg": 1.2,
        "indices": "XCS(231):8,8/11",
-       "hv9": 39.2,
-       "avgvol": 59236
+       "hv9": 39.4,
+       "avgvol": 59754
       },
       {
        "rank": 10,
@@ -4258,8 +4258,8 @@
        "price": 1.16,
        "chg": -3.3,
        "indices": "TSXV(141):5,9/11",
-       "hv9": 49.1,
-       "avgvol": 411230
+       "hv9": 44.4,
+       "avgvol": 431523
       },
       {
        "rank": 11,
@@ -4273,8 +4273,8 @@
        "price": 35.5,
        "chg": -0.3,
        "indices": "XCS(231):9,6/11",
-       "hv9": 23.5,
-       "avgvol": 55645
+       "hv9": 24.6,
+       "avgvol": 55758
       },
       {
        "rank": 12,
@@ -4288,8 +4288,8 @@
        "price": 12.77,
        "chg": -1.2,
        "indices": "TSX(217):9,6/11 \u00b7 XCS(231):11,7/11",
-       "hv9": 43.3,
-       "avgvol": 618222
+       "hv9": 44.0,
+       "avgvol": 620116
       },
       {
        "rank": 13,
@@ -4318,8 +4318,8 @@
        "price": 4.4,
        "chg": 1.1,
        "indices": "TSXV(141):6,7/11",
-       "hv9": 75.0,
-       "avgvol": 62253
+       "hv9": 74.4,
+       "avgvol": 62413
       },
       {
        "rank": 15,
@@ -4333,8 +4333,8 @@
        "price": 19.34,
        "chg": 0.2,
        "indices": "XCS(231):11,5/11",
-       "hv9": 22.7,
-       "avgvol": 37690
+       "hv9": 22.6,
+       "avgvol": 37860
       },
       {
        "rank": 16,
@@ -4348,8 +4348,8 @@
        "price": 124.41,
        "chg": 1.6,
        "indices": "TSX60(61):3,10/11 \u00b7 TSX(217):13,6/11",
-       "hv9": 14.2,
-       "avgvol": 583535
+       "hv9": 13.6,
+       "avgvol": 584836
       },
       {
        "rank": 17,
@@ -4378,8 +4378,8 @@
        "price": 2.35,
        "chg": -0.4,
        "indices": "TSXV(141):8,7/11",
-       "hv9": 25.1,
-       "avgvol": 694538
+       "hv9": 26.4,
+       "avgvol": 699898
       },
       {
        "rank": 19,
@@ -4393,8 +4393,8 @@
        "price": 119.06,
        "chg": -0.1,
        "indices": "TSX60(61):4,9/11 \u00b7 TSX(217):13,6/11",
-       "hv9": 15.2,
-       "avgvol": 391292
+       "hv9": 15.3,
+       "avgvol": 393595
       },
       {
        "rank": 20,
@@ -4423,8 +4423,8 @@
        "price": 227.21,
        "chg": 0.1,
        "indices": "TSX60(61):5,9/11 \u00b7 TSX(217):14,6/11",
-       "hv9": 7.9,
-       "avgvol": 173924
+       "hv9": 8.2,
+       "avgvol": 174561
       },
       {
        "rank": 22,
@@ -4439,7 +4439,7 @@
        "chg": 0.7,
        "indices": "TSX(217):15,8/11 \u00b7 XCS(231):15,9/11",
        "hv9": 22.0,
-       "avgvol": 829459
+       "avgvol": 832096
       },
       {
        "rank": 23,
@@ -4453,8 +4453,8 @@
        "price": 20.54,
        "chg": 0.3,
        "indices": "XCS(231):15,6/11",
-       "hv9": 43.7,
-       "avgvol": 68255
+       "hv9": 44.5,
+       "avgvol": 68396
       },
       {
        "rank": 24,
@@ -4468,8 +4468,8 @@
        "price": 25.97,
        "chg": 0.1,
        "indices": "TSXV(141):10,7/11",
-       "hv9": 30.7,
-       "avgvol": 70247
+       "hv9": 30.9,
+       "avgvol": 70357
       },
       {
        "rank": 25,
@@ -4483,8 +4483,8 @@
        "price": 4.01,
        "chg": 8.4,
        "indices": "TSXV(141):10,6/11",
-       "hv9": 69.0,
-       "avgvol": 28240
+       "hv9": 65.6,
+       "avgvol": 28350
       },
       {
        "rank": 26,
@@ -4498,8 +4498,8 @@
        "price": 1.3,
        "chg": -1.5,
        "indices": "TSXV(141):10,5/11",
-       "hv9": 44.6,
-       "avgvol": 257389
+       "hv9": 47.6,
+       "avgvol": 258376
       },
       {
        "rank": 27,
@@ -4513,8 +4513,8 @@
        "price": 223.26,
        "chg": -0.7,
        "indices": "TSX60(61):6,8/11 \u00b7 TSX(217):16,5/11",
-       "hv9": 12.3,
-       "avgvol": 555794
+       "hv9": 12.1,
+       "avgvol": 558205
       },
       {
        "rank": 28,
@@ -4528,8 +4528,8 @@
        "price": 129.21,
        "chg": 0.1,
        "indices": "TSX(217):16,6/11",
-       "hv9": 29.4,
-       "avgvol": 605585
+       "hv9": 29.5,
+       "avgvol": 607868
       },
       {
        "rank": 29,
@@ -4543,8 +4543,8 @@
        "price": 43.6,
        "chg": -0.4,
        "indices": "XCS(231):18,6/11",
-       "hv9": 16.6,
-       "avgvol": 186952
+       "hv9": 16.3,
+       "avgvol": 187023
       },
       {
        "rank": 30,
@@ -4558,8 +4558,8 @@
        "price": 24.05,
        "chg": -0.3,
        "indices": "XCS(231):18,3/11 \u00b7 TSX(217):23,1/11",
-       "hv9": 18.0,
-       "avgvol": 272950
+       "hv9": 17.9,
+       "avgvol": 276890
       },
       {
        "rank": 31,
@@ -4573,8 +4573,8 @@
        "price": 3.89,
        "chg": -0.3,
        "indices": "TSXV(141):11,7/11",
-       "hv9": 43.7,
-       "avgvol": 32680
+       "hv9": 42.5,
+       "avgvol": 33030
       },
       {
        "rank": 32,
@@ -4588,8 +4588,8 @@
        "price": null,
        "chg": 0.2,
        "indices": "TSX60(61):6,8/11 \u00b7 TSX(217):17,5/11",
-       "hv9": 13.3,
-       "avgvol": 54878
+       "hv9": 13.5,
+       "avgvol": 55252
       },
       {
        "rank": 33,
@@ -4603,8 +4603,8 @@
        "price": 14.37,
        "chg": -0.1,
        "indices": "XCS(231):20,4/11",
-       "hv9": 12.0,
-       "avgvol": 246808
+       "hv9": 12.2,
+       "avgvol": 247069
       },
       {
        "rank": 34,
@@ -4618,8 +4618,8 @@
        "price": 18.97,
        "chg": -0.2,
        "indices": "XCS(231):21,4/11 \u00b7 TSX(217):24,3/11",
-       "hv9": 10.6,
-       "avgvol": 178474
+       "hv9": 10.5,
+       "avgvol": 178674
       },
       {
        "rank": 35,
@@ -4633,8 +4633,8 @@
        "price": 85.4,
        "chg": -0.7,
        "indices": "TSX60(61):9,7/11 \u00b7 TSX(217):20,4/11",
-       "hv9": 8.1,
-       "avgvol": 1966340
+       "hv9": 8.3,
+       "avgvol": 1970033
       },
       {
        "rank": 36,
@@ -4648,8 +4648,8 @@
        "price": 1.12,
        "chg": null,
        "indices": "TSXV(141):13,7/11",
-       "hv9": 37.0,
-       "avgvol": 81149
+       "hv9": 34.1,
+       "avgvol": 81204
       },
       {
        "rank": 37,
@@ -4663,8 +4663,8 @@
        "price": 105.24,
        "chg": 0.1,
        "indices": "TSX60(61):10,8/11 \u00b7 TSX(217):21,2/11",
-       "hv9": 12.0,
-       "avgvol": 409220
+       "hv9": 12.4,
+       "avgvol": 412088
       },
       {
        "rank": 38,
@@ -4693,8 +4693,8 @@
        "price": 33.31,
        "chg": 0.1,
        "indices": "XCS(231):23,3/11",
-       "hv9": 66.3,
-       "avgvol": 144421
+       "hv9": 66.4,
+       "avgvol": 144561
       },
       {
        "rank": 40,
@@ -4709,7 +4709,7 @@
        "chg": -0.4,
        "indices": "TSX(217):23,4/11",
        "hv9": 27.3,
-       "avgvol": 1209914
+       "avgvol": 1213012
       },
       {
        "rank": 41,
@@ -4723,8 +4723,8 @@
        "price": 19.9,
        "chg": 0.2,
        "indices": "XCS(231):25,0/11",
-       "hv9": 24.9,
-       "avgvol": 55950
+       "hv9": 24.8,
+       "avgvol": 56070
       },
       {
        "rank": 42,
@@ -4738,8 +4738,8 @@
        "price": 3.06,
        "chg": 7.0,
        "indices": "TSXV(141):16,9/11",
-       "hv9": 47.0,
-       "avgvol": 80176
+       "hv9": 43.4,
+       "avgvol": 81416
       },
       {
        "rank": 43,
@@ -4753,8 +4753,8 @@
        "price": 73.88,
        "chg": 0.3,
        "indices": "TSX60(61):12,9/11 \u00b7 TSX(217):25,2/11",
-       "hv9": 14.5,
-       "avgvol": 2002897
+       "hv9": 14.7,
+       "avgvol": 2005718
       },
       {
        "rank": 44,
@@ -4768,8 +4768,8 @@
        "price": 23.19,
        "chg": 0.0,
        "indices": "XCS(231):27,4/11",
-       "hv9": 17.8,
-       "avgvol": 125259
+       "hv9": 17.6,
+       "avgvol": 125810
       },
       {
        "rank": 45,
@@ -4783,8 +4783,8 @@
        "price": 1.75,
        "chg": -1.1,
        "indices": "TSXV(141):17,5/11",
-       "hv9": 37.5,
-       "avgvol": 114710
+       "hv9": 30.5,
+       "avgvol": 115030
       },
       {
        "rank": 46,
@@ -4798,8 +4798,8 @@
        "price": 7.16,
        "chg": -0.3,
        "indices": "XCS(231):28,2/11",
-       "hv9": 6.3,
-       "avgvol": 62745
+       "hv9": 6.7,
+       "avgvol": 62885
       },
       {
        "rank": 47,
@@ -4813,8 +4813,8 @@
        "price": 46.48,
        "chg": -0.2,
        "indices": "XCS(231):28,1/11",
-       "hv9": 25.0,
-       "avgvol": 93108
+       "hv9": 24.3,
+       "avgvol": 93633
       },
       {
        "rank": 48,
@@ -4828,8 +4828,8 @@
        "price": 1.14,
        "chg": 0.9,
        "indices": "TSXV(141):18,6/11",
-       "hv9": 43.7,
-       "avgvol": 388720
+       "hv9": 48.0,
+       "avgvol": 394550
       },
       {
        "rank": 49,
@@ -4843,8 +4843,8 @@
        "price": 15.24,
        "chg": 4.4,
        "indices": "TSX(217):28,4/11",
-       "hv9": 55.7,
-       "avgvol": 3222914
+       "hv9": 57.4,
+       "avgvol": 3250559
       },
       {
        "rank": 50,
@@ -4858,8 +4858,8 @@
        "price": 55.12,
        "chg": -0.7,
        "indices": "TSX(217):28,0/11",
-       "hv9": 11.9,
-       "avgvol": 449197
+       "hv9": 11.8,
+       "avgvol": 450617
       }
      ]
     }
@@ -4925,8 +4925,8 @@
        "medpct": 0.53,
        "rank": 2,
        "aumf": "$19M",
-       "hv9": 88.3,
-       "avgvol": 17800
+       "hv9": 89.1,
+       "avgvol": 17927
       },
       {
        "symbol": "XBOX",
@@ -4952,7 +4952,7 @@
        "rank": 3,
        "aumf": "$283M",
        "hv9": 0.8,
-       "avgvol": 40705
+       "avgvol": 41048
       },
       {
        "symbol": "CBOX",
@@ -4978,7 +4978,7 @@
        "rank": 4,
        "aumf": "$1.72B",
        "hv9": 0.3,
-       "avgvol": 38055
+       "avgvol": 38060
       },
       {
        "symbol": "BOXX",
@@ -5004,7 +5004,7 @@
        "rank": 5,
        "aumf": "$15.10B",
        "hv9": 0.4,
-       "avgvol": 3519626
+       "avgvol": 3532569
       },
       {
        "symbol": "FLSP",
@@ -5030,7 +5030,7 @@
        "rank": 6,
        "aumf": "$1.26B",
        "hv9": 5.7,
-       "avgvol": 253820
+       "avgvol": 254306
       },
       {
        "symbol": "EVNT",
@@ -5056,7 +5056,7 @@
        "rank": 7,
        "aumf": "$13M",
        "hv9": 4.7,
-       "avgvol": 4011
+       "avgvol": 4012
       },
       {
        "symbol": "MKTN",
@@ -5081,8 +5081,8 @@
        "medpct": 4.14,
        "rank": 8,
        "aumf": "$260M",
-       "hv9": 10.7,
-       "avgvol": 189377
+       "hv9": 10.9,
+       "avgvol": 189969
       },
       {
        "symbol": "MRGR",
@@ -5160,7 +5160,7 @@
        "rank": 11,
        "aumf": "$435M",
        "hv9": 25.9,
-       "avgvol": 2197028
+       "avgvol": 2202890
       },
       {
        "symbol": "ORR",
@@ -5185,8 +5185,8 @@
        "medpct": 7.15,
        "rank": 12,
        "aumf": "$370M",
-       "hv9": 12.6,
-       "avgvol": 77806
+       "hv9": 12.5,
+       "avgvol": 77952
       },
       {
        "symbol": "FLAG",
@@ -5212,7 +5212,7 @@
        "rank": 13,
        "aumf": "$2M",
        "hv9": 6.9,
-       "avgvol": 221
+       "avgvol": 222
       },
       {
        "symbol": "HXF",
@@ -5238,7 +5238,7 @@
        "rank": 14,
        "aumf": "$62M",
        "hv9": 8.2,
-       "avgvol": 8625
+       "avgvol": 8631
       },
       {
        "symbol": "CAOS",
@@ -5264,7 +5264,7 @@
        "rank": 15,
        "aumf": "$785M",
        "hv9": 3.1,
-       "avgvol": 117696
+       "avgvol": 117787
       },
       {
        "symbol": "PTH",
@@ -5289,8 +5289,8 @@
        "medpct": 10.76,
        "rank": 16,
        "aumf": "$294M",
-       "hv9": 22.4,
-       "avgvol": 20033
+       "hv9": 21.9,
+       "avgvol": 20192
       },
       {
        "symbol": "LBAY",
@@ -5316,7 +5316,7 @@
        "rank": 17,
        "aumf": "$17M",
        "hv9": 22.3,
-       "avgvol": 3850
+       "avgvol": 3862
       },
       {
        "symbol": "MNA",
@@ -5342,7 +5342,7 @@
        "rank": 18,
        "aumf": "$264M",
        "hv9": 3.2,
-       "avgvol": 42964
+       "avgvol": 43009
       },
       {
        "symbol": "TFFI",
@@ -5368,7 +5368,7 @@
        "rank": 19,
        "aumf": "$42M",
        "hv9": 11.1,
-       "avgvol": 12282
+       "avgvol": 12474
       },
       {
        "symbol": "AHLT",
@@ -5394,7 +5394,7 @@
        "rank": 20,
        "aumf": "$175M",
        "hv9": 14.7,
-       "avgvol": 14988
+       "avgvol": 14990
       },
       {
        "symbol": "FFUT",
@@ -5419,8 +5419,8 @@
        "medpct": 19.6,
        "rank": 21,
        "aumf": "$411M",
-       "hv9": 10.0,
-       "avgvol": 58744
+       "hv9": 9.9,
+       "avgvol": 58860
       },
       {
        "symbol": "ASMF",
@@ -5446,7 +5446,7 @@
        "rank": 22,
        "aumf": "$53M",
        "hv9": 8.5,
-       "avgvol": 7740
+       "avgvol": 7741
       },
       {
        "symbol": "DBMF",
@@ -5471,8 +5471,8 @@
        "medpct": 15.36,
        "rank": 23,
        "aumf": "$5.25B",
-       "hv9": 9.4,
-       "avgvol": 1835843
+       "hv9": 9.5,
+       "avgvol": 1845451
       },
       {
        "symbol": "SDMF",
@@ -5498,7 +5498,7 @@
        "rank": 24,
        "aumf": "$65M",
        "hv9": 8.9,
-       "avgvol": 6089
+       "avgvol": 6090
       },
       {
        "symbol": "DIVA",
@@ -5523,8 +5523,8 @@
        "medpct": 24.87,
        "rank": 25,
        "aumf": "$4M",
-       "hv9": 11.6,
-       "avgvol": 78430
+       "hv9": 11.2,
+       "avgvol": 78534
       },
       {
        "symbol": "VMOT",
@@ -5576,7 +5576,7 @@
        "rank": 27,
        "aumf": "$3.74B",
        "hv9": 11.6,
-       "avgvol": 101328
+       "avgvol": 101542
       },
       {
        "symbol": "FFLS",
@@ -5706,7 +5706,7 @@
        "rank": 32,
        "aumf": "$314M",
        "hv9": 7.2,
-       "avgvol": 22321
+       "avgvol": 22589
       },
       {
        "symbol": "FMTM",
@@ -5731,8 +5731,8 @@
        "medpct": 22.45,
        "rank": 33,
        "aumf": "$279M",
-       "hv9": 17.2,
-       "avgvol": 212688
+       "hv9": 17.3,
+       "avgvol": 214604
       },
       {
        "symbol": "JEPI",
@@ -5758,7 +5758,7 @@
        "rank": 34,
        "aumf": "$46.46B",
        "hv9": 9.3,
-       "avgvol": 3999497
+       "avgvol": 4021897
       },
       {
        "symbol": "NLSI",
@@ -5784,7 +5784,7 @@
        "rank": 35,
        "aumf": "$5M",
        "hv9": 30.0,
-       "avgvol": 1911
+       "avgvol": 1932
       },
       {
        "symbol": "PUI",
@@ -5888,7 +5888,7 @@
        "rank": 39,
        "aumf": "$179M",
        "hv9": 20.5,
-       "avgvol": 968307
+       "avgvol": 974422
       },
       {
        "symbol": "HDG",
@@ -5914,7 +5914,7 @@
        "rank": 40,
        "aumf": "$22M",
        "hv9": 5.2,
-       "avgvol": 1396
+       "avgvol": 1397
       },
       {
        "symbol": "QAI",
@@ -5940,7 +5940,7 @@
        "rank": 41,
        "aumf": "$999M",
        "hv9": 6.4,
-       "avgvol": 89250
+       "avgvol": 89347
       },
       {
        "symbol": "HTUS",
@@ -5966,7 +5966,7 @@
        "rank": 42,
        "aumf": "$184M",
        "hv9": 14.1,
-       "avgvol": 15007
+       "avgvol": 15013
       },
       {
        "symbol": "PTMC",
@@ -5991,8 +5991,8 @@
        "medpct": 41.89,
        "rank": 43,
        "aumf": "$366M",
-       "hv9": 7.3,
-       "avgvol": 23000
+       "hv9": 7.4,
+       "avgvol": 23054
       },
       {
        "symbol": "MOOD",
@@ -6017,8 +6017,8 @@
        "medpct": 41.66,
        "rank": 44,
        "aumf": "$153M",
-       "hv9": 13.7,
-       "avgvol": 12310
+       "hv9": 11.8,
+       "avgvol": 10647
       },
       {
        "symbol": "KMLM",
@@ -6043,8 +6043,8 @@
        "medpct": 45.53,
        "rank": 45,
        "aumf": "$477M",
-       "hv9": 13.1,
-       "avgvol": 215959
+       "hv9": 13.3,
+       "avgvol": 217211
       },
       {
        "symbol": "RLY",
@@ -6069,8 +6069,8 @@
        "medpct": 48.74,
        "rank": 46,
        "aumf": "$1.41B",
-       "hv9": 9.4,
-       "avgvol": 180127
+       "hv9": 9.7,
+       "avgvol": 183212
       },
       {
        "symbol": "BITC",
@@ -6096,7 +6096,7 @@
        "rank": 47,
        "aumf": "$14M",
        "hv9": 1.6,
-       "avgvol": 3471
+       "avgvol": 3472
       },
       {
        "symbol": "PRN",
@@ -6121,8 +6121,8 @@
        "medpct": 45.1,
        "rank": 48,
        "aumf": "$303M",
-       "hv9": 14.2,
-       "avgvol": 11252
+       "hv9": 14.7,
+       "avgvol": 11294
       },
       {
        "symbol": "PTLC",
@@ -6148,7 +6148,7 @@
        "rank": 49,
        "aumf": "$3.13B",
        "hv9": 10.5,
-       "avgvol": 122804
+       "avgvol": 122990
       },
       {
        "symbol": "PTEU",
@@ -6174,7 +6174,7 @@
        "rank": 50,
        "aumf": "$33M",
        "hv9": 7.8,
-       "avgvol": 1050
+       "avgvol": 1056
       },
       {
        "symbol": "FTLS",
@@ -6199,8 +6199,8 @@
        "medpct": 46.29,
        "rank": 51,
        "aumf": "$2.59B",
-       "hv9": 6.3,
-       "avgvol": 435084
+       "hv9": 6.5,
+       "avgvol": 435601
       },
       {
        "symbol": "XLSR",
@@ -6226,7 +6226,7 @@
        "rank": 52,
        "aumf": "$1.05B",
        "hv9": 13.5,
-       "avgvol": 45668
+       "avgvol": 47446
       },
       {
        "symbol": "PDP",
@@ -6251,8 +6251,8 @@
        "medpct": 40.33,
        "rank": 53,
        "aumf": "$1.37B",
-       "hv9": 20.9,
-       "avgvol": 17620
+       "hv9": 19.9,
+       "avgvol": 14724
       },
       {
        "symbol": "WAMA",
@@ -6303,8 +6303,8 @@
        "medpct": 35.99,
        "rank": 55,
        "aumf": "$515M",
-       "hv9": 32.7,
-       "avgvol": 68784
+       "hv9": 31.4,
+       "avgvol": 68976
       },
       {
        "symbol": "DWAS",
@@ -6329,8 +6329,8 @@
        "medpct": 42.32,
        "rank": 56,
        "aumf": "$382M",
-       "hv9": 19.5,
-       "avgvol": 5286
+       "hv9": 19.0,
+       "avgvol": 5299
       },
       {
        "symbol": "SPDF",
@@ -6434,7 +6434,7 @@
        "rank": 60,
        "aumf": "$186M",
        "hv9": 6.1,
-       "avgvol": 60960
+       "avgvol": 60993
       },
       {
        "symbol": "LSEQ",
@@ -6460,7 +6460,7 @@
        "rank": 61,
        "aumf": "$16M",
        "hv9": 33.4,
-       "avgvol": 4610
+       "avgvol": 4611
       },
       {
        "symbol": "IMF",
@@ -6486,7 +6486,7 @@
        "rank": 62,
        "aumf": "$298M",
        "hv9": 12.2,
-       "avgvol": 12824
+       "avgvol": 12970
       },
       {
        "symbol": "PXI",
@@ -6511,8 +6511,8 @@
        "medpct": 47.02,
        "rank": 63,
        "aumf": "$67M",
-       "hv9": 20.8,
-       "avgvol": 3430
+       "hv9": 21.4,
+       "avgvol": 3361
       },
       {
        "symbol": "WIMA",
@@ -6590,7 +6590,7 @@
        "rank": 66,
        "aumf": "$132M",
        "hv9": 1.2,
-       "avgvol": 6901
+       "avgvol": 6908
       },
       {
        "symbol": "CSM",
@@ -6616,7 +6616,7 @@
        "rank": 67,
        "aumf": "$494M",
        "hv9": 15.0,
-       "avgvol": 4830
+       "avgvol": 4834
       },
       {
        "symbol": "HIDE",
@@ -6642,7 +6642,7 @@
        "rank": 68,
        "aumf": "$144M",
        "hv9": 5.4,
-       "avgvol": 26612
+       "avgvol": 26672
       },
       {
        "symbol": "HFMF",
@@ -6668,7 +6668,7 @@
        "rank": 69,
        "aumf": "$24M",
        "hv9": 17.1,
-       "avgvol": 3991
+       "avgvol": 3992
       },
       {
        "symbol": "ROMO",
@@ -6746,7 +6746,7 @@
        "rank": 72,
        "aumf": "$155M",
        "hv9": 12.4,
-       "avgvol": 10481
+       "avgvol": 10640
       },
       {
        "symbol": "DWAW",
@@ -6772,7 +6772,7 @@
        "rank": 73,
        "aumf": "$86M",
        "hv9": 9.2,
-       "avgvol": 546
+       "avgvol": 547
       },
       {
        "symbol": "PTBD",
@@ -6798,7 +6798,7 @@
        "rank": 74,
        "aumf": "$72M",
        "hv9": 6.6,
-       "avgvol": 42331
+       "avgvol": 42340
       },
       {
        "symbol": "DVLU",
@@ -6823,8 +6823,8 @@
        "medpct": 69.24,
        "rank": 75,
        "aumf": "$45M",
-       "hv9": 12.3,
-       "avgvol": 6954
+       "hv9": 12.8,
+       "avgvol": 6999
       },
       {
        "symbol": "SPYI",
@@ -6850,7 +6850,7 @@
        "rank": 76,
        "aumf": "$12.80B",
        "hv9": 13.5,
-       "avgvol": 2461341
+       "avgvol": 2475530
       },
       {
        "symbol": "DRSK",
@@ -6875,8 +6875,8 @@
        "medpct": 77.35,
        "rank": 77,
        "aumf": "$1.37B",
-       "hv9": 3.0,
-       "avgvol": 156412
+       "hv9": 2.9,
+       "avgvol": 158609
       },
       {
        "symbol": "TRND",
@@ -6928,7 +6928,7 @@
        "rank": 79,
        "aumf": "$74M",
        "hv9": 12.2,
-       "avgvol": 11545
+       "avgvol": 11546
       },
       {
        "symbol": "VAMO",
@@ -6954,7 +6954,7 @@
        "rank": 80,
        "aumf": "$85M",
        "hv9": 10.1,
-       "avgvol": 4172
+       "avgvol": 4173
       },
       {
        "symbol": "TRTY",
@@ -6980,7 +6980,7 @@
        "rank": 81,
        "aumf": "$272M",
        "hv9": 7.1,
-       "avgvol": 9318
+       "avgvol": 9881
       },
       {
        "symbol": "SVXY",
@@ -7005,8 +7005,8 @@
        "medpct": 58.54,
        "rank": 82,
        "aumf": "$274M",
-       "hv9": 44.0,
-       "avgvol": 1073847
+       "hv9": 44.2,
+       "avgvol": 1077238
       },
       {
        "symbol": "PTIN",
@@ -7032,7 +7032,7 @@
        "rank": 83,
        "aumf": "$168M",
        "hv9": 6.5,
-       "avgvol": 10921
+       "avgvol": 10937
       },
       {
        "symbol": "CLSE",
@@ -7057,8 +7057,8 @@
        "medpct": 72.85,
        "rank": 84,
        "aumf": "$915M",
-       "hv9": 9.5,
-       "avgvol": 402414
+       "hv9": 9.6,
+       "avgvol": 403102
       },
       {
        "symbol": "AADR",
@@ -7109,8 +7109,8 @@
        "medpct": 61.49,
        "rank": 86,
        "aumf": "$398M",
-       "hv9": 18.7,
-       "avgvol": 19659
+       "hv9": 18.6,
+       "avgvol": 19799
       },
       {
        "symbol": "WTPI",
@@ -7135,8 +7135,8 @@
        "medpct": 71.79,
        "rank": 87,
        "aumf": "$551M",
-       "hv9": 16.2,
-       "avgvol": 115080
+       "hv9": 16.3,
+       "avgvol": 115520
       },
       {
        "symbol": "DALI",
@@ -7162,7 +7162,7 @@
        "rank": 88,
        "aumf": "$79M",
        "hv9": 13.6,
-       "avgvol": 47419
+       "avgvol": 47517
       },
       {
        "symbol": "DWUS",
@@ -7214,7 +7214,7 @@
        "rank": 90,
        "aumf": "$37M",
        "hv9": 7.4,
-       "avgvol": 3504
+       "avgvol": 3797
       },
       {
        "symbol": "THIR",
@@ -7239,8 +7239,8 @@
        "medpct": 70.66,
        "rank": 91,
        "aumf": "$173M",
-       "hv9": 2.3,
-       "avgvol": 23092
+       "hv9": 2.4,
+       "avgvol": 23190
       },
       {
        "symbol": "WTMF",
@@ -7265,8 +7265,8 @@
        "medpct": 70.56,
        "rank": 92,
        "aumf": "$254M",
-       "hv9": 6.6,
-       "avgvol": 30237
+       "hv9": 6.8,
+       "avgvol": 30283
       },
       {
        "symbol": "GMOM",
@@ -7292,7 +7292,7 @@
        "rank": 93,
        "aumf": "$68M",
        "hv9": 9.6,
-       "avgvol": 4352
+       "avgvol": 4354
       },
       {
        "symbol": "PYZ",
@@ -7317,8 +7317,8 @@
        "medpct": 64.6,
        "rank": 94,
        "aumf": "$62M",
-       "hv9": 23.0,
-       "avgvol": 3903
+       "hv9": 23.7,
+       "avgvol": 3915
       },
       {
        "symbol": "IMTM",
@@ -7343,8 +7343,8 @@
        "medpct": 75.86,
        "rank": 95,
        "aumf": "$3.94B",
-       "hv9": 13.2,
-       "avgvol": 514417
+       "hv9": 13.3,
+       "avgvol": 529898
       },
       {
        "symbol": "MTUM",
@@ -7370,7 +7370,7 @@
        "rank": 96,
        "aumf": "$16.72B",
        "hv9": 29.7,
-       "avgvol": 3668990
+       "avgvol": 3681026
       },
       {
        "symbol": "PFI",
@@ -7422,7 +7422,7 @@
        "rank": 98,
        "aumf": "$14M",
        "hv9": 12.2,
-       "avgvol": 1284
+       "avgvol": 1286
       },
       {
        "symbol": "PIZ",
@@ -7447,8 +7447,8 @@
        "medpct": 73.61,
        "rank": 99,
        "aumf": "$498M",
-       "hv9": 17.4,
-       "avgvol": 108808
+       "hv9": 17.5,
+       "avgvol": 108920
       },
       {
        "symbol": "FDMO",
@@ -7474,7 +7474,7 @@
        "rank": 100,
        "aumf": "$768M",
        "hv9": 23.3,
-       "avgvol": 58106
+       "avgvol": 58293
       },
       {
        "symbol": "QQQA",
@@ -7500,7 +7500,7 @@
        "rank": 101,
        "aumf": "$41M",
        "hv9": 33.0,
-       "avgvol": 15590
+       "avgvol": 15613
       },
       {
        "symbol": "CBLS",
@@ -7526,7 +7526,7 @@
        "rank": 102,
        "aumf": "$20M",
        "hv9": 31.8,
-       "avgvol": 13961
+       "avgvol": 14202
       },
       {
        "symbol": "SPMO",
@@ -7552,7 +7552,7 @@
        "rank": 103,
        "aumf": "$20.56B",
        "hv9": 29.8,
-       "avgvol": 1456925
+       "avgvol": 1465272
       },
       {
        "symbol": "XMMO",
@@ -7577,8 +7577,8 @@
        "medpct": 74.11,
        "rank": 104,
        "aumf": "$6.31B",
-       "hv9": 25.1,
-       "avgvol": 314639
+       "hv9": 24.8,
+       "avgvol": 315674
       },
       {
        "symbol": "QQWZ",
@@ -7656,7 +7656,7 @@
        "rank": 107,
        "aumf": "$41.62B",
        "hv9": 21.0,
-       "avgvol": 6209599
+       "avgvol": 6247125
       },
       {
        "symbol": "IFV",
@@ -7708,7 +7708,7 @@
        "rank": 109,
        "aumf": "$14.96B",
        "hv9": 23.8,
-       "avgvol": 3969294
+       "avgvol": 4001510
       },
       {
        "symbol": "FFTY",
@@ -7733,8 +7733,8 @@
        "medpct": 86.95,
        "rank": 110,
        "aumf": "$55M",
-       "hv9": 15.7,
-       "avgvol": 58828
+       "hv9": 14.4,
+       "avgvol": 59048
       },
       {
        "symbol": "FOXY",
@@ -7760,7 +7760,7 @@
        "rank": 111,
        "aumf": "$153M",
        "hv9": 11.3,
-       "avgvol": 49568
+       "avgvol": 49675
       },
       {
        "symbol": "HARD",
@@ -7811,8 +7811,8 @@
        "medpct": 83.64,
        "rank": 113,
        "aumf": "$399M",
-       "hv9": 87.6,
-       "avgvol": 8340002
+       "hv9": 87.9,
+       "avgvol": 8375896
       },
       {
        "symbol": "PTNQ",
@@ -7837,8 +7837,8 @@
        "medpct": 83.41,
        "rank": 114,
        "aumf": "$1.08B",
-       "hv9": 13.4,
-       "avgvol": 27113
+       "hv9": 13.3,
+       "avgvol": 27642
       },
       {
        "symbol": "CTA",
@@ -7863,8 +7863,8 @@
        "medpct": 85.03,
        "rank": 115,
        "aumf": "$1.09B",
-       "hv9": 29.6,
-       "avgvol": 510112
+       "hv9": 29.7,
+       "avgvol": 514890
       },
       {
        "symbol": "PIE",
@@ -7890,7 +7890,7 @@
        "rank": 116,
        "aumf": "$190M",
        "hv9": 49.0,
-       "avgvol": 46703
+       "avgvol": 55647
       },
       {
        "symbol": "SVOL",
@@ -7916,7 +7916,7 @@
        "rank": 117,
        "aumf": "$498M",
        "hv9": 27.7,
-       "avgvol": 528259
+       "avgvol": 529641
       },
       {
        "symbol": "ZVOL",
@@ -7941,8 +7941,8 @@
        "medpct": 95.96,
        "rank": 118,
        "aumf": "$22M",
-       "hv9": 40.0,
-       "avgvol": 70836
+       "hv9": 40.1,
+       "avgvol": 70945
       }
      ]
     },
@@ -8000,7 +8000,7 @@
        "medpct": 5.96,
        "rank": 2,
        "aumf": "C$50M",
-       "hv9": 12.5,
+       "hv9": 12.4,
        "avgvol": 12810
       },
       {
@@ -8027,7 +8027,7 @@
        "rank": 3,
        "aumf": "C$2.26B",
        "hv9": 8.8,
-       "avgvol": 267959
+       "avgvol": 268394
       },
       {
        "symbol": "PFLS.TO",
@@ -8053,7 +8053,7 @@
        "rank": 4,
        "aumf": "C$178M",
        "hv9": 8.1,
-       "avgvol": 14197
+       "avgvol": 14207
       },
       {
        "symbol": "ACAA.TO",
@@ -8365,7 +8365,7 @@
        "rank": 16,
        "aumf": "C$1.16B",
        "hv9": 11.2,
-       "avgvol": 16214
+       "avgvol": 16224
       },
       {
        "symbol": "FCMO.NE",
@@ -8442,8 +8442,8 @@
        "medpct": 77.9,
        "rank": 19,
        "aumf": "C$629M",
-       "hv9": 25.1,
-       "avgvol": 32553
+       "hv9": 24.3,
+       "avgvol": 24416
       },
       {
        "symbol": "XMTM.TO",
@@ -8521,7 +8521,7 @@
        "rank": 22,
        "aumf": "C$1.79B",
        "hv9": 25.4,
-       "avgvol": 386015
+       "avgvol": 386065
       },
       {
        "symbol": "CCOM.TO",
@@ -8805,21 +8805,21 @@
       },
       {
        "symbol": "XUT.TO",
-       "price": 39.79,
+       "price": 39.85,
        "sma": 36.09,
-       "vs_sma": 10.25,
+       "vs_sma": 10.41,
        "rank": 2,
-       "hv9": 13.9,
-       "avgvol": 637558
+       "hv9": 14.0,
+       "avgvol": 643996
       },
       {
        "symbol": "XST.TO",
-       "price": 70.12,
+       "price": 70.11,
        "sma": 66.17,
-       "vs_sma": 5.97,
+       "vs_sma": 5.95,
        "rank": 3,
        "hv9": 13.8,
-       "avgvol": 76228
+       "avgvol": 76844
       },
       {
        "symbol": "CUD.TO",
@@ -8846,7 +8846,7 @@
        "vs_sma": 1.97,
        "rank": 6,
        "hv9": 7.1,
-       "avgvol": 188334
+       "avgvol": 189216
       },
       {
        "symbol": "XIT.TO",
@@ -8859,12 +8859,12 @@
       },
       {
        "symbol": "XEG.TO",
-       "price": 27.82,
+       "price": 27.81,
        "sma": 27.58,
-       "vs_sma": 0.85,
+       "vs_sma": 0.8,
        "rank": 8,
        "hv9": 13.5,
-       "avgvol": 855482
+       "avgvol": 860244
       },
       {
        "symbol": "XDV.TO",
@@ -8877,21 +8877,21 @@
       },
       {
        "symbol": "XIU.TO",
-       "price": 52.94,
+       "price": 52.88,
        "sma": 52.73,
-       "vs_sma": 0.41,
+       "vs_sma": 0.29,
        "rank": 10,
-       "hv9": 8.2,
-       "avgvol": 3973728
+       "hv9": 8.3,
+       "avgvol": 3980827
       },
       {
        "symbol": "XIC.TO",
-       "price": 56.7,
+       "price": 56.63,
        "sma": 56.6,
-       "vs_sma": 0.17,
+       "vs_sma": 0.05,
        "rank": 11,
-       "hv9": 8.7,
-       "avgvol": 505965
+       "hv9": 8.8,
+       "avgvol": 507869
       },
       {
        "symbol": "CLF.TO",
@@ -8904,12 +8904,12 @@
       },
       {
        "symbol": "XBB.TO",
-       "price": 27.6,
+       "price": 27.61,
        "sma": 27.74,
-       "vs_sma": -0.52,
+       "vs_sma": -0.48,
        "rank": 13,
        "hv9": 5.7,
-       "avgvol": 191358
+       "avgvol": 196810
       },
       {
        "symbol": "CBO.TO",
@@ -8918,115 +8918,115 @@
        "vs_sma": -0.84,
        "rank": 14,
        "hv9": 2.3,
-       "avgvol": 8565
-      },
-      {
-       "symbol": "XLB.TO",
-       "price": 17.95,
-       "sma": 18.11,
-       "vs_sma": -0.91,
-       "rank": 15,
-       "hv9": 10.3,
-       "avgvol": 45036
-      },
-      {
-       "symbol": "XCNS.TO",
-       "price": 26.09,
-       "sma": 26.34,
-       "vs_sma": -0.94,
-       "rank": 16,
-       "hv9": 3.8,
-       "avgvol": 21185
+       "avgvol": 8566
       },
       {
        "symbol": "XCB.TO",
-       "price": 19.7,
+       "price": 19.72,
        "sma": 19.89,
-       "vs_sma": -0.98,
+       "vs_sma": -0.88,
+       "rank": 15,
+       "hv9": 4.4,
+       "avgvol": 169502
+      },
+      {
+       "symbol": "XLB.TO",
+       "price": 17.94,
+       "sma": 18.11,
+       "vs_sma": -0.96,
+       "rank": 16,
+       "hv9": 10.4,
+       "avgvol": 45456
+      },
+      {
+       "symbol": "FIE.TO",
+       "price": 11.01,
+       "sma": 11.12,
+       "vs_sma": -1.02,
        "rank": 17,
-       "hv9": 4.2,
-       "avgvol": 169402
+       "hv9": 6.2,
+       "avgvol": 63029
+      },
+      {
+       "symbol": "XCNS.TO",
+       "price": 26.07,
+       "sma": 26.34,
+       "vs_sma": -1.02,
+       "rank": 18,
+       "hv9": 3.7,
+       "avgvol": 21195
       },
       {
        "symbol": "XINC.TO",
        "price": 21.14,
        "sma": 21.36,
        "vs_sma": -1.05,
-       "rank": 18,
+       "rank": 19,
        "hv9": 3.1,
        "avgvol": 2370
       },
       {
-       "symbol": "FIE.TO",
-       "price": 11.0,
-       "sma": 11.12,
-       "vs_sma": -1.07,
-       "rank": 19,
-       "hv9": 6.1,
-       "avgvol": 62939
+       "symbol": "XFN.TO",
+       "price": 91.49,
+       "sma": 92.64,
+       "vs_sma": -1.24,
+       "rank": 20,
+       "hv9": 9.8,
+       "avgvol": 114657
       },
       {
        "symbol": "XBAL.TO",
-       "price": 35.25,
+       "price": 35.24,
        "sma": 35.72,
-       "vs_sma": -1.32,
-       "rank": 20,
-       "hv9": 9.0,
-       "avgvol": 81785
-      },
-      {
-       "symbol": "XFN.TO",
-       "price": 91.35,
-       "sma": 92.64,
-       "vs_sma": -1.39,
+       "vs_sma": -1.35,
        "rank": 21,
-       "hv9": 9.7,
-       "avgvol": 114572
+       "hv9": 9.0,
+       "avgvol": 81856
       },
       {
        "symbol": "XEF.TO",
-       "price": 50.6,
+       "price": 50.61,
        "sma": 51.43,
-       "vs_sma": -1.62,
+       "vs_sma": -1.6,
        "rank": 22,
-       "hv9": 8.7,
-       "avgvol": 227518
-      },
-      {
-       "symbol": "XGRO.TO",
-       "price": 37.7,
-       "sma": 38.33,
-       "vs_sma": -1.63,
-       "rank": 23,
-       "hv9": 13.0,
-       "avgvol": 102949
+       "hv9": 8.8,
+       "avgvol": 228753
       },
       {
        "symbol": "XRE.TO",
-       "price": 16.04,
+       "price": 16.05,
        "sma": 16.32,
-       "vs_sma": -1.71,
+       "vs_sma": -1.65,
+       "rank": 23,
+       "hv9": 9.5,
+       "avgvol": 276456
+      },
+      {
+       "symbol": "XGRO.TO",
+       "price": 37.68,
+       "sma": 38.33,
+       "vs_sma": -1.68,
        "rank": 24,
-       "hv9": 9.6,
-       "avgvol": 275895
+       "hv9": 13.0,
+       "avgvol": 103769
       },
       {
        "symbol": "XEQT.TO",
-       "price": 44.12,
+       "price": 44.11,
        "sma": 44.96,
-       "vs_sma": -1.87,
+       "vs_sma": -1.89,
        "rank": 25,
        "hv9": 11.1,
-       "avgvol": 857111
+       "avgvol": 860122
       },
       {
        "symbol": "XWD.TO",
-       "price": 120.4,
-       "sma": 122.77,
-       "vs_sma": -1.93,
+       "price": 120.45,
+       "sma": 122.78,
+       "vs_sma": -1.89,
        "rank": 26,
-       "hv9": 12.1,
-       "avgvol": 42019
+       "hv9": 12.2,
+       "avgvol": 42159
       },
       {
        "symbol": "GCNS.TO",
@@ -9039,12 +9039,12 @@
       },
       {
        "symbol": "XUS.TO",
-       "price": 64.06,
+       "price": 64.02,
        "sma": 65.52,
-       "vs_sma": -2.23,
+       "vs_sma": -2.29,
        "rank": 28,
-       "hv9": 15.5,
-       "avgvol": 140768
+       "hv9": 15.6,
+       "avgvol": 141015
       },
       {
        "symbol": "GBAL.TO",
@@ -9065,67 +9065,67 @@
        "avgvol": 2380
       },
       {
+       "symbol": "GEQT.TO",
+       "price": 83.95,
+       "sma": 87.58,
+       "vs_sma": -4.15,
+       "rank": 31,
+       "hv9": 13.6,
+       "avgvol": 3370
+      },
+      {
        "symbol": "XSP.TO",
        "price": 72.46,
        "sma": 75.78,
        "vs_sma": -4.39,
-       "rank": 31,
-       "hv9": 13.8,
-       "avgvol": 313729
-      },
-      {
-       "symbol": "GEQT.TO",
-       "price": 83.63,
-       "sma": 87.56,
-       "vs_sma": -4.49,
        "rank": 32,
-       "hv9": 13.7,
-       "avgvol": 3570
+       "hv9": 13.8,
+       "avgvol": 315199
       },
       {
        "symbol": "XCH.TO",
-       "price": 21.2,
+       "price": 21.16,
        "sma": 22.8,
-       "vs_sma": -7.02,
+       "vs_sma": -7.2,
        "rank": 33,
        "hv9": 22.1,
-       "avgvol": 13151
+       "avgvol": 13236
       },
       {
        "symbol": "XEC.TO",
-       "price": 39.48,
+       "price": 39.5,
        "sma": 43.32,
-       "vs_sma": -8.85,
+       "vs_sma": -8.81,
        "rank": 34,
        "hv9": 28.8,
-       "avgvol": 103575
+       "avgvol": 103980
       },
       {
        "symbol": "XQQ.TO",
-       "price": 64.35,
+       "price": 64.3,
        "sma": 70.8,
-       "vs_sma": -9.11,
+       "vs_sma": -9.19,
        "rank": 35,
        "hv9": 24.3,
-       "avgvol": 397954
+       "avgvol": 402756
       },
       {
        "symbol": "CGL.TO",
-       "price": 28.44,
+       "price": 28.39,
        "sma": 31.78,
-       "vs_sma": -10.51,
+       "vs_sma": -10.67,
        "rank": 36,
-       "hv9": 23.7,
-       "avgvol": 185268
+       "hv9": 23.8,
+       "avgvol": 185588
       },
       {
        "symbol": "SVR.TO",
-       "price": 20.45,
+       "price": 20.33,
        "sma": 28.12,
-       "vs_sma": -27.28,
+       "vs_sma": -27.7,
        "rank": 37,
-       "hv9": 40.0,
-       "avgvol": 116295
+       "hv9": 40.6,
+       "avgvol": 116385
       }
      ]
     }
@@ -9205,8 +9205,8 @@
        "medpct": 12.62,
        "rank": 1,
        "aumf": "$371M",
-       "hv9": 25.0,
-       "avgvol": 113524
+       "hv9": 24.4,
+       "avgvol": 114302
       },
       {
        "symbol": "FDN",
@@ -9231,8 +9231,8 @@
        "medpct": 33.64,
        "rank": 2,
        "aumf": "$5.00B",
-       "hv9": 19.4,
-       "avgvol": 162844
+       "hv9": 19.0,
+       "avgvol": 164485
       },
       {
        "symbol": "GOAU",
@@ -9257,8 +9257,8 @@
        "medpct": 30.63,
        "rank": 3,
        "aumf": "$176M",
-       "hv9": 34.1,
-       "avgvol": 14750
+       "hv9": 34.8,
+       "avgvol": 14802
       },
       {
        "symbol": "FDND",
@@ -9309,8 +9309,8 @@
        "medpct": 71.09,
        "rank": 5,
        "aumf": "$686M",
-       "hv9": 19.6,
-       "avgvol": 554955
+       "hv9": 19.7,
+       "avgvol": 558118
       },
       {
        "symbol": "IVES",
@@ -9335,8 +9335,8 @@
        "medpct": 58.44,
        "rank": 6,
        "aumf": "$795M",
-       "hv9": 41.1,
-       "avgvol": 934728
+       "hv9": 41.2,
+       "avgvol": 936517
       },
       {
        "symbol": "BWQG",
@@ -9394,8 +9394,8 @@
        "medpct": 1.25,
        "rank": 1,
        "aumf": "C$752M",
-       "hv9": 13.9,
-       "avgvol": 637558
+       "hv9": 14.0,
+       "avgvol": 643996
       },
       {
        "symbol": "CUD.TO",
@@ -9446,8 +9446,8 @@
        "medpct": 3.29,
        "rank": 3,
        "aumf": "C$6.34B",
-       "hv9": 6.4,
-       "avgvol": 42083
+       "hv9": 6.3,
+       "avgvol": 42106
       },
       {
        "symbol": "XID.TO",
@@ -9499,7 +9499,7 @@
        "rank": 5,
        "aumf": "C$440M",
        "hv9": 13.8,
-       "avgvol": 76228
+       "avgvol": 76844
       },
       {
        "symbol": "CDZ.TO",
@@ -9551,7 +9551,7 @@
        "rank": 7,
        "aumf": "C$4.50B",
        "hv9": 7.1,
-       "avgvol": 188334
+       "avgvol": 189216
       },
       {
        "symbol": "CWIN.TO",
@@ -9576,8 +9576,8 @@
        "medpct": 7.05,
        "rank": 8,
        "aumf": "C$21M",
-       "hv9": 11.2,
-       "avgvol": 710
+       "hv9": 10.1,
+       "avgvol": 267
       },
       {
        "symbol": "CMVP.TO",
@@ -9602,8 +9602,8 @@
        "medpct": 9.09,
        "rank": 9,
        "aumf": "C$727M",
-       "hv9": 8.4,
-       "avgvol": 32780
+       "hv9": 8.2,
+       "avgvol": 31903
       },
       {
        "symbol": "TTTX.TO",
@@ -9655,7 +9655,7 @@
        "rank": 11,
        "aumf": "C$6.71B",
        "hv9": 6.2,
-       "avgvol": 184155
+       "avgvol": 184522
       },
       {
        "symbol": "ZDV.TO",
@@ -9680,8 +9680,8 @@
        "medpct": 12.38,
        "rank": 12,
        "aumf": "C$1.93B",
-       "hv9": 6.6,
-       "avgvol": 45799
+       "hv9": 6.7,
+       "avgvol": 45939
       },
       {
        "symbol": "VVL.TO",
@@ -9707,7 +9707,7 @@
        "rank": 13,
        "aumf": "C$954M",
        "hv9": 7.7,
-       "avgvol": 20520
+       "avgvol": 18855
       },
       {
        "symbol": "XDV.TO",
@@ -9759,7 +9759,7 @@
        "rank": 15,
        "aumf": "C$3.93B",
        "hv9": 7.6,
-       "avgvol": 206065
+       "avgvol": 206706
       },
       {
        "symbol": "XIU.TO",
@@ -9784,8 +9784,8 @@
        "medpct": 19.59,
        "rank": 16,
        "aumf": "C$23.84B",
-       "hv9": 8.2,
-       "avgvol": 3973728
+       "hv9": 8.3,
+       "avgvol": 3980827
       },
       {
        "symbol": "FCIV.TO",
@@ -9810,8 +9810,8 @@
        "medpct": 18.34,
        "rank": 17,
        "aumf": "C$2.77B",
-       "hv9": 10.2,
-       "avgvol": 35103
+       "hv9": 10.4,
+       "avgvol": 35163
       },
       {
        "symbol": "VIDY.TO",
@@ -9837,7 +9837,7 @@
        "rank": 18,
        "aumf": "C$2.35B",
        "hv9": 7.2,
-       "avgvol": 35752
+       "avgvol": 35762
       },
       {
        "symbol": "XIC.TO",
@@ -9862,8 +9862,8 @@
        "medpct": 18.18,
        "rank": 19,
        "aumf": "C$36.55B",
-       "hv9": 8.7,
-       "avgvol": 505965
+       "hv9": 8.8,
+       "avgvol": 507869
       },
       {
        "symbol": "FCCV.TO",
@@ -9940,8 +9940,8 @@
        "medpct": 19.12,
        "rank": 22,
        "aumf": "C$18.42B",
-       "hv9": 8.9,
-       "avgvol": 105446
+       "hv9": 9.0,
+       "avgvol": 105495
       },
       {
        "symbol": "ZCN.TO",
@@ -9966,8 +9966,8 @@
        "medpct": 22.73,
        "rank": 23,
        "aumf": "C$18.95B",
-       "hv9": 8.5,
-       "avgvol": 144807
+       "hv9": 8.6,
+       "avgvol": 145130
       },
       {
        "symbol": "TTP.TO",
@@ -9992,8 +9992,8 @@
        "medpct": 23.98,
        "rank": 24,
        "aumf": "C$6.67B",
-       "hv9": 8.5,
-       "avgvol": 54258
+       "hv9": 8.6,
+       "avgvol": 54285
       },
       {
        "symbol": "VDY.TO",
@@ -10018,8 +10018,8 @@
        "medpct": 34.33,
        "rank": 25,
        "aumf": "C$9.17B",
-       "hv9": 8.1,
-       "avgvol": 143752
+       "hv9": 7.9,
+       "avgvol": 144513
       },
       {
        "symbol": "CLU.NE",
@@ -10070,8 +10070,8 @@
        "medpct": 32.92,
        "rank": 27,
        "aumf": "C$1.36B",
-       "hv9": 6.1,
-       "avgvol": 62939
+       "hv9": 6.2,
+       "avgvol": 63029
       },
       {
        "symbol": "FINN.NE",
@@ -10096,8 +10096,8 @@
        "medpct": 24.61,
        "rank": 28,
        "aumf": "C$3.54B",
-       "hv9": 10.7,
-       "avgvol": 269730
+       "hv9": 11.0,
+       "avgvol": 270143
       },
       {
        "symbol": "HFIN.TO",
@@ -10148,8 +10148,8 @@
        "medpct": 34.17,
        "rank": 30,
        "aumf": "C$2.10B",
-       "hv9": 9.7,
-       "avgvol": 114572
+       "hv9": 9.8,
+       "avgvol": 114657
       },
       {
        "symbol": "XRE.TO",
@@ -10174,8 +10174,8 @@
        "medpct": 36.83,
        "rank": 31,
        "aumf": "C$1.05B",
-       "hv9": 9.6,
-       "avgvol": 275895
+       "hv9": 9.5,
+       "avgvol": 276456
       },
       {
        "symbol": "XEG.TO",
@@ -10201,7 +10201,7 @@
        "rank": 32,
        "aumf": "C$2.35B",
        "hv9": 13.5,
-       "avgvol": 855482
+       "avgvol": 860244
       },
       {
        "symbol": "ZEA.TO",
@@ -10226,8 +10226,8 @@
        "medpct": 29.15,
        "rank": 33,
        "aumf": "C$13.27B",
-       "hv9": 8.8,
-       "avgvol": 59876
+       "hv9": 8.9,
+       "avgvol": 59912
       },
       {
        "symbol": "TPE.TO",
@@ -10252,8 +10252,8 @@
        "medpct": 29.15,
        "rank": 34,
        "aumf": "C$6.11B",
-       "hv9": 9.5,
-       "avgvol": 27446
+       "hv9": 9.6,
+       "avgvol": 27546
       },
       {
        "symbol": "XEF.TO",
@@ -10278,8 +10278,8 @@
        "medpct": 31.19,
        "rank": 35,
        "aumf": "C$25.14B",
-       "hv9": 8.7,
-       "avgvol": 227518
+       "hv9": 8.8,
+       "avgvol": 228753
       },
       {
        "symbol": "VEQT.TO",
@@ -10305,7 +10305,7 @@
        "rank": 36,
        "aumf": "C$18.44B",
        "hv9": 11.7,
-       "avgvol": 457691
+       "avgvol": 460212
       },
       {
        "symbol": "XGRO.TO",
@@ -10331,7 +10331,7 @@
        "rank": 37,
        "aumf": "C$5.37B",
        "hv9": 13.0,
-       "avgvol": 102949
+       "avgvol": 103769
       },
       {
        "symbol": "XEQT.TO",
@@ -10357,7 +10357,7 @@
        "rank": 38,
        "aumf": "C$24.70B",
        "hv9": 11.1,
-       "avgvol": 857111
+       "avgvol": 860122
       },
       {
        "symbol": "FDN.TO",
@@ -10409,7 +10409,7 @@
        "rank": 40,
        "aumf": "C$11.05B",
        "hv9": 9.0,
-       "avgvol": 139805
+       "avgvol": 140876
       },
       {
        "symbol": "GCNS.TO",
@@ -10460,8 +10460,8 @@
        "medpct": 39.34,
        "rank": 42,
        "aumf": "C$457M",
-       "hv9": 3.8,
-       "avgvol": 21185
+       "hv9": 3.7,
+       "avgvol": 21195
       },
       {
        "symbol": "XBAL.TO",
@@ -10487,7 +10487,7 @@
        "rank": 43,
        "aumf": "C$3.61B",
        "hv9": 9.0,
-       "avgvol": 81785
+       "avgvol": 81856
       },
       {
        "symbol": "XAW.TO",
@@ -10512,8 +10512,8 @@
        "medpct": 41.22,
        "rank": 44,
        "aumf": "C$4.76B",
-       "hv9": 16.4,
-       "avgvol": 86826
+       "hv9": 16.5,
+       "avgvol": 87291
       },
       {
        "symbol": "VUN.TO",
@@ -10538,8 +10538,8 @@
        "medpct": 46.39,
        "rank": 45,
        "aumf": "C$20.71B",
-       "hv9": 15.1,
-       "avgvol": 37767
+       "hv9": 15.0,
+       "avgvol": 37924
       },
       {
        "symbol": "XINC.TO",
@@ -10591,7 +10591,7 @@
        "rank": 47,
        "aumf": "C$36.93B",
        "hv9": 15.4,
-       "avgvol": 245734
+       "avgvol": 246962
       },
       {
        "symbol": "XUS.TO",
@@ -10616,8 +10616,8 @@
        "medpct": 49.37,
        "rank": 48,
        "aumf": "C$13.74B",
-       "hv9": 15.5,
-       "avgvol": 140768
+       "hv9": 15.6,
+       "avgvol": 141015
       },
       {
        "symbol": "XWD.TO",
@@ -10642,8 +10642,8 @@
        "medpct": 50.47,
        "rank": 49,
        "aumf": "C$1.81B",
-       "hv9": 12.1,
-       "avgvol": 42019
+       "hv9": 12.2,
+       "avgvol": 42159
       },
       {
        "symbol": "ZSP.TO",
@@ -10669,7 +10669,7 @@
        "rank": 50,
        "aumf": "C$25.49B",
        "hv9": 15.2,
-       "avgvol": 153195
+       "avgvol": 153928
       },
       {
        "symbol": "XIT.TO",
@@ -10721,7 +10721,7 @@
        "rank": 52,
        "aumf": "C$623M",
        "hv9": 11.5,
-       "avgvol": 83095
+       "avgvol": 83751
       },
       {
        "symbol": "VIU.TO",
@@ -10747,7 +10747,7 @@
        "rank": 53,
        "aumf": "C$11.80B",
        "hv9": 12.6,
-       "avgvol": 146971
+       "avgvol": 148291
       },
       {
        "symbol": "ZEB.TO",
@@ -10773,7 +10773,7 @@
        "rank": 54,
        "aumf": "C$7.81B",
        "hv9": 11.9,
-       "avgvol": 1255030
+       "avgvol": 1256046
       },
       {
        "symbol": "XUU.TO",
@@ -10799,7 +10799,7 @@
        "rank": 55,
        "aumf": "C$4.71B",
        "hv9": 16.2,
-       "avgvol": 51133
+       "avgvol": 51182
       },
       {
        "symbol": "TPU.TO",
@@ -10824,8 +10824,8 @@
        "medpct": 53.61,
        "rank": 56,
        "aumf": "C$6.69B",
-       "hv9": 15.3,
-       "avgvol": 49545
+       "hv9": 15.4,
+       "avgvol": 49726
       },
       {
        "symbol": "GGRO.TO",
@@ -10903,7 +10903,7 @@
        "rank": 59,
        "aumf": "C$4.77B",
        "hv9": 13.3,
-       "avgvol": 115111
+       "avgvol": 115121
       },
       {
        "symbol": "HCAL.TO",
@@ -10928,8 +10928,8 @@
        "medpct": 61.29,
        "rank": 60,
        "aumf": "C$893M",
-       "hv9": 15.3,
-       "avgvol": 123651
+       "hv9": 15.2,
+       "avgvol": 124801
       },
       {
        "symbol": "GEQT.TO",
@@ -10954,8 +10954,8 @@
        "medpct": 58.93,
        "rank": 61,
        "aumf": "C$315M",
-       "hv9": 13.7,
-       "avgvol": 3570
+       "hv9": 13.6,
+       "avgvol": 3370
       },
       {
        "symbol": "HDIV.TO",
@@ -10981,7 +10981,7 @@
        "rank": 62,
        "aumf": "C$1.95B",
        "hv9": 11.3,
-       "avgvol": 156286
+       "avgvol": 158966
       },
       {
        "symbol": "XSP.TO",
@@ -11007,7 +11007,7 @@
        "rank": 63,
        "aumf": "C$16.22B",
        "hv9": 13.8,
-       "avgvol": 313729
+       "avgvol": 315199
       },
       {
        "symbol": "VSP.TO",
@@ -11033,7 +11033,7 @@
        "rank": 64,
        "aumf": "C$6.42B",
        "hv9": 13.3,
-       "avgvol": 92258
+       "avgvol": 93066
       },
       {
        "symbol": "XCS.TO",
@@ -11110,8 +11110,8 @@
        "medpct": 70.06,
        "rank": 67,
        "aumf": "C$2.54B",
-       "hv9": 10.5,
-       "avgvol": 329228
+       "hv9": 10.4,
+       "avgvol": 335999
       },
       {
        "symbol": "QMVP.TO",
@@ -11136,8 +11136,8 @@
        "medpct": 64.73,
        "rank": 68,
        "aumf": "C$466M",
-       "hv9": 30.3,
-       "avgvol": 30310
+       "hv9": 29.3,
+       "avgvol": 24709
       },
       {
        "symbol": "XEC.TO",
@@ -11163,7 +11163,7 @@
        "rank": 69,
        "aumf": "C$4.97B",
        "hv9": 28.8,
-       "avgvol": 103575
+       "avgvol": 103980
       },
       {
        "symbol": "AIQ.TO",
@@ -11214,8 +11214,8 @@
        "medpct": 72.73,
        "rank": 71,
        "aumf": "C$5.14B",
-       "hv9": 26.2,
-       "avgvol": 73697
+       "hv9": 26.1,
+       "avgvol": 73808
       },
       {
        "symbol": "ZXLK.TO",
@@ -11240,8 +11240,8 @@
        "medpct": 73.98,
        "rank": 72,
        "aumf": "C$65M",
-       "hv9": 35.1,
-       "avgvol": 20792
+       "hv9": 34.9,
+       "avgvol": 20802
       },
       {
        "symbol": "ZGLD.TO",
@@ -11266,8 +11266,8 @@
        "medpct": 71.47,
        "rank": 73,
        "aumf": "C$1.73B",
-       "hv9": 21.4,
-       "avgvol": 32466
+       "hv9": 21.5,
+       "avgvol": 32607
       },
       {
        "symbol": "XQQ.TO",
@@ -11293,7 +11293,7 @@
        "rank": 74,
        "aumf": "C$5.86B",
        "hv9": 24.3,
-       "avgvol": 397954
+       "avgvol": 402756
       },
       {
        "symbol": "ZWT.TO",
@@ -11318,8 +11318,8 @@
        "medpct": 76.96,
        "rank": 75,
        "aumf": "C$206M",
-       "hv9": 29.8,
-       "avgvol": 11330
+       "hv9": 29.7,
+       "avgvol": 10403
       },
       {
        "symbol": "INAI.TO",
@@ -11344,8 +11344,8 @@
        "medpct": 79.31,
        "rank": 76,
        "aumf": "C$33M",
-       "hv9": 37.4,
-       "avgvol": 1150
+       "hv9": 35.1,
+       "avgvol": 1100
       },
       {
        "symbol": "HTA.TO",
@@ -11371,7 +11371,7 @@
        "rank": 77,
        "aumf": "C$792M",
        "hv9": 31.6,
-       "avgvol": 29269
+       "avgvol": 29276
       },
       {
        "symbol": "XCHP.TO",
@@ -11396,8 +11396,8 @@
        "medpct": 73.2,
        "rank": 78,
        "aumf": "C$392M",
-       "hv9": 66.4,
-       "avgvol": 47833
+       "hv9": 66.5,
+       "avgvol": 48160
       },
       {
        "symbol": "TLF.TO",
@@ -11500,8 +11500,8 @@
        "medpct": 82.92,
        "rank": 82,
        "aumf": "C$980M",
-       "hv9": 42.6,
-       "avgvol": 19790
+       "hv9": 42.5,
+       "avgvol": 19820
       },
       {
        "symbol": "QQQT.TO",
@@ -11553,7 +11553,7 @@
        "rank": 84,
        "aumf": "C$68M",
        "hv9": 41.1,
-       "avgvol": 5290
+       "avgvol": 5291
       },
       {
        "symbol": "HTAE.TO",
@@ -11579,7 +11579,7 @@
        "rank": 85,
        "aumf": "C$105M",
        "hv9": 38.9,
-       "avgvol": 17264
+       "avgvol": 17268
       },
       {
        "symbol": "TXF.TO",
@@ -11604,8 +11604,8 @@
        "medpct": 81.97,
        "rank": 86,
        "aumf": "C$801M",
-       "hv9": 35.2,
-       "avgvol": 60933
+       "hv9": 34.5,
+       "avgvol": 61302
       },
       {
        "symbol": "DRAM.TO",
@@ -11630,8 +11630,8 @@
        "medpct": 100.08,
        "rank": 87,
        "aumf": "C$24M",
-       "hv9": 76.4,
-       "avgvol": 28478
+       "hv9": 76.5,
+       "avgvol": 28495
       },
       {
        "symbol": "SVR.TO",
@@ -11656,8 +11656,8 @@
        "medpct": 87.93,
        "rank": 88,
        "aumf": "C$355M",
-       "hv9": 40.0,
-       "avgvol": 116295
+       "hv9": 40.6,
+       "avgvol": 116385
       },
       {
        "symbol": "CHPS.TO",
@@ -11683,7 +11683,7 @@
        "rank": 89,
        "aumf": "C$369M",
        "hv9": 56.8,
-       "avgvol": 89352
+       "avgvol": 90349
       }
      ]
     }
@@ -11953,8 +11953,8 @@
        "medpct": 2.52,
        "rank": 1,
        "aumf": "$6M",
-       "hv9": 172.5,
-       "avgvol": 88753
+       "hv9": 172.9,
+       "avgvol": 89938
       },
       {
        "symbol": "NVD",
@@ -11979,8 +11979,8 @@
        "medpct": 7.58,
        "rank": 2,
        "aumf": "$67M",
-       "hv9": 106.0,
-       "avgvol": 49907458
+       "hv9": 106.7,
+       "avgvol": 50084319
       },
       {
        "symbol": "SNK",
@@ -12005,8 +12005,8 @@
        "medpct": 27.19,
        "rank": 3,
        "aumf": "$6M",
-       "hv9": 96.8,
-       "avgvol": 1033574
+       "hv9": 96.3,
+       "avgvol": 1054782
       },
       {
        "symbol": "SKDD",
@@ -12031,8 +12031,8 @@
        "medpct": 48.25,
        "rank": 4,
        "aumf": "$16M",
-       "hv9": 179.4,
-       "avgvol": 3165714
+       "hv9": 179.3,
+       "avgvol": 3183154
       },
       {
        "symbol": "TSDD",
@@ -12057,8 +12057,8 @@
        "medpct": 68.87,
        "rank": 5,
        "aumf": "$21M",
-       "hv9": 140.9,
-       "avgvol": 7834333
+       "hv9": 139.4,
+       "avgvol": 7873969
       },
       {
        "symbol": "ANS",
@@ -12083,8 +12083,8 @@
        "medpct": 99.14,
        "rank": 6,
        "aumf": "$14M",
-       "hv9": 255.3,
-       "avgvol": 1250052
+       "hv9": 250.0,
+       "avgvol": 1261371
       }
      ]
     },
@@ -12116,8 +12116,8 @@
        "medpct": 0.78,
        "rank": 1,
        "aumf": "C$16M",
-       "hv9": 70.3,
-       "avgvol": 29131
+       "hv9": 70.4,
+       "avgvol": 29152
       },
       {
        "symbol": "BITI-U.TO",
@@ -12272,8 +12272,8 @@
        "medpct": 15.99,
        "rank": 7,
        "aumf": "C$39M",
-       "hv9": 28.0,
-       "avgvol": 231888
+       "hv9": 27.8,
+       "avgvol": 232090
       },
       {
        "symbol": "SLVD.TO",
@@ -12298,8 +12298,8 @@
        "medpct": 6.43,
        "rank": 8,
        "aumf": "C$19M",
-       "hv9": 92.3,
-       "avgvol": 64847
+       "hv9": 93.4,
+       "avgvol": 65247
       },
       {
        "symbol": "QQD.TO",
@@ -12325,7 +12325,7 @@
        "rank": 9,
        "aumf": "C$32M",
        "hv9": 48.7,
-       "avgvol": 369666
+       "avgvol": 370604
       },
       {
        "symbol": "SSPX.TO",
@@ -12351,7 +12351,7 @@
        "rank": 10,
        "aumf": "C$3M",
        "hv9": 49.8,
-       "avgvol": 11615
+       "avgvol": 11622
       },
       {
        "symbol": "SQQQ.TO",
@@ -12377,7 +12377,7 @@
        "rank": 11,
        "aumf": "C$27M",
        "hv9": 72.2,
-       "avgvol": 945305
+       "avgvol": 947175
       },
       {
        "symbol": "SRSL.TO",
@@ -12428,8 +12428,8 @@
        "medpct": 47.96,
        "rank": 13,
        "aumf": "C$39M",
-       "hv9": 98.0,
-       "avgvol": 1062833
+       "hv9": 99.3,
+       "avgvol": 1077088
       },
       {
        "symbol": "CFOD.TO",
@@ -12454,8 +12454,8 @@
        "medpct": 75.08,
        "rank": 14,
        "aumf": "C$6M",
-       "hv9": 22.4,
-       "avgvol": 55260
+       "hv9": 23.1,
+       "avgvol": 54291
       },
       {
        "symbol": "CNDI.TO",
@@ -12533,7 +12533,7 @@
        "rank": 17,
        "aumf": "C$19M",
        "hv9": 16.3,
-       "avgvol": 268168
+       "avgvol": 270058
       },
       {
        "symbol": "SCND.TO",
@@ -12584,8 +12584,8 @@
        "medpct": 77.27,
        "rank": 19,
        "aumf": "C$9M",
-       "hv9": 68.4,
-       "avgvol": 346697
+       "hv9": 68.9,
+       "avgvol": 351642
       },
       {
        "symbol": "SOXS.NE",
@@ -12611,7 +12611,7 @@
        "rank": 20,
        "aumf": "C$15M",
        "hv9": 200.8,
-       "avgvol": 15728
+       "avgvol": 22774
       },
       {
        "symbol": "NRGD.TO",
@@ -12662,8 +12662,8 @@
        "medpct": 89.03,
        "rank": 22,
        "aumf": "C$224M",
-       "hv9": 74.7,
-       "avgvol": 862774
+       "hv9": 74.4,
+       "avgvol": 866176
       }
      ]
     }
@@ -13332,225 +13332,183 @@
        "symbol": "IDX",
        "name": "VanEck Indonesia Index ETF",
        "country": "Indonesia",
-       "price": 9.34,
-       "chg": 0.0,
-       "vs_avg": -25.48,
-       "z": -1.22,
-       "high_ref": 9.02,
-       "vs_high": 3.88,
+       "price": 9.21,
+       "chg": -1.39,
+       "vs_avg": -26.33,
+       "z": -1.26,
+       "high_ref": 8.71,
+       "vs_high": 7.69,
        "rank": 1,
        "hv9": 23.1,
-       "avgvol": 48707
+       "avgvol": 48876
       },
       {
        "symbol": "EIDO",
        "name": "Ishares MSCI Indonesia ETF",
        "country": "Indonesia",
-       "price": 10.76,
-       "chg": 0.75,
-       "vs_avg": -23.91,
-       "z": -1.17,
-       "high_ref": 10.1,
-       "vs_high": 6.63,
+       "price": 10.66,
+       "chg": -0.93,
+       "vs_avg": -24.44,
+       "z": -1.2,
+       "high_ref": 9.73,
+       "vs_high": 11.31,
        "rank": 2,
        "hv9": 24.1,
-       "avgvol": 1661818
+       "avgvol": 1667627
       },
       {
        "symbol": "BRF",
        "name": "VanEck Brazil Smallcap ETF",
        "country": "Brazil",
-       "price": 13.33,
-       "chg": -2.06,
-       "vs_avg": -21.5,
-       "z": -1.91,
-       "high_ref": 13.26,
-       "vs_high": 6.41,
+       "price": 13.17,
+       "chg": -1.2,
+       "vs_avg": -22.37,
+       "z": -1.97,
+       "high_ref": 12.76,
+       "vs_high": 5.88,
        "rank": 3,
        "hv9": 75.4,
-       "avgvol": 13331
+       "avgvol": 13334
       },
       {
        "symbol": "EWZS",
        "name": "Ishares MSCI Brazil Small-Cap ETF",
        "country": "Brazil",
-       "price": 11.12,
-       "chg": -1.24,
-       "vs_avg": -18.55,
-       "z": -1.67,
-       "high_ref": 10.83,
-       "vs_high": 7.85,
+       "price": 11.09,
+       "chg": -0.27,
+       "vs_avg": -18.71,
+       "z": -1.68,
+       "high_ref": 10.34,
+       "vs_high": 9.57,
        "rank": 4,
-       "hv9": 81.3,
-       "avgvol": 1022829
+       "hv9": 81.7,
+       "avgvol": 1029243
       },
       {
        "symbol": "ASHS",
        "name": "Xtrackers Harvest CSI 500 China A Small Cap ETF",
        "country": "China",
-       "price": 35.15,
-       "chg": -2.71,
-       "vs_avg": -15.58,
-       "z": -1.86,
-       "high_ref": 35.45,
-       "vs_high": 2.17,
+       "price": 34.84,
+       "chg": -0.88,
+       "vs_avg": -16.31,
+       "z": -1.94,
+       "high_ref": 34.87,
+       "vs_high": 1.43,
        "rank": 5,
-       "hv9": 44.0,
-       "avgvol": 5207
+       "hv9": 44.8,
+       "avgvol": 5287
       },
       {
        "symbol": "CNYA",
        "name": "Ishares MSCI China A ETF",
        "country": "China",
-       "price": 30.9,
-       "chg": -1.28,
-       "vs_avg": -11.65,
-       "z": -2.02,
-       "high_ref": 30.89,
-       "vs_high": 1.62,
+       "price": 30.58,
+       "chg": -1.04,
+       "vs_avg": -12.53,
+       "z": -2.15,
+       "high_ref": 30.6,
+       "vs_high": 1.44,
        "rank": 6,
        "hv9": 28.6,
-       "avgvol": 40989
+       "avgvol": 41014
       },
       {
        "symbol": "ASHR",
        "name": "Xtrackers Harvest CSI 300 China A ETF",
        "country": "China",
-       "price": 30.24,
-       "chg": -1.27,
-       "vs_avg": -10.04,
-       "z": -1.99,
-       "high_ref": 30.4,
-       "vs_high": 0.76,
+       "price": 30.04,
+       "chg": -0.66,
+       "vs_avg": -10.6,
+       "z": -2.08,
+       "high_ref": 30.31,
+       "vs_high": 0.1,
        "rank": 7,
        "hv9": 25.0,
-       "avgvol": 4191737
-      },
-      {
-       "symbol": "FJP",
-       "name": "FT Japan Alphadex Fund",
-       "country": "Japan",
-       "price": 69.74,
-       "chg": -1.9,
-       "vs_avg": -6.45,
-       "z": -1.27,
-       "high_ref": 74.43,
-       "vs_high": 1.28,
-       "rank": 8,
-       "hv9": 23.2,
-       "avgvol": 13394
-      },
-      {
-       "symbol": "KSA",
-       "name": "Ishares MSCI Saudi Arabia ETF",
-       "country": "Saudi Arabia",
-       "price": 35.67,
-       "chg": -0.31,
-       "vs_avg": -5.12,
-       "z": -1.3,
-       "high_ref": 34.49,
-       "vs_high": 3.91,
-       "rank": 9,
-       "hv9": 9.4,
-       "avgvol": 628525
+       "avgvol": 4214056
       },
       {
        "symbol": "IZRL",
        "name": "Ark Israel Innovative Technology ETF",
        "country": "Israel",
-       "price": 27.91,
-       "chg": -0.46,
-       "vs_avg": -4.22,
-       "z": -0.76,
-       "high_ref": 27.77,
-       "vs_high": 1.35,
-       "rank": 10,
+       "price": 27.23,
+       "chg": -2.44,
+       "vs_avg": -6.52,
+       "z": -1.17,
+       "high_ref": 27.18,
+       "vs_high": 3.16,
+       "rank": 8,
        "hv9": 43.9,
-       "avgvol": 7602
+       "avgvol": 7656
+      },
+      {
+       "symbol": "KSA",
+       "name": "Ishares MSCI Saudi Arabia ETF",
+       "country": "Saudi Arabia",
+       "price": 35.56,
+       "chg": -0.31,
+       "vs_avg": -5.39,
+       "z": -1.37,
+       "high_ref": 34.465,
+       "vs_high": 3.73,
+       "rank": 9,
+       "hv9": 9.3,
+       "avgvol": 632363
       },
       {
        "symbol": "EWQ",
        "name": "Ishares MSCI France ETF",
        "country": "France",
-       "price": 42.99,
-       "chg": -0.21,
-       "vs_avg": -4.1,
-       "z": -1.1,
-       "high_ref": 42.92,
-       "vs_high": 0.65,
-       "rank": 11,
+       "price": 43.32,
+       "chg": 0.77,
+       "vs_avg": -3.35,
+       "z": -0.9,
+       "high_ref": 42.84,
+       "vs_high": 1.12,
+       "rank": 10,
        "hv9": 10.4,
-       "avgvol": 396367
+       "avgvol": 397186
       },
       {
        "symbol": "IMVP",
        "name": "Invesco India ETF",
        "country": "India",
-       "price": 20.56,
-       "chg": 0.0,
-       "vs_avg": -2.94,
-       "z": -0.33,
-       "high_ref": 19.21,
-       "vs_high": 7.29,
+       "price": 20.78,
+       "chg": 1.07,
+       "vs_avg": -1.81,
+       "z": -0.21,
+       "high_ref": 19.3,
+       "vs_high": 7.67,
+       "rank": 11,
+       "hv9": 13.1,
+       "avgvol": 18170
+      },
+      {
+       "symbol": "ISRA",
+       "name": "VanEck Israel ETF",
+       "country": "Israel",
+       "price": 63.84,
+       "chg": -2.12,
+       "vs_avg": -0.83,
+       "z": -0.19,
+       "high_ref": 63.12,
+       "vs_high": 3.42,
        "rank": 12,
-       "hv9": 13.1,
-       "avgvol": 18119
-      },
-      {
-       "symbol": "XMD.TO",
-       "name": "iShares S&P/TSX Completion Index ETF",
-       "country": "Canada",
-       "price": 57.11,
-       "chg": -0.38,
-       "vs_avg": -1.43,
-       "z": -0.36,
-       "high_ref": 56.29,
-       "vs_high": 1.87,
-       "rank": 13,
-       "hv9": 13.1,
-       "avgvol": 24582
-      },
-      {
-       "symbol": "DANC.TO",
-       "name": "Desjardins Market Neutral ETF",
-       "country": "Canada",
-       "price": 22.09,
-       "chg": 0.0,
-       "vs_avg": -0.55,
-       "z": -0.84,
-       "high_ref": 21.97,
-       "vs_high": 0.55,
-       "rank": 14,
-       "hv9": 4.4,
-       "avgvol": 27950
-      },
-      {
-       "symbol": "QAT",
-       "name": "Ishares MSCI Qatar ETF",
-       "country": "Qatar",
-       "price": 18.13,
-       "chg": -0.11,
-       "vs_avg": -0.53,
-       "z": -0.08,
-       "high_ref": 17.06,
-       "vs_high": 6.92,
-       "rank": 15,
-       "hv9": 10.1,
-       "avgvol": 16882
+       "hv9": 31.6,
+       "avgvol": 5990
       },
       {
        "symbol": "EWH",
        "name": "Ishares MSCI Hong Kong ETF",
        "country": "China",
-       "price": 22.6,
-       "chg": 0.27,
-       "vs_avg": -0.26,
-       "z": -0.07,
-       "high_ref": 22.57,
-       "vs_high": 0.13,
-       "rank": 16,
+       "price": 22.56,
+       "chg": -0.18,
+       "vs_avg": -0.45,
+       "z": -0.13,
+       "high_ref": 22.64,
+       "vs_high": 0.31,
+       "rank": 13,
        "hv9": 10.7,
-       "avgvol": 3494522
+       "avgvol": 3508798
       }
      ],
      "fund_rows": [
@@ -13558,230 +13516,188 @@
        "symbol": "IDX",
        "name": "VanEck Indonesia Index ETF",
        "country": "Indonesia",
-       "price": 9.34,
-       "chg": 0.0,
-       "vs_avg": -25.48,
-       "z": -1.22,
-       "high_ref": 9.02,
-       "vs_high": 3.88,
+       "price": 9.21,
+       "chg": -1.39,
+       "vs_avg": -26.33,
+       "z": -1.26,
+       "high_ref": 8.71,
+       "vs_high": 7.69,
        "rank": 1,
        "hv9": 23.1,
-       "avgvol": 48707
+       "avgvol": 48876
       },
       {
        "symbol": "EIDO",
        "name": "Ishares MSCI Indonesia ETF",
        "country": "Indonesia",
-       "price": 10.76,
-       "chg": 0.75,
-       "vs_avg": -23.91,
-       "z": -1.17,
-       "high_ref": 10.1,
-       "vs_high": 6.63,
+       "price": 10.66,
+       "chg": -0.93,
+       "vs_avg": -24.44,
+       "z": -1.2,
+       "high_ref": 9.73,
+       "vs_high": 11.31,
        "rank": 2,
        "hv9": 24.1,
-       "avgvol": 1661818
+       "avgvol": 1667627
       },
       {
        "symbol": "BRF",
        "name": "VanEck Brazil Smallcap ETF",
        "country": "Brazil",
-       "price": 13.33,
-       "chg": -2.06,
-       "vs_avg": -21.5,
-       "z": -1.91,
-       "high_ref": 13.26,
-       "vs_high": 6.41,
+       "price": 13.17,
+       "chg": -1.2,
+       "vs_avg": -22.37,
+       "z": -1.97,
+       "high_ref": 12.76,
+       "vs_high": 5.88,
        "rank": 3,
        "hv9": 75.4,
-       "avgvol": 13331
+       "avgvol": 13334
       },
       {
        "symbol": "EWZS",
        "name": "Ishares MSCI Brazil Small-Cap ETF",
        "country": "Brazil",
-       "price": 11.12,
-       "chg": -1.24,
-       "vs_avg": -18.55,
-       "z": -1.67,
-       "high_ref": 10.83,
-       "vs_high": 7.85,
+       "price": 11.09,
+       "chg": -0.27,
+       "vs_avg": -18.71,
+       "z": -1.68,
+       "high_ref": 10.34,
+       "vs_high": 9.57,
        "rank": 4,
-       "hv9": 81.3,
-       "avgvol": 1022829
+       "hv9": 81.7,
+       "avgvol": 1029243
       },
       {
        "symbol": "ASHS",
        "name": "Xtrackers Harvest CSI 500 China A Small Cap ETF",
        "country": "China",
-       "price": 35.15,
-       "chg": -2.71,
-       "vs_avg": -15.58,
-       "z": -1.86,
-       "high_ref": 35.45,
-       "vs_high": 2.17,
+       "price": 34.84,
+       "chg": -0.88,
+       "vs_avg": -16.31,
+       "z": -1.94,
+       "high_ref": 34.87,
+       "vs_high": 1.43,
        "rank": 5,
-       "hv9": 44.0,
-       "avgvol": 5207
+       "hv9": 44.8,
+       "avgvol": 5287
       },
       {
        "symbol": "CNYA",
        "name": "Ishares MSCI China A ETF",
        "country": "China",
-       "price": 30.9,
-       "chg": -1.28,
-       "vs_avg": -11.65,
-       "z": -2.02,
-       "high_ref": 30.89,
-       "vs_high": 1.62,
+       "price": 30.58,
+       "chg": -1.04,
+       "vs_avg": -12.53,
+       "z": -2.15,
+       "high_ref": 30.6,
+       "vs_high": 1.44,
        "rank": 6,
        "hv9": 28.6,
-       "avgvol": 40989
+       "avgvol": 41014
       },
       {
        "symbol": "ASHR",
        "name": "Xtrackers Harvest CSI 300 China A ETF",
        "country": "China",
-       "price": 30.24,
-       "chg": -1.27,
-       "vs_avg": -10.04,
-       "z": -1.99,
-       "high_ref": 30.4,
-       "vs_high": 0.76,
+       "price": 30.04,
+       "chg": -0.66,
+       "vs_avg": -10.6,
+       "z": -2.08,
+       "high_ref": 30.31,
+       "vs_high": 0.1,
        "rank": 7,
        "hv9": 25.0,
-       "avgvol": 4191737
-      },
-      {
-       "symbol": "FJP",
-       "name": "FT Japan Alphadex Fund",
-       "country": "Japan",
-       "price": 69.74,
-       "chg": -1.9,
-       "vs_avg": -6.45,
-       "z": -1.27,
-       "high_ref": 74.43,
-       "vs_high": 1.28,
-       "rank": 8,
-       "hv9": 23.2,
-       "avgvol": 13394
-      },
-      {
-       "symbol": "KSA",
-       "name": "Ishares MSCI Saudi Arabia ETF",
-       "country": "Saudi Arabia",
-       "price": 35.67,
-       "chg": -0.31,
-       "vs_avg": -5.12,
-       "z": -1.3,
-       "high_ref": 34.49,
-       "vs_high": 3.91,
-       "rank": 9,
-       "hv9": 9.4,
-       "avgvol": 628525
+       "avgvol": 4214056
       },
       {
        "symbol": "IZRL",
        "name": "Ark Israel Innovative Technology ETF",
        "country": "Israel",
-       "price": 27.91,
-       "chg": -0.46,
-       "vs_avg": -4.22,
-       "z": -0.76,
-       "high_ref": 27.77,
-       "vs_high": 1.35,
-       "rank": 10,
+       "price": 27.23,
+       "chg": -2.44,
+       "vs_avg": -6.52,
+       "z": -1.17,
+       "high_ref": 27.18,
+       "vs_high": 3.16,
+       "rank": 8,
        "hv9": 43.9,
-       "avgvol": 7602
+       "avgvol": 7656
+      },
+      {
+       "symbol": "KSA",
+       "name": "Ishares MSCI Saudi Arabia ETF",
+       "country": "Saudi Arabia",
+       "price": 35.56,
+       "chg": -0.31,
+       "vs_avg": -5.39,
+       "z": -1.37,
+       "high_ref": 34.465,
+       "vs_high": 3.73,
+       "rank": 9,
+       "hv9": 9.3,
+       "avgvol": 632363
       },
       {
        "symbol": "EWQ",
        "name": "Ishares MSCI France ETF",
        "country": "France",
-       "price": 42.99,
-       "chg": -0.21,
-       "vs_avg": -4.1,
-       "z": -1.1,
-       "high_ref": 42.92,
-       "vs_high": 0.65,
-       "rank": 11,
+       "price": 43.32,
+       "chg": 0.77,
+       "vs_avg": -3.35,
+       "z": -0.9,
+       "high_ref": 42.84,
+       "vs_high": 1.12,
+       "rank": 10,
        "hv9": 10.4,
-       "avgvol": 396367
+       "avgvol": 397186
       },
       {
        "symbol": "IMVP",
        "name": "Invesco India ETF",
        "country": "India",
-       "price": 20.56,
-       "chg": 0.0,
-       "vs_avg": -2.94,
-       "z": -0.33,
-       "high_ref": 19.21,
-       "vs_high": 7.29,
+       "price": 20.78,
+       "chg": 1.07,
+       "vs_avg": -1.81,
+       "z": -0.21,
+       "high_ref": 19.3,
+       "vs_high": 7.67,
+       "rank": 11,
+       "hv9": 13.1,
+       "avgvol": 18170
+      },
+      {
+       "symbol": "ISRA",
+       "name": "VanEck Israel ETF",
+       "country": "Israel",
+       "price": 63.84,
+       "chg": -2.12,
+       "vs_avg": -0.83,
+       "z": -0.19,
+       "high_ref": 63.12,
+       "vs_high": 3.42,
        "rank": 12,
-       "hv9": 13.1,
-       "avgvol": 18119
-      },
-      {
-       "symbol": "XMD.TO",
-       "name": "iShares S&P/TSX Completion Index ETF",
-       "country": "Canada",
-       "price": 57.11,
-       "chg": -0.38,
-       "vs_avg": -1.43,
-       "z": -0.36,
-       "high_ref": 56.29,
-       "vs_high": 1.87,
-       "rank": 13,
-       "hv9": 13.1,
-       "avgvol": 24582
-      },
-      {
-       "symbol": "DANC.TO",
-       "name": "Desjardins Market Neutral ETF",
-       "country": "Canada",
-       "price": 22.09,
-       "chg": 0.0,
-       "vs_avg": -0.55,
-       "z": -0.84,
-       "high_ref": 21.97,
-       "vs_high": 0.55,
-       "rank": 14,
-       "hv9": 4.4,
-       "avgvol": 27950
-      },
-      {
-       "symbol": "QAT",
-       "name": "Ishares MSCI Qatar ETF",
-       "country": "Qatar",
-       "price": 18.13,
-       "chg": -0.11,
-       "vs_avg": -0.53,
-       "z": -0.08,
-       "high_ref": 17.06,
-       "vs_high": 6.92,
-       "rank": 15,
-       "hv9": 10.1,
-       "avgvol": 16882
+       "hv9": 31.6,
+       "avgvol": 5990
       },
       {
        "symbol": "EWH",
        "name": "Ishares MSCI Hong Kong ETF",
        "country": "China",
-       "price": 22.6,
-       "chg": 0.27,
-       "vs_avg": -0.26,
-       "z": -0.07,
-       "high_ref": 22.57,
-       "vs_high": 0.13,
-       "rank": 16,
+       "price": 22.56,
+       "chg": -0.18,
+       "vs_avg": -0.45,
+       "z": -0.13,
+       "high_ref": 22.64,
+       "vs_high": 0.31,
+       "rank": 13,
        "hv9": 10.7,
-       "avgvol": 3494522
+       "avgvol": 3508798
       }
      ]
     }
    ],
-   "count": 16,
+   "count": 13,
    "cols": [
     {
      "k": "rank",
@@ -13866,7 +13782,7 @@
      "Group the funds that pass by country."
     ]
    },
-   "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for dividends). 216 country funds screened. Not imported to any watchlist."
+   "foot": "Yahoo Finance daily prices as of 2026-12-07 (unadjusted for dividends). 216 country funds screened. Not imported to any watchlist."
   },
   {
    "name": "Mean Reversion Stocks",
@@ -13890,8 +13806,8 @@
        "vs_high": 1.22,
        "name": "Kinross Gold Corporation",
        "rank": 1,
-       "hv9": 37.2,
-       "avgvol": 3556942
+       "hv9": 38.0,
+       "avgvol": 3572028
       },
       {
        "symbol": "ABX.TO",
@@ -13903,8 +13819,8 @@
        "vs_high": 1.82,
        "name": "Barrick Mining Corporation",
        "rank": 2,
-       "hv9": 38.4,
-       "avgvol": 4114395
+       "hv9": 38.5,
+       "avgvol": 4130648
       },
       {
        "symbol": "T.TO",
@@ -13916,8 +13832,8 @@
        "vs_high": 17.33,
        "name": "TELUS Corporation",
        "rank": 3,
-       "hv9": 31.8,
-       "avgvol": 6855976
+       "hv9": 31.7,
+       "avgvol": 6865486
       },
       {
        "symbol": "BCE.TO",
@@ -13929,8 +13845,8 @@
        "vs_high": 5.11,
        "name": "BCE Inc.",
        "rank": 4,
-       "hv9": 15.6,
-       "avgvol": 3677327
+       "hv9": 16.3,
+       "avgvol": 3702799
       },
       {
        "symbol": "ENB.TO",
@@ -13942,8 +13858,8 @@
        "vs_high": 0.77,
        "name": "Enbridge Inc.",
        "rank": 5,
-       "hv9": 11.0,
-       "avgvol": 7811952
+       "hv9": 11.9,
+       "avgvol": 7826385
       }
      ]
     },
@@ -13965,8 +13881,8 @@
        "vs_high": 2.71,
        "name": "Allied Properties Real Estate Investment Trust",
        "rank": 1,
-       "hv9": 49.0,
-       "avgvol": 1565943
+       "hv9": 49.5,
+       "avgvol": 1576878
       },
       {
        "symbol": "PPTA.TO",
@@ -13978,8 +13894,8 @@
        "vs_high": 13.71,
        "name": "Perpetua Resources Corp.",
        "rank": 2,
-       "hv9": 35.9,
-       "avgvol": 99575
+       "hv9": 36.4,
+       "avgvol": 99975
       },
       {
        "symbol": "K.TO",
@@ -13991,8 +13907,8 @@
        "vs_high": 1.22,
        "name": "Kinross Gold Corporation",
        "rank": 3,
-       "hv9": 37.2,
-       "avgvol": 3556942
+       "hv9": 38.0,
+       "avgvol": 3572028
       },
       {
        "symbol": "EDR.TO",
@@ -14004,8 +13920,8 @@
        "vs_high": 1.27,
        "name": "Endeavour Silver Corp.",
        "rank": 4,
-       "hv9": 47.4,
-       "avgvol": 1050207
+       "hv9": 47.7,
+       "avgvol": 1054430
       },
       {
        "symbol": "LIF.TO",
@@ -14017,8 +13933,8 @@
        "vs_high": 4.23,
        "name": "Labrador Iron Ore Royalty Corporation",
        "rank": 5,
-       "hv9": 19.1,
-       "avgvol": 223769
+       "hv9": 19.0,
+       "avgvol": 224081
       },
       {
        "symbol": "TFII.TO",
@@ -14030,8 +13946,8 @@
        "vs_high": 5.77,
        "name": "TFI International Inc.",
        "rank": 6,
-       "hv9": 42.8,
-       "avgvol": 385269
+       "hv9": 42.5,
+       "avgvol": 387604
       },
       {
        "symbol": "EQX.TO",
@@ -14043,8 +13959,8 @@
        "vs_high": 2.04,
        "name": "Equinox Gold Corp.",
        "rank": 7,
-       "hv9": 36.1,
-       "avgvol": 2778054
+       "hv9": 36.8,
+       "avgvol": 2787078
       },
       {
        "symbol": "AGI.TO",
@@ -14056,8 +13972,8 @@
        "vs_high": 10.62,
        "name": "Alamos Gold Inc.",
        "rank": 8,
-       "hv9": 33.7,
-       "avgvol": 1353970
+       "hv9": 35.0,
+       "avgvol": 1359472
       },
       {
        "symbol": "SXGC.TO",
@@ -14069,8 +13985,8 @@
        "vs_high": 3.64,
        "name": "Southern Cross Gold Consolidated Ltd.",
        "rank": 9,
-       "hv9": 54.1,
-       "avgvol": 647963
+       "hv9": 54.7,
+       "avgvol": 649844
       },
       {
        "symbol": "SEA.TO",
@@ -14082,8 +13998,8 @@
        "vs_high": 0.3,
        "name": "Seabridge Gold Inc.",
        "rank": 10,
-       "hv9": 53.7,
-       "avgvol": 98434
+       "hv9": 54.7,
+       "avgvol": 98594
       },
       {
        "symbol": "SJ.TO",
@@ -14095,8 +14011,8 @@
        "vs_high": 3.44,
        "name": "Stella-Jones Inc.",
        "rank": 11,
-       "hv9": 22.4,
-       "avgvol": 158771
+       "hv9": 22.1,
+       "avgvol": 159198
       },
       {
        "symbol": "CCA.TO",
@@ -14108,8 +14024,8 @@
        "vs_high": 2.34,
        "name": "Cogeco Communications Inc.",
        "rank": 12,
-       "hv9": 32.7,
-       "avgvol": 167696
+       "hv9": 33.3,
+       "avgvol": 168330
       },
       {
        "symbol": "ARIS.TO",
@@ -14121,8 +14037,8 @@
        "vs_high": 3.45,
        "name": "Aris Mining Corporation",
        "rank": 13,
-       "hv9": 30.2,
-       "avgvol": 798914
+       "hv9": 31.4,
+       "avgvol": 802067
       },
       {
        "symbol": "SII.TO",
@@ -14134,8 +14050,8 @@
        "vs_high": 4.15,
        "name": "Sprott Inc.",
        "rank": 14,
-       "hv9": 28.8,
-       "avgvol": 42864
+       "hv9": 28.7,
+       "avgvol": 42897
       },
       {
        "symbol": "VZLA.TO",
@@ -14147,8 +14063,8 @@
        "vs_high": 10.49,
        "name": "Vizsla Silver Corp.",
        "rank": 15,
-       "hv9": 33.9,
-       "avgvol": 1069162
+       "hv9": 34.2,
+       "avgvol": 1076974
       },
       {
        "symbol": "ELD.TO",
@@ -14160,8 +14076,8 @@
        "vs_high": 0.11,
        "name": "Eldorado Gold Corporation",
        "rank": 16,
-       "hv9": 41.6,
-       "avgvol": 601709
+       "hv9": 42.7,
+       "avgvol": 602709
       },
       {
        "symbol": "AAUC.TO",
@@ -14173,8 +14089,8 @@
        "vs_high": 17.49,
        "name": "Allied Gold Corporation",
        "rank": 17,
-       "hv9": 33.6,
-       "avgvol": 407228
+       "hv9": 34.8,
+       "avgvol": 409799
       },
       {
        "symbol": "CAR-UN.TO",
@@ -14187,7 +14103,7 @@
        "name": "Canadian Apartment Properties Real Estate Investment Trust",
        "rank": 18,
        "hv9": 19.4,
-       "avgvol": 614955
+       "avgvol": 616817
       },
       {
        "symbol": "ABX.TO",
@@ -14199,8 +14115,8 @@
        "vs_high": 1.82,
        "name": "Barrick Mining Corporation",
        "rank": 19,
-       "hv9": 38.4,
-       "avgvol": 4114395
+       "hv9": 38.5,
+       "avgvol": 4130648
       },
       {
        "symbol": "DOO.TO",
@@ -14213,7 +14129,7 @@
        "name": "BRP Inc.",
        "rank": 20,
        "hv9": 50.2,
-       "avgvol": 283516
+       "avgvol": 284281
       },
       {
        "symbol": "PBH.TO",
@@ -14225,8 +14141,8 @@
        "vs_high": 9.69,
        "name": "Premium Brands Holdings Corporation",
        "rank": 21,
-       "hv9": 7.5,
-       "avgvol": 147882
+       "hv9": 7.3,
+       "avgvol": 148183
       },
       {
        "symbol": "OGC.TO",
@@ -14238,8 +14154,8 @@
        "vs_high": 13.83,
        "name": "OceanaGold Corporation",
        "rank": 22,
-       "hv9": 25.3,
-       "avgvol": 1003065
+       "hv9": 26.0,
+       "avgvol": 1004437
       },
       {
        "symbol": "T.TO",
@@ -14251,8 +14167,8 @@
        "vs_high": 17.33,
        "name": "TELUS Corporation",
        "rank": 23,
-       "hv9": 31.8,
-       "avgvol": 6855976
+       "hv9": 31.7,
+       "avgvol": 6865486
       },
       {
        "symbol": "BCE.TO",
@@ -14264,8 +14180,8 @@
        "vs_high": 5.11,
        "name": "BCE Inc.",
        "rank": 24,
-       "hv9": 15.6,
-       "avgvol": 3677327
+       "hv9": 16.3,
+       "avgvol": 3702799
       },
       {
        "symbol": "ALS.TO",
@@ -14277,8 +14193,8 @@
        "vs_high": 1.96,
        "name": "Altius Minerals Corporation",
        "rank": 25,
-       "hv9": 28.9,
-       "avgvol": 167827
+       "hv9": 30.1,
+       "avgvol": 168007
       },
       {
        "symbol": "TVK.TO",
@@ -14290,8 +14206,8 @@
        "vs_high": 12.68,
        "name": "TerraVest Industries Inc.",
        "rank": 26,
-       "hv9": 50.8,
-       "avgvol": 55214
+       "hv9": 52.0,
+       "avgvol": 55707
       },
       {
        "symbol": "BBUC.TO",
@@ -14303,8 +14219,8 @@
        "vs_high": 0.78,
        "name": "Brookfield Business Corporation",
        "rank": 27,
-       "hv9": 22.0,
-       "avgvol": 72630
+       "hv9": 22.1,
+       "avgvol": 72740
       },
       {
        "symbol": "ENB.TO",
@@ -14316,8 +14232,8 @@
        "vs_high": 0.77,
        "name": "Enbridge Inc.",
        "rank": 28,
-       "hv9": 11.0,
-       "avgvol": 7811952
+       "hv9": 11.9,
+       "avgvol": 7826385
       },
       {
        "symbol": "RBA.TO",
@@ -14329,8 +14245,8 @@
        "vs_high": 4.47,
        "name": "RB Global, Inc.",
        "rank": 29,
-       "hv9": 15.1,
-       "avgvol": 281694
+       "hv9": 15.0,
+       "avgvol": 281964
       },
       {
        "symbol": "DIR-UN.TO",
@@ -14343,7 +14259,7 @@
        "name": "Dream Industrial Real Estate Investment Trust",
        "rank": 30,
        "hv9": 18.9,
-       "avgvol": 647284
+       "avgvol": 650398
       },
       {
        "symbol": "TFPM.TO",
@@ -14355,8 +14271,8 @@
        "vs_high": 10.99,
        "name": "Triple Flag Precious Metals Corp.",
        "rank": 31,
-       "hv9": 25.4,
-       "avgvol": 153025
+       "hv9": 25.3,
+       "avgvol": 153676
       },
       {
        "symbol": "RCH.TO",
@@ -14368,8 +14284,8 @@
        "vs_high": 0.73,
        "name": "Richelieu Hardware Ltd.",
        "rank": 32,
-       "hv9": 11.2,
-       "avgvol": 67660
+       "hv9": 9.8,
+       "avgvol": 68150
       },
       {
        "symbol": "LNR.TO",
@@ -14381,8 +14297,8 @@
        "vs_high": 2.18,
        "name": "Linamar Corporation",
        "rank": 33,
-       "hv9": 29.9,
-       "avgvol": 118295
+       "hv9": 29.7,
+       "avgvol": 119287
       },
       {
        "symbol": "PEY.TO",
@@ -14394,8 +14310,8 @@
        "vs_high": 1.36,
        "name": "Peyto Exploration & Development Corp.",
        "rank": 34,
-       "hv9": 13.8,
-       "avgvol": 724966
+       "hv9": 14.1,
+       "avgvol": 744723
       },
       {
        "symbol": "KNT.TO",
@@ -14407,8 +14323,8 @@
        "vs_high": 5.55,
        "name": "K92 Mining Inc.",
        "rank": 35,
-       "hv9": 37.9,
-       "avgvol": 662973
+       "hv9": 38.0,
+       "avgvol": 666924
       }
      ]
     },
@@ -14430,8 +14346,8 @@
        "vs_high": 7.14,
        "name": "McDonald's Corporation",
        "rank": 1,
-       "hv9": 23.6,
-       "avgvol": 4035003
+       "hv9": 23.7,
+       "avgvol": 4045713
       }
      ]
     },
@@ -14454,7 +14370,7 @@
        "name": "Alphabet Inc.",
        "rank": 1,
        "hv9": 45.9,
-       "avgvol": 21655133
+       "avgvol": 21740378
       },
       {
        "symbol": "GOOGL",
@@ -14466,8 +14382,8 @@
        "vs_high": 1.79,
        "name": "Alphabet Inc.",
        "rank": 2,
-       "hv9": 47.2,
-       "avgvol": 33248664
+       "hv9": 47.4,
+       "avgvol": 33358176
       },
       {
        "symbol": "AVGO",
@@ -14480,7 +14396,7 @@
        "name": "Broadcom Inc.",
        "rank": 3,
        "hv9": 63.5,
-       "avgvol": 23192326
+       "avgvol": 23276792
       },
       {
        "symbol": "TMUS",
@@ -14493,7 +14409,7 @@
        "name": "T-Mobile US, Inc.",
        "rank": 4,
        "hv9": 25.7,
-       "avgvol": 4157498
+       "avgvol": 4179181
       },
       {
        "symbol": "SCHW",
@@ -14505,8 +14421,8 @@
        "vs_high": 2.42,
        "name": "The Charles Schwab Corporation",
        "rank": 5,
-       "hv9": 20.8,
-       "avgvol": 8709499
+       "hv9": 17.8,
+       "avgvol": 8825650
       },
       {
        "symbol": "T",
@@ -14518,8 +14434,8 @@
        "vs_high": 7.83,
        "name": "AT&T Inc.",
        "rank": 6,
-       "hv9": 22.2,
-       "avgvol": 39774815
+       "hv9": 23.8,
+       "avgvol": 40114999
       },
       {
        "symbol": "CMCSA",
@@ -14531,8 +14447,8 @@
        "vs_high": 4.48,
        "name": "Comcast Corporation",
        "rank": 7,
-       "hv9": 45.1,
-       "avgvol": 27412510
+       "hv9": 43.8,
+       "avgvol": 27742678
       },
       {
        "symbol": "META",
@@ -14544,8 +14460,8 @@
        "vs_high": 2.46,
        "name": "Meta Platforms, Inc.",
        "rank": 8,
-       "hv9": 34.8,
-       "avgvol": 13344776
+       "hv9": 34.9,
+       "avgvol": 13476887
       },
       {
        "symbol": "MCD",
@@ -14557,8 +14473,8 @@
        "vs_high": 7.14,
        "name": "McDonald's Corporation",
        "rank": 9,
-       "hv9": 23.6,
-       "avgvol": 4035003
+       "hv9": 23.7,
+       "avgvol": 4045713
       }
      ]
     },
@@ -14581,7 +14497,7 @@
        "name": "Alnylam Pharmaceuticals, Inc.",
        "rank": 1,
        "hv9": 38.8,
-       "avgvol": 2376510
+       "avgvol": 2389842
       },
       {
        "symbol": "GOOG",
@@ -14594,7 +14510,7 @@
        "name": "Alphabet Inc.",
        "rank": 2,
        "hv9": 45.9,
-       "avgvol": 21655133
+       "avgvol": 21740378
       },
       {
        "symbol": "CSGP",
@@ -14606,8 +14522,8 @@
        "vs_high": 3.69,
        "name": "CoStar Group, Inc.",
        "rank": 3,
-       "hv9": 47.7,
-       "avgvol": 4885597
+       "hv9": 49.4,
+       "avgvol": 4900397
       },
       {
        "symbol": "GOOGL",
@@ -14619,8 +14535,8 @@
        "vs_high": 1.79,
        "name": "Alphabet Inc.",
        "rank": 4,
-       "hv9": 47.2,
-       "avgvol": 33248664
+       "hv9": 47.4,
+       "avgvol": 33358176
       },
       {
        "symbol": "CEG",
@@ -14632,8 +14548,8 @@
        "vs_high": 0.27,
        "name": "Constellation Energy Corporation",
        "rank": 5,
-       "hv9": 56.2,
-       "avgvol": 3040638
+       "hv9": 56.7,
+       "avgvol": 3054078
       },
       {
        "symbol": "AVGO",
@@ -14646,7 +14562,7 @@
        "name": "Broadcom Inc.",
        "rank": 6,
        "hv9": 63.5,
-       "avgvol": 23192326
+       "avgvol": 23276792
       },
       {
        "symbol": "APP",
@@ -14658,8 +14574,8 @@
        "vs_high": 74.16,
        "name": "AppLovin Corporation",
        "rank": 7,
-       "hv9": 54.9,
-       "avgvol": 4366708
+       "hv9": 56.8,
+       "avgvol": 4405924
       },
       {
        "symbol": "CHTR",
@@ -14671,8 +14587,8 @@
        "vs_high": 30.71,
        "name": "Charter Communications, Inc.",
        "rank": 8,
-       "hv9": 71.8,
-       "avgvol": 3498783
+       "hv9": 72.8,
+       "avgvol": 3539265
       },
       {
        "symbol": "TMUS",
@@ -14685,7 +14601,7 @@
        "name": "T-Mobile US, Inc.",
        "rank": 9,
        "hv9": 25.7,
-       "avgvol": 4157498
+       "avgvol": 4179181
       },
       {
        "symbol": "PDD",
@@ -14698,7 +14614,7 @@
        "name": "PDD Holdings Inc.",
        "rank": 10,
        "hv9": 28.1,
-       "avgvol": 7887538
+       "avgvol": 7924324
       },
       {
        "symbol": "ODFL",
@@ -14710,8 +14626,8 @@
        "vs_high": 4.24,
        "name": "Old Dominion Freight Line, Inc.",
        "rank": 11,
-       "hv9": 35.6,
-       "avgvol": 1646063
+       "hv9": 35.3,
+       "avgvol": 1653364
       },
       {
        "symbol": "CMCSA",
@@ -14723,8 +14639,8 @@
        "vs_high": 4.48,
        "name": "Comcast Corporation",
        "rank": 12,
-       "hv9": 45.1,
-       "avgvol": 27412510
+       "hv9": 43.8,
+       "avgvol": 27742678
       },
       {
        "symbol": "FER",
@@ -14736,8 +14652,8 @@
        "vs_high": 8.7,
        "name": "Ferrovial N.V.",
        "rank": 13,
-       "hv9": 20.5,
-       "avgvol": 2841593
+       "hv9": 20.9,
+       "avgvol": 2854132
       },
       {
        "symbol": "PCAR",
@@ -14749,8 +14665,8 @@
        "vs_high": 9.98,
        "name": "PACCAR Inc",
        "rank": 14,
-       "hv9": 35.4,
-       "avgvol": 3286166
+       "hv9": 35.7,
+       "avgvol": 3297901
       },
       {
        "symbol": "META",
@@ -14762,8 +14678,8 @@
        "vs_high": 2.46,
        "name": "Meta Platforms, Inc.",
        "rank": 15,
-       "hv9": 34.8,
-       "avgvol": 13344776
+       "hv9": 34.9,
+       "avgvol": 13476887
       }
      ]
     }
@@ -14851,16 +14767,16 @@
        "symbol": "XRE.TO",
        "name": "iShares S&P/TSX Capped REIT Index ETF",
        "category": "Real Estate",
-       "aum": 1047674200,
-       "price": 16.04,
-       "chg": -0.31,
-       "vs_avg": -0.94,
-       "z": -0.25,
+       "aum": 1050803840,
+       "price": 16.05,
+       "chg": -0.25,
+       "vs_avg": -0.88,
+       "z": -0.23,
        "high_ref": 15.88,
        "vs_high": 2.71,
        "rank": 1,
-       "hv9": 9.6,
-       "avgvol": 275895
+       "hv9": 9.5,
+       "avgvol": 276456
       }
      ]
     }
@@ -14962,20 +14878,36 @@
      "universe": 85,
      "rows": [
       {
-       "symbol": "XMMO",
+       "symbol": "DALI",
        "mkt": "us",
-       "name": "Invesco S&P MidCap Momentum ETF",
-       "category": "Mid-Cap Blend",
-       "aum": 6310373400,
-       "price": 135.9,
-       "chg": -1.35,
-       "vs_avg": -9.7,
-       "z": -1.3,
-       "high_ref": 137.71,
-       "vs_high": 0.74,
+       "name": "First Trust Dorsey Wright DALI 1 ETF",
+       "category": "Tactical Allocation",
+       "aum": 78688660,
+       "price": 26.65,
+       "chg": -1.44,
+       "vs_avg": -8.1,
+       "z": -1.78,
+       "high_ref": 27.03,
+       "vs_high": 0.26,
        "rank": 1,
-       "hv9": 25.1,
-       "avgvol": 314639
+       "hv9": 13.6,
+       "avgvol": 47517
+      },
+      {
+       "symbol": "PRN",
+       "mkt": "us",
+       "name": "Invesco Dorsey Wright Industrials Momentum ETF",
+       "category": "Industrials",
+       "aum": 303316860,
+       "price": 194.19,
+       "chg": -1.55,
+       "vs_avg": -6.98,
+       "z": -0.69,
+       "high_ref": 197.21,
+       "vs_high": 0.07,
+       "rank": 2,
+       "hv9": 14.7,
+       "avgvol": 11294
       },
       {
        "symbol": "TAIL",
@@ -14989,41 +14921,9 @@
        "z": -0.94,
        "high_ref": 10.17,
        "vs_high": 0.49,
-       "rank": 2,
-       "hv9": 20.5,
-       "avgvol": 968307
-      },
-      {
-       "symbol": "PRN",
-       "mkt": "us",
-       "name": "Invesco Dorsey Wright Industrials Momentum ETF",
-       "category": "Industrials",
-       "aum": 303316860,
-       "price": 197.24,
-       "chg": 0.12,
-       "vs_avg": -5.49,
-       "z": -0.54,
-       "high_ref": 196.9,
-       "vs_high": 0.24,
        "rank": 3,
-       "hv9": 14.2,
-       "avgvol": 11252
-      },
-      {
-       "symbol": "PUI",
-       "mkt": "us",
-       "name": "Invesco Dorsey Wright Utilities Momentum ETF",
-       "category": "Utilities",
-       "aum": 50237540,
-       "price": 44.26,
-       "chg": -0.45,
-       "vs_avg": -2.56,
-       "z": -0.6,
-       "high_ref": 44.38,
-       "vs_high": 0.18,
-       "rank": 4,
-       "hv9": 8.8,
-       "avgvol": 7370
+       "hv9": 20.5,
+       "avgvol": 974422
       },
       {
        "symbol": "DWAS",
@@ -15031,15 +14931,15 @@
        "name": "Invesco DWA SmallCap Momentum ETF",
        "category": "Small Blend",
        "aum": 381502100,
-       "price": 105.35,
-       "chg": 0.28,
-       "vs_avg": -2.05,
-       "z": -0.29,
-       "high_ref": 104.62,
-       "vs_high": 0.8,
-       "rank": 5,
-       "hv9": 19.5,
-       "avgvol": 5286
+       "price": 103.03,
+       "chg": -2.2,
+       "vs_avg": -4.22,
+       "z": -0.6,
+       "high_ref": 104.43,
+       "vs_high": 1.24,
+       "rank": 4,
+       "hv9": 19.0,
+       "avgvol": 5299
       }
      ]
     },
@@ -15047,27 +14947,10 @@
      "title": "Canadian CTA / trend / long-short ETFs (250 / 22)",
      "currency": "CAD",
      "universe": 85,
-     "rows": [
-      {
-       "symbol": "DANC.TO",
-       "mkt": "ca",
-       "name": "Desjardins Market Neutral ETF CA$ Unhedged",
-       "category": "Long/Short",
-       "aum": 183498450,
-       "price": 22.09,
-       "chg": 0.0,
-       "vs_avg": -0.55,
-       "z": -0.84,
-       "high_ref": 21.97,
-       "vs_high": 0.55,
-       "rank": 1,
-       "hv9": 4.4,
-       "avgvol": 27950
-      }
-     ]
+     "rows": []
     }
    ],
-   "count": 6,
+   "count": 4,
    "cols": [
     {
      "k": "rank",
@@ -15152,7 +15035,7 @@
      "Universe: the 141 US and Canadian funds on the Trending Hedge Fund Strategies tab (85 have a current Yahoo price, 251+ bars and 10-day average volume of at least 6,500). No AUM or bond filter, because the list is hardcoded."
     ]
    },
-   "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for distributions). Not imported to any watchlist."
+   "foot": "Yahoo Finance daily prices as of 2026-12-07 (unadjusted for distributions). Not imported to any watchlist."
   },
   {
    "name": "Donchian 100D (RBC)",
@@ -15161,23 +15044,23 @@
     {
      "title": "100-day breakout",
      "currency": "CAD",
-     "universe": 31,
+     "universe": 32,
      "rows": [
       {
        "symbol": "XUT.TO",
        "name": "iShares S&P/TSX Capped Utilities Index ETF",
        "category": "Utilities",
-       "aum": 752331970,
-       "price": 39.79,
-       "chg": -0.45,
-       "avgvol": 637558,
+       "aum": 753073860,
+       "price": 39.85,
+       "chg": -0.3,
+       "avgvol": 643996,
        "high_today": 40.11,
        "high_ref": 39.92,
        "vs_high": 0.48,
-       "close_vs_high": -0.33,
+       "close_vs_high": -0.18,
        "closed_above": false,
        "rank": 1,
-       "hv9": 13.9
+       "hv9": 14.0
       }
      ]
     }
@@ -15264,7 +15147,7 @@
     "title": "How funds are selected",
     "logic": [
      "A fund qualifies when the higher of (1) the latest close and (2) yesterday's High (T-1) is above the highest daily High of the 100 sessions ending the day before yesterday (T-2). A fund that pushed through the channel yesterday therefore stays on the list if today's close slips back, instead of being wiped out intraday. The Close vs high column measures that higher level against the channel high; Close is the latest close. Sorted by how far that level sits above the channel high.",
-     "Universe: the 38 RBC / iShares ETFs on the Trending RBC ETFs tab (31 have a current Yahoo price and enough bars). No AUM, volume or bond filter, because the list is hardcoded; edit CUSTOM in .tools/trending_etf_top.py to change it."
+     "Universe: the 38 RBC / iShares ETFs on the Trending RBC ETFs tab (32 have a current Yahoo price and enough bars). No AUM, volume or bond filter, because the list is hardcoded; edit CUSTOM in .tools/trending_etf_top.py to change it."
     ]
    },
    "foot": "Yahoo Finance daily prices as of 2026-12-08 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
@@ -15276,7 +15159,7 @@
     {
      "title": "US CTA / trend / long-short ETFs (100-day breakout)",
      "currency": "USD",
-     "universe": 134,
+     "universe": 128,
      "rows": [
       {
        "symbol": "BHDG",
@@ -15284,50 +15167,16 @@
        "name": "Nicholas Bitcoin Tail ETF",
        "category": "Digital Assets",
        "aum": 19315566,
-       "price": 35.71,
-       "chg": 8.15,
-       "avgvol": 17800,
-       "high_today": 33.45,
-       "high_ref": 29.33,
-       "vs_high": 21.75,
-       "close_vs_high": 21.75,
+       "price": 36.37,
+       "chg": 1.85,
+       "avgvol": 17927,
+       "high_today": 36.12,
+       "high_ref": 33.45,
+       "vs_high": 8.73,
+       "close_vs_high": 8.73,
        "closed_above": true,
        "rank": 1,
-       "hv9": 88.3
-      },
-      {
-       "symbol": "FMF",
-       "mkt": "us",
-       "name": "First Trust Managed Futures Strategy Fund",
-       "category": "Systematic Trend",
-       "aum": 313918100,
-       "price": 51.04,
-       "chg": 0.29,
-       "avgvol": 22321,
-       "high_today": 56.2,
-       "high_ref": 54.15,
-       "vs_high": 3.79,
-       "close_vs_high": -5.74,
-       "closed_above": false,
-       "rank": 2,
-       "hv9": 7.2
-      },
-      {
-       "symbol": "CBOX",
-       "mkt": "us",
-       "name": "Calamos Tax-Aware Collateral ET",
-       "category": "Ultrashort Bond",
-       "aum": 1720956900,
-       "price": 102.62,
-       "chg": -0.02,
-       "avgvol": 38055,
-       "high_today": 102.65,
-       "high_ref": 102.62,
-       "vs_high": 0.03,
-       "close_vs_high": 0.0,
-       "closed_above": false,
-       "rank": 3,
-       "hv9": 0.3
+       "hv9": 89.1
       },
       {
        "symbol": "BOXX",
@@ -15335,15 +15184,15 @@
        "name": "Alpha Architect 1-3 Month Box ETF",
        "category": "Ultrashort Bond",
        "aum": 15098052000,
-       "price": 119.32,
+       "price": 119.33,
        "chg": 0.01,
-       "avgvol": 3519626,
-       "high_today": 119.31,
+       "avgvol": 3532569,
+       "high_today": 119.34,
        "high_ref": 119.31,
-       "vs_high": 0.01,
-       "close_vs_high": 0.01,
+       "vs_high": 0.03,
+       "close_vs_high": 0.02,
        "closed_above": true,
-       "rank": 4,
+       "rank": 2,
        "hv9": 0.4
       }
      ]
@@ -15351,11 +15200,11 @@
     {
      "title": "Canadian CTA / trend / long-short ETFs (100-day breakout)",
      "currency": "CAD",
-     "universe": 134,
+     "universe": 128,
      "rows": []
     }
    ],
-   "count": 4,
+   "count": 2,
    "cols": [
     {
      "k": "rank",
@@ -15437,10 +15286,10 @@
     "title": "How funds are selected",
     "logic": [
      "A fund qualifies when the higher of (1) the latest close and (2) yesterday's High (T-1) is above the highest daily High of the 100 sessions ending the day before yesterday (T-2). A fund that pushed through the channel yesterday therefore stays on the list if today's close slips back, instead of being wiped out intraday. The Close vs high column measures that higher level against the channel high; Close is the latest close. Sorted by how far that level sits above the channel high.",
-     "Universe: the 141 US and Canadian funds on the Trending Hedge Fund Strategies tab (134 have a current Yahoo price and enough bars). No AUM, volume or bond filter, because the list is hardcoded; edit CTA in .tools/trending_etf_top.py to change it."
+     "Universe: the 141 US and Canadian funds on the Trending Hedge Fund Strategies tab (128 have a current Yahoo price and enough bars). No AUM, volume or bond filter, because the list is hardcoded; edit CTA in .tools/trending_etf_top.py to change it."
     ]
    },
-   "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
+   "foot": "Yahoo Finance daily prices as of 2026-12-07 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
   },
   {
    "name": "Fundamentals Breakout",
@@ -15458,14 +15307,14 @@
        "funds": "CI International Value (VXM)",
        "price": 35.86,
        "chg": 3.82,
-       "avgvol": 99372,
+       "avgvol": 99822,
        "high_ref": 34.32,
        "vs_high": 4.49,
        "also": "50D, 85D, 100D, 150D",
        "show": "LKFT",
        "adr": "ADR of LKFT.AS (local line)",
        "rank": 1,
-       "hv9": 24.0
+       "hv9": 24.3
       },
       {
        "symbol": "CACI",
@@ -15474,13 +15323,13 @@
        "funds": "Mawer U.S. Equity Fund; Mawer U.S. Mid Cap Equity Fund",
        "price": 713.57,
        "chg": 1.17,
-       "avgvol": 194128,
+       "avgvol": 195574,
        "high_ref": 694.01,
        "vs_high": 2.82,
        "also": "50D, 85D, 100D, 150D",
        "show": "CACI",
        "rank": 2,
-       "hv9": 38.5
+       "hv9": 37.7
       },
       {
        "symbol": "SN",
@@ -15489,13 +15338,13 @@
        "funds": "Mawer U.S. Mid Cap Equity Fund",
        "price": 262.71,
        "chg": 1.83,
-       "avgvol": 3291930,
+       "avgvol": 3306141,
        "high_ref": 256.33,
        "vs_high": 2.49,
        "also": "50D, 85D, 100D, 150D",
        "show": "SN",
        "rank": 3,
-       "hv9": 36.6
+       "hv9": 36.7
       },
       {
        "symbol": "QBE.AX",
@@ -15520,13 +15369,13 @@
        "funds": "Mawer Canadian Equity Fund",
        "price": 119.03,
        "chg": -1.35,
-       "avgvol": 143246,
+       "avgvol": 143592,
        "high_ref": 120.82,
        "vs_high": 1.99,
        "also": "50D, 85D, 100D, 150D",
        "show": "ONEX.TO",
        "rank": 5,
-       "hv9": 20.0
+       "hv9": 21.7
       },
       {
        "symbol": "GIB-A.TO",
@@ -15535,13 +15384,13 @@
        "funds": "CI Canada Value (FXM)",
        "price": 121.86,
        "chg": 1.18,
-       "avgvol": 583535,
+       "avgvol": 584836,
        "high_ref": 119.53,
        "vs_high": 1.95,
        "also": "50D, 85D, 100D, 150D",
        "show": "GIB-A.TO",
        "rank": 6,
-       "hv9": 14.2
+       "hv9": 13.6
       },
       {
        "symbol": "CMPGF",
@@ -15566,14 +15415,14 @@
        "funds": "CI International Value (VXM)",
        "price": 17.14,
        "chg": -2.45,
-       "avgvol": 3472050,
+       "avgvol": 3492483,
        "high_ref": 17.55,
        "vs_high": 1.71,
        "also": "50D, 85D, 100D, 150D",
        "show": "PGE.WA",
        "adr": "PPOEF (OTC ordinary)",
        "rank": 8,
-       "hv9": 42.3
+       "hv9": 41.3
       },
       {
        "symbol": "SOP.PA",
@@ -15582,14 +15431,14 @@
        "funds": "CI International Value (VXM)",
        "price": 205.2,
        "chg": 3.64,
-       "avgvol": 34383,
+       "avgvol": 34422,
        "high_ref": 202.2,
        "vs_high": 1.48,
        "also": "50D, 85D, 100D, 150D",
        "show": "SOP.PA",
        "adr": "none found",
        "rank": 9,
-       "hv9": 26.5
+       "hv9": 26.2
       },
       {
        "symbol": "ITT",
@@ -15598,13 +15447,13 @@
        "funds": "Mawer U.S. Mid Cap Equity Fund",
        "price": 231.1,
        "chg": -0.79,
-       "avgvol": 889173,
+       "avgvol": 894247,
        "high_ref": 230.32,
        "vs_high": 1.47,
        "also": "50D, 85D, 100D, 150D",
        "show": "ITT",
        "rank": 10,
-       "hv9": 20.3
+       "hv9": 19.9
       },
       {
        "symbol": "ACO-X.TO",
@@ -15613,13 +15462,13 @@
        "funds": "CI Canada Value (FXM)",
        "price": 92.52,
        "chg": 1.56,
-       "avgvol": 254929,
+       "avgvol": 256205,
        "high_ref": 91.56,
        "vs_high": 1.05,
        "also": "50D, 85D, 100D, 150D",
        "show": "ACO-X.TO",
        "rank": 11,
-       "hv9": 15.2
+       "hv9": 15.6
       },
       {
        "symbol": "GNRC",
@@ -15628,13 +15477,13 @@
        "funds": "Mawer U.S. Mid Cap Equity Fund; BMO U.S. Small Cap Fund",
        "price": 227.56,
        "chg": -3.07,
-       "avgvol": 907728,
+       "avgvol": 911563,
        "high_ref": 236.53,
        "vs_high": 0.62,
        "also": "50D, 85D, 100D",
        "show": "GNRC",
        "rank": 12,
-       "hv9": 63.3
+       "hv9": 63.9
       },
       {
        "symbol": "ACAD.ST",
@@ -15643,14 +15492,14 @@
        "funds": "CI International Value (VXM)",
        "price": 139.4,
        "chg": 3.41,
-       "avgvol": 423265,
+       "avgvol": 423688,
        "high_ref": 138.6,
        "vs_high": 0.58,
        "also": "50D, 85D, 100D, 150D",
        "show": "ACAD.ST",
        "adr": "none found",
        "rank": 13,
-       "hv9": 23.9
+       "hv9": 24.0
       },
       {
        "symbol": "WAT",
@@ -15659,13 +15508,13 @@
        "funds": "Mawer Global Equity Fund; Mawer U.S. Equity Fund; Mawer U.S. Mid Cap Equity Fund",
        "price": 486.44,
        "chg": 0.47,
-       "avgvol": 932747,
+       "avgvol": 938277,
        "high_ref": 485.52,
        "vs_high": 0.19,
        "also": "50D, 85D, 100D, 150D",
        "show": "WAT",
        "rank": 14,
-       "hv9": 22.1
+       "hv9": 21.1
       },
       {
        "symbol": "FCN",
@@ -15674,13 +15523,13 @@
        "funds": "Mawer U.S. Equity Fund",
        "price": 213.91,
        "chg": 1.79,
-       "avgvol": 301202,
+       "avgvol": 303068,
        "high_ref": 213.73,
        "vs_high": 0.08,
        "also": "50D, 85D, 100D, 150D",
        "show": "FCN",
        "rank": 15,
-       "hv9": 23.9
+       "hv9": 23.8
       }
      ]
     }
@@ -15791,38 +15640,38 @@
        "symbol": "XLE",
        "sector": "Energy",
        "name": "Select Sector SPDR Energy ETF",
-       "price": 62.51,
-       "chg": 0.03,
+       "price": 62.44,
+       "chg": -0.07,
        "mom": 32.22,
        "p_252": 44.65,
        "p_21": 61.62,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 1,
-       "hv9": 14.3,
-       "avgvol": 22641239
+       "hv9": 14.4,
+       "avgvol": 22773829
       },
       {
        "symbol": "XLV",
        "sector": "Health Care",
        "name": "Select Sector SPDR Health Care ETF",
-       "price": 185.18,
-       "chg": -0.08,
+       "price": 185.81,
+       "chg": 0.25,
        "mom": 20.37,
        "p_252": 150.74,
        "p_21": 184.8,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 2,
-       "hv9": 16.1,
-       "avgvol": 10788924
+       "hv9": 16.2,
+       "avgvol": 10865685
       },
       {
        "symbol": "XLB",
        "sector": "Materials",
        "name": "Select Sector SPDR Materials ETF",
-       "price": 51.24,
-       "chg": -0.94,
+       "price": 51.21,
+       "chg": -0.99,
        "mom": 18.2,
        "p_252": 43.31,
        "p_21": 51.95,
@@ -15830,29 +15679,29 @@
        "to": "2026-11-06",
        "rank": 3,
        "hv9": 20.5,
-       "avgvol": 10309780
+       "avgvol": 10417146
       },
       {
        "symbol": "XLP",
        "sector": "Consumer Staples",
        "name": "Select Sector SPDR Consumer Staples ETF",
-       "price": 92.09,
-       "chg": -0.39,
+       "price": 92.26,
+       "chg": -0.2,
        "mom": 16.52,
        "p_252": 76.36,
        "p_21": 90.08,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 4,
-       "hv9": 14.0,
-       "avgvol": 16153257
+       "hv9": 13.9,
+       "avgvol": 16229690
       },
       {
        "symbol": "XLK",
        "sector": "Technology",
        "name": "Select Sector SPDR Technology ETF",
-       "price": 158.85,
-       "chg": 1.03,
+       "price": 158.62,
+       "chg": 0.88,
        "mom": 12.18,
        "p_252": 145.85,
        "p_21": 164.74,
@@ -15860,29 +15709,29 @@
        "to": "2026-11-06",
        "rank": 5,
        "hv9": 35.1,
-       "avgvol": 12448954
+       "avgvol": 12503414
       },
       {
        "symbol": "XLRE",
        "sector": "Real Estate",
        "name": "Select Sector SPDR Real Estate ETF",
-       "price": 44.01,
-       "chg": -0.42,
+       "price": 44.12,
+       "chg": -0.16,
        "mom": 10.55,
        "p_252": 39.59,
        "p_21": 44.0,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 6,
-       "hv9": 11.2,
-       "avgvol": 6601528
+       "hv9": 11.0,
+       "avgvol": 6654385
       },
       {
        "symbol": "XLF",
        "sector": "Financials",
        "name": "Select Sector SPDR Financials ETF",
-       "price": 56.29,
-       "chg": 0.08,
+       "price": 56.19,
+       "chg": -0.1,
        "mom": 7.85,
        "p_252": 52.85,
        "p_21": 57.16,
@@ -15890,29 +15739,29 @@
        "to": "2026-11-06",
        "rank": 7,
        "hv9": 11.0,
-       "avgvol": 29803335
+       "avgvol": 30061089
       },
       {
        "symbol": "XLI",
        "sector": "Industrials",
        "name": "Select Sector SPDR Industrials ETF",
-       "price": 165.44,
-       "chg": -0.88,
+       "price": 165.5,
+       "chg": -0.84,
        "mom": 6.24,
        "p_252": 152.83,
        "p_21": 162.67,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 8,
-       "hv9": 21.2,
-       "avgvol": 7764667
+       "hv9": 21.1,
+       "avgvol": 7836597
       },
       {
        "symbol": "XLU",
        "sector": "Utilities",
        "name": "Select Sector SPDR Utilities ETF",
-       "price": 43.8,
-       "chg": -0.82,
+       "price": 43.83,
+       "chg": -0.76,
        "mom": 2.42,
        "p_252": 42.1,
        "p_21": 43.13,
@@ -15920,37 +15769,37 @@
        "to": "2026-11-06",
        "rank": 9,
        "hv9": 11.5,
-       "avgvol": 17802174
+       "avgvol": 17910162
       },
       {
        "symbol": "XLY",
        "sector": "Consumer Discretionary",
        "name": "Select Sector SPDR Consumer Discretionary ETF",
-       "price": 116.62,
-       "chg": -0.6,
+       "price": 116.93,
+       "chg": -0.34,
        "mom": -0.99,
        "p_252": 118.75,
        "p_21": 117.58,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 10,
-       "hv9": 18.8,
-       "avgvol": 7026344
+       "hv9": 18.6,
+       "avgvol": 7073211
       },
       {
        "symbol": "XLC",
        "sector": "Communication Services",
        "name": "Select Sector SPDR Communication Services ETF",
-       "price": 111.08,
-       "chg": 1.06,
+       "price": 111.12,
+       "chg": 1.1,
        "mom": -9.9,
        "p_252": 115.7,
        "p_21": 104.79,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 11,
-       "hv9": 20.1,
-       "avgvol": 5151650
+       "hv9": 20.2,
+       "avgvol": 5200757
       }
      ]
     },
@@ -15963,76 +15812,76 @@
        "symbol": "RSPG",
        "sector": "Energy",
        "name": "Invesco S&P 500 Equal Weight Energy ETF",
-       "price": 107.94,
-       "chg": 0.08,
+       "price": 107.76,
+       "chg": -0.08,
        "mom": 25.26,
        "p_252": 82.15,
        "p_21": 105.75,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 1,
-       "hv9": 18.3,
-       "avgvol": 47882
+       "hv9": 18.5,
+       "avgvol": 47928
       },
       {
        "symbol": "RSPH",
        "sector": "Health Care",
        "name": "Invesco S&P 500 Equal Weight Health Care ETF",
-       "price": 40.49,
-       "chg": -0.52,
+       "price": 40.69,
+       "chg": -0.02,
        "mom": 25.14,
        "p_252": 31.59,
        "p_21": 40.62,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 2,
-       "hv9": 14.5,
-       "avgvol": 273106
+       "hv9": 14.2,
+       "avgvol": 276206
       },
       {
        "symbol": "RSPT",
        "sector": "Technology",
        "name": "Invesco S&P 500 Equal Weight Technology ETF",
-       "price": 58.95,
-       "chg": 1.5,
+       "price": 58.69,
+       "chg": 1.05,
        "mom": 21.41,
        "p_252": 46.38,
        "p_21": 57.45,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 3,
-       "hv9": 33.8,
-       "avgvol": 899557
+       "hv9": 33.5,
+       "avgvol": 903118
       },
       {
        "symbol": "RSPM",
        "sector": "Materials",
        "name": "Invesco S&P 500 Equal Weight Materials ETF",
-       "price": 39.25,
-       "chg": -0.2,
+       "price": 38.87,
+       "chg": -1.17,
        "mom": 20.05,
        "p_252": 32.49,
        "p_21": 39.71,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 4,
-       "hv9": 18.5,
-       "avgvol": 13624
+       "hv9": 18.4,
+       "avgvol": 13690
       },
       {
        "symbol": "RSPS",
        "sector": "Consumer Staples",
        "name": "Invesco S&P 500 Equal Weight Consumer Staples ETF",
-       "price": 32.54,
-       "chg": -0.58,
+       "price": 32.63,
+       "chg": -0.3,
        "mom": 10.59,
        "p_252": 28.7,
        "p_21": 31.91,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 5,
-       "hv9": 15.3,
-       "avgvol": 747818
+       "hv9": 15.1,
+       "avgvol": 750252
       },
       {
        "symbol": "RSPF",
@@ -16047,67 +15896,67 @@
        "to": "2026-11-06",
        "rank": 6,
        "hv9": 12.7,
-       "avgvol": 20749
+       "avgvol": 20762
       },
       {
        "symbol": "RSPR",
        "sector": "Real Estate",
        "name": "Invesco S&P 500 Equal Weight Real Estate ETF",
        "price": 35.71,
-       "chg": 0.01,
-       "mom": 9.58,
+       "chg": 0.0,
+       "mom": 9.59,
        "p_252": 32.47,
        "p_21": 35.74,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 7,
        "hv9": 13.9,
-       "avgvol": 19419
+       "avgvol": 19510
       },
       {
        "symbol": "RSPN",
        "sector": "Industrials",
        "name": "Invesco S&P 500 Equal Weight Industrials ETF",
-       "price": 60.93,
-       "chg": -0.75,
+       "price": 61.05,
+       "chg": -0.55,
        "mom": 6.13,
        "p_252": 56.04,
        "p_21": 59.58,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 8,
-       "hv9": 17.0,
-       "avgvol": 306190
+       "hv9": 16.6,
+       "avgvol": 306716
       },
       {
        "symbol": "RSPU",
        "sector": "Utilities",
        "name": "Invesco S&P 500 Equal Weight Utilities ETF",
-       "price": 77.96,
-       "chg": -0.79,
+       "price": 78.01,
+       "chg": -0.73,
        "mom": 4.38,
        "p_252": 73.35,
        "p_21": 76.63,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 9,
-       "hv9": 10.0,
-       "avgvol": 56129
+       "hv9": 9.8,
+       "avgvol": 56171
       },
       {
        "symbol": "RSPD",
        "sector": "Consumer Discretionary",
        "name": "Invesco S&P 500 Equal Weight Consumer Discretionary ETF",
-       "price": 55.97,
-       "chg": -0.57,
+       "price": 56.2,
+       "chg": -0.16,
        "mom": 1.76,
        "p_252": 56.32,
        "p_21": 57.32,
        "from": "2025-12-05",
        "to": "2026-11-06",
        "rank": 10,
-       "hv9": 11.7,
-       "avgvol": 88701
+       "hv9": 11.4,
+       "avgvol": 88986
       },
       {
        "symbol": "RSPC",
@@ -16122,7 +15971,7 @@
        "to": "2026-11-06",
        "rank": 11,
        "hv9": 14.7,
-       "avgvol": 9104
+       "avgvol": 9113
       }
      ]
     },
@@ -16195,16 +16044,16 @@
        "symbol": "ZXLK.TO",
        "sector": "Technology",
        "name": "BMO SPDR Technology Select Sector Index ETF",
-       "price": 41.19,
-       "chg": 1.33,
+       "price": 41.11,
+       "chg": 1.13,
        "mom": 17.87,
        "p_252": 36.7,
        "p_21": 43.88,
        "from": "2025-12-05",
        "to": "2026-11-09",
        "rank": 5,
-       "hv9": 35.1,
-       "avgvol": 20792
+       "hv9": 34.9,
+       "avgvol": 20802
       },
       {
        "symbol": "ZXLF.TO",
@@ -16233,8 +16082,8 @@
        "from": "2025-12-05",
        "to": "2026-11-09",
        "rank": 7,
-       "hv9": 8.8,
-       "avgvol": 1280
+       "hv9": 8.4,
+       "avgvol": 1670
       },
       {
        "symbol": "ZXLI.TO",
@@ -16263,8 +16112,8 @@
        "from": "2025-12-05",
        "to": "2026-11-09",
        "rank": 9,
-       "hv9": 15.6,
-       "avgvol": 2870
+       "hv9": 15.8,
+       "avgvol": 3060
       },
       {
        "symbol": "ZXLY.TO",
@@ -16559,7 +16408,7 @@
        "funds": "BMO U.S. Small Cap Fund",
        "price": 424.31,
        "chg": -10.2,
-       "avgvol": 1800570,
+       "avgvol": 1809728,
        "avg": 516.0963,
        "vs_avg": -17.78,
        "z": -0.66,
@@ -16567,7 +16416,7 @@
        "vs_high": 3.76,
        "show": "SITM",
        "rank": 1,
-       "hv9": 101.3
+       "hv9": 101.4
       },
       {
        "symbol": "XP",
@@ -16576,7 +16425,7 @@
        "funds": "BMO U.S. Small Cap Fund",
        "price": 15.77,
        "chg": -2.05,
-       "avgvol": 9541359,
+       "avgvol": 9574516,
        "avg": 18.5757,
        "vs_avg": -15.1,
        "z": -0.78,
@@ -16584,7 +16433,7 @@
        "vs_high": 11.54,
        "show": "XP",
        "rank": 2,
-       "hv9": 101.8
+       "hv9": 102.5
       },
       {
        "symbol": "GOOG",
@@ -16593,7 +16442,7 @@
        "funds": "Mawer Global Equity Fund; Mawer U.S. Equity Fund",
        "price": 281.75,
        "chg": -2.08,
-       "avgvol": 21655133,
+       "avgvol": 21740378,
        "avg": 331.0145,
        "vs_avg": -14.88,
        "z": -1.66,
@@ -16610,7 +16459,7 @@
        "funds": "Mawer New Canada Fund",
        "price": 104.78,
        "chg": -2.19,
-       "avgvol": 115856,
+       "avgvol": 116083,
        "avg": 121.8878,
        "vs_avg": -14.04,
        "z": -1.0,
@@ -16627,7 +16476,7 @@
        "funds": "TD Canadian Small-Cap Equity",
        "price": 148.89,
        "chg": -2.69,
-       "avgvol": 42864,
+       "avgvol": 42897,
        "avg": 169.4876,
        "vs_avg": -12.15,
        "z": -0.92,
@@ -16635,7 +16484,7 @@
        "vs_high": 4.15,
        "show": "SII.TO",
        "rank": 5,
-       "hv9": 28.8
+       "hv9": 28.7
       },
       {
        "symbol": "ITOCF",
@@ -16662,7 +16511,7 @@
        "funds": "Mawer Global Small Cap Fund; Mawer U.S. Mid Cap Equity Fund",
        "price": 432.22,
        "chg": -2.29,
-       "avgvol": 209125,
+       "avgvol": 211998,
        "avg": 465.8717,
        "vs_avg": -7.22,
        "z": -0.71,
@@ -16670,7 +16519,7 @@
        "vs_high": 2.48,
        "show": "VMI",
        "rank": 7,
-       "hv9": 34.5
+       "hv9": 34.7
       },
       {
        "symbol": "ADRNY",
@@ -16679,7 +16528,7 @@
        "funds": "Mawer International Equity Fund",
        "price": 38.66,
        "chg": 1.5,
-       "avgvol": 78459,
+       "avgvol": 78480,
        "avg": 41.0955,
        "vs_avg": -5.93,
        "z": -0.58,
@@ -16687,7 +16536,7 @@
        "vs_high": 7.24,
        "show": "ADRNY",
        "rank": 8,
-       "hv9": 19.3
+       "hv9": 19.2
       },
       {
        "symbol": "TVK.TO",
@@ -16696,7 +16545,7 @@
        "funds": "Mawer New Canada Fund; Pender Small Cap Opportunities Fund",
        "price": 124.57,
        "chg": -0.09,
-       "avgvol": 55214,
+       "avgvol": 55707,
        "avg": 129.919,
        "vs_avg": -4.12,
        "z": -0.3,
@@ -16704,7 +16553,7 @@
        "vs_high": 12.68,
        "show": "TVK.TO",
        "rank": 9,
-       "hv9": 50.8
+       "hv9": 52.0
       },
       {
        "symbol": "MLM",
@@ -16713,7 +16562,7 @@
        "funds": "Mawer U.S. Equity Fund",
        "price": 555.99,
        "chg": -0.92,
-       "avgvol": 742687,
+       "avgvol": 744787,
        "avg": 577.3154,
        "vs_avg": -3.69,
        "z": -0.37,
@@ -16721,7 +16570,7 @@
        "vs_high": 0.63,
        "show": "MLM",
        "rank": 10,
-       "hv9": 31.2
+       "hv9": 30.4
       },
       {
        "symbol": "AEM",
@@ -16730,7 +16579,7 @@
        "funds": "Mawer Canadian Equity Fund",
        "price": 182.71,
        "chg": 2.19,
-       "avgvol": 2245699,
+       "avgvol": 2267027,
        "avg": 186.5521,
        "vs_avg": -2.06,
        "z": -0.16,
@@ -16738,7 +16587,7 @@
        "vs_high": 6.33,
        "show": "AEM",
        "rank": 11,
-       "hv9": 45.0
+       "hv9": 44.9
       },
       {
        "symbol": "META",
@@ -16747,7 +16596,7 @@
        "funds": "Mawer Global Equity Fund",
        "price": 625.7,
        "chg": -0.29,
-       "avgvol": 13344776,
+       "avgvol": 13476887,
        "avg": 633.171,
        "vs_avg": -1.18,
        "z": -0.15,
@@ -16755,7 +16604,7 @@
        "vs_high": 2.46,
        "show": "META",
        "rank": 12,
-       "hv9": 34.8
+       "hv9": 34.9
       },
       {
        "symbol": "ORKLY",
@@ -16884,10 +16733,10 @@
      "note": "39 ranked, 4 with no tradable ETF",
      "rows": [
       {
-       "price": 145.63,
-       "chg": 1.03,
+       "price": 145.48,
+       "chg": 0.92,
        "mom": 39.58,
-       "avgvol": 13396129,
+       "avgvol": 13429219,
        "symbol": "EWY",
        "country": "South Korea",
        "name": "iShares MSCI South Korea ETF",
@@ -16900,10 +16749,10 @@
        "hv9": 59.8
       },
       {
-       "price": 85.52,
-       "chg": 0.77,
+       "price": 85.5,
+       "chg": 0.74,
        "mom": 35.65,
-       "avgvol": 10514313,
+       "avgvol": 10547786,
        "symbol": "EWT",
        "country": "Taiwan",
        "name": "iShares MSCI Taiwan ETF",
@@ -16916,10 +16765,10 @@
        "hv9": 61.1
       },
       {
-       "price": 41.12,
-       "chg": -2.29,
+       "price": 41.09,
+       "chg": -2.38,
        "mom": 28.71,
-       "avgvol": 421052,
+       "avgvol": 422546,
        "symbol": "EPOL",
        "country": "Poland",
        "name": "iShares MSCI Poland ETF",
@@ -16929,13 +16778,13 @@
        "lead": "Lead",
        "hl": 1,
        "badge": "Top 3",
-       "hv9": 24.5
+       "hv9": 24.7
       },
       {
-       "price": 35.17,
-       "chg": 0.11,
+       "price": 35.19,
+       "chg": 0.17,
        "mom": 28.63,
-       "avgvol": 52184,
+       "avgvol": 52426,
        "symbol": "ENOR",
        "country": "Norway",
        "name": "iShares MSCI Norway ETF",
@@ -16943,13 +16792,13 @@
        "ord": 4.0,
        "rank": "4",
        "lead": "Lead",
-       "hv9": 12.4
+       "hv9": 12.3
       },
       {
-       "price": 35.7,
-       "chg": 0.48,
+       "price": 35.52,
+       "chg": -0.03,
        "mom": 27.85,
-       "avgvol": 13586,
+       "avgvol": 13626,
        "symbol": "NORW",
        "country": "Norway",
        "name": "Global X MSCI Norway ETF",
@@ -16957,13 +16806,13 @@
        "ord": 4.1,
        "rank": null,
        "lead": "",
-       "hv9": 14.4
+       "hv9": 14.6
       },
       {
-       "price": 76.89,
-       "chg": 0.23,
+       "price": 76.45,
+       "chg": -0.34,
        "mom": 20.25,
-       "avgvol": 67857,
+       "avgvol": 68018,
        "symbol": "EPU",
        "country": "Peru",
        "name": "iShares MSCI Peru ETF",
@@ -16971,13 +16820,13 @@
        "ord": 5.0,
        "rank": "5",
        "lead": "Lead",
-       "hv9": 25.0
+       "hv9": 24.9
       },
       {
        "price": 38.1,
-       "chg": -0.22,
+       "chg": -0.21,
        "mom": 18.57,
-       "avgvol": 66811,
+       "avgvol": 67083,
        "symbol": "EWO",
        "country": "Austria",
        "name": "iShares MSCI Austria ETF",
@@ -16991,7 +16840,7 @@
        "price": 80.08,
        "chg": 0.0,
        "mom": 14.86,
-       "avgvol": 9136,
+       "avgvol": 9137,
        "symbol": "EIRL",
        "country": "Ireland",
        "name": "iShares MSCI Ireland ETF",
@@ -17002,10 +16851,10 @@
        "hv9": 13.1
       },
       {
-       "price": 72.16,
-       "chg": 0.12,
+       "price": 72.3,
+       "chg": 0.32,
        "mom": 14.46,
-       "avgvol": 1055418,
+       "avgvol": 1074161,
        "symbol": "EWW",
        "country": "Mexico",
        "name": "iShares MSCI Mexico ETF",
@@ -17013,13 +16862,13 @@
        "ord": 8.0,
        "rank": "8",
        "lead": "Lead",
-       "hv9": 17.6
+       "hv9": 17.7
       },
       {
-       "price": 66.36,
-       "chg": 0.95,
+       "price": 66.32,
+       "chg": 0.9,
        "mom": 13.38,
-       "avgvol": 66331,
+       "avgvol": 66379,
        "symbol": "THD",
        "country": "Thailand",
        "name": "iShares MSCI Thailand ETF",
@@ -17027,13 +16876,13 @@
        "ord": 9.0,
        "rank": "9",
        "lead": "Lead",
-       "hv9": 21.0
+       "hv9": 20.9
       },
       {
-       "price": 28.4,
-       "chg": -0.87,
+       "price": 28.35,
+       "chg": -1.05,
        "mom": 13.3,
-       "avgvol": 2024233,
+       "avgvol": 2035503,
        "symbol": "EWA",
        "country": "Australia",
        "name": "iShares MSCI Australia ETF",
@@ -17041,13 +16890,13 @@
        "ord": 10.0,
        "rank": "10",
        "lead": "Lead",
-       "hv9": 14.8
+       "hv9": 15.3
       },
       {
-       "price": 58.54,
-       "chg": 0.15,
+       "price": 58.47,
+       "chg": 0.03,
        "mom": 13.12,
-       "avgvol": 3077137,
+       "avgvol": 3086390,
        "symbol": "EWC",
        "country": "Canada",
        "name": "iShares MSCI Canada ETF",
@@ -17055,13 +16904,13 @@
        "ord": 11.0,
        "rank": "11",
        "lead": "Lead",
-       "hv9": 12.0
+       "hv9": 12.1
       },
       {
-       "price": 57.34,
-       "chg": -0.47,
+       "price": 57.18,
+       "chg": -0.75,
        "mom": 13.09,
-       "avgvol": 238563,
+       "avgvol": 239677,
        "symbol": "EWP",
        "country": "Spain",
        "name": "iShares MSCI Spain ETF",
@@ -17069,13 +16918,13 @@
        "ord": 12.0,
        "rank": "12",
        "lead": "Lead",
-       "hv9": 17.3
+       "hv9": 17.6
       },
       {
-       "price": 61.43,
-       "chg": -0.05,
+       "price": 61.47,
+       "chg": 0.02,
        "mom": 12.65,
-       "avgvol": 84439,
+       "avgvol": 85023,
        "symbol": "EWN",
        "country": "Netherlands",
        "name": "iShares MSCI Netherlands ETF",
@@ -17086,10 +16935,10 @@
        "hv9": 13.1
       },
       {
-       "price": 63.34,
-       "chg": -0.71,
+       "price": 63.37,
+       "chg": -0.67,
        "mom": 12.51,
-       "avgvol": 528628,
+       "avgvol": 529916,
        "symbol": "EWL",
        "country": "Switzerland",
        "name": "iShares MSCI Switzerland ETF",
@@ -17097,13 +16946,13 @@
        "ord": 14.0,
        "rank": "14",
        "lead": "Lead",
-       "hv9": 11.7
+       "hv9": 11.6
       },
       {
        "price": 47.54,
        "chg": -0.43,
        "mom": 12.19,
-       "avgvol": 713210,
+       "avgvol": 718594,
        "symbol": "EWU",
        "country": "United Kingdom",
        "name": "iShares MSCI United Kingdom ETF",
@@ -17114,10 +16963,10 @@
        "hv9": 11.9
       },
       {
-       "price": 27.71,
-       "chg": -0.54,
+       "price": 27.86,
+       "chg": 0.0,
        "mom": 11.53,
-       "avgvol": 50952,
+       "avgvol": 50960,
        "symbol": "EWK",
        "country": "Belgium",
        "name": "iShares MSCI Belgium ETF",
@@ -17125,13 +16974,13 @@
        "ord": 16.0,
        "rank": "16",
        "lead": "Lead",
-       "hv9": 18.9
+       "hv9": 18.1
       },
       {
        "price": 27.92,
-       "chg": -0.2,
+       "chg": -0.16,
        "mom": 11.0,
-       "avgvol": 1704009,
+       "avgvol": 1713150,
        "symbol": "EWS",
        "country": "Singapore",
        "name": "iShares MSCI Singapore ETF",
@@ -17142,10 +16991,10 @@
        "hv9": 12.2
       },
       {
-       "price": 51.73,
-       "chg": -0.14,
+       "price": 51.63,
+       "chg": -0.33,
        "mom": 10.4,
-       "avgvol": 215000,
+       "avgvol": 216166,
        "symbol": "EWD",
        "country": "Sweden",
        "name": "iShares MSCI Sweden ETF",
@@ -17153,13 +17002,13 @@
        "ord": 18.0,
        "rank": "18",
        "lead": "Lead",
-       "hv9": 10.4
+       "hv9": 10.8
       },
       {
        "price": 22.59,
        "chg": 0.16,
        "mom": 10.36,
-       "avgvol": 3494522,
+       "avgvol": 3508798,
        "symbol": "EWH",
        "country": "Hong Kong",
        "name": "iShares MSCI Hong Kong ETF",
@@ -17170,10 +17019,10 @@
        "hv9": 10.7
       },
       {
-       "price": 114.19,
-       "chg": -0.03,
+       "price": 114.22,
+       "chg": 0.0,
        "mom": 9.95,
-       "avgvol": 96884,
+       "avgvol": 97682,
        "symbol": "EUSA",
        "country": "United States",
        "name": "iShares MSCI USA Equal Weighted ETF",
@@ -17184,10 +17033,10 @@
        "hv9": 12.0
       },
       {
-       "price": 55.89,
-       "chg": -0.11,
+       "price": 55.83,
+       "chg": -0.21,
        "mom": 9.74,
-       "avgvol": 258524,
+       "avgvol": 259473,
        "symbol": "EWI",
        "country": "Italy",
        "name": "iShares MSCI Italy ETF",
@@ -17198,10 +17047,10 @@
        "hv9": 17.4
       },
       {
-       "price": 89.38,
-       "chg": -0.15,
+       "price": 89.27,
+       "chg": -0.27,
        "mom": 9.52,
-       "avgvol": 4143157,
+       "avgvol": 4155116,
        "symbol": "EWJ",
        "country": "Japan",
        "name": "iShares MSCI Japan ETF",
@@ -17209,13 +17058,13 @@
        "ord": 22.0,
        "rank": "22",
        "lead": "Lead",
-       "hv9": 17.6
+       "hv9": 17.7
       },
       {
-       "price": 48.35,
-       "chg": -0.58,
+       "price": 48.22,
+       "chg": -0.84,
        "mom": 8.15,
-       "avgvol": 20991,
+       "avgvol": 21006,
        "symbol": "EFNL",
        "country": "Finland",
        "name": "iShares MSCI Finland ETF",
@@ -17223,13 +17072,13 @@
        "ord": 23.0,
        "rank": "23",
        "lead": "Lead",
-       "hv9": 15.0
+       "hv9": 15.5
       },
       {
-       "price": 22.86,
-       "chg": -0.52,
+       "price": 22.88,
+       "chg": -0.44,
        "mom": 7.69,
-       "avgvol": 270021,
+       "avgvol": 270628,
        "symbol": "UAE",
        "country": "United Arab Emirates",
        "name": "",
@@ -17237,13 +17086,13 @@
        "ord": 24.0,
        "rank": "24",
        "lead": "Lead",
-       "hv9": 14.6
+       "hv9": 14.2
       },
       {
-       "price": 61.73,
-       "chg": 0.31,
+       "price": 61.65,
+       "chg": 0.18,
        "mom": 6.28,
-       "avgvol": 127575,
+       "avgvol": 129236,
        "symbol": "EZA",
        "country": "South Africa",
        "name": "iShares MSCI South Africa ETF",
@@ -17251,13 +17100,13 @@
        "ord": 25.0,
        "rank": "25",
        "lead": "Lead",
-       "hv9": 20.3
+       "hv9": 20.4
       },
       {
-       "price": 113.24,
-       "chg": 2.1,
+       "price": 113.25,
+       "chg": 2.11,
        "mom": 5.19,
-       "avgvol": 48868,
+       "avgvol": 49140,
        "symbol": "EIS",
        "country": "Israel",
        "name": "iShares MSCI Israel ETF",
@@ -17268,10 +17117,10 @@
        "hv9": 34.8
       },
       {
-       "price": 25.28,
-       "chg": -0.32,
+       "price": 25.23,
+       "chg": -0.53,
        "mom": 4.94,
-       "avgvol": 203288,
+       "avgvol": 204442,
        "symbol": "EWM",
        "country": "Malaysia",
        "name": "iShares MSCI Malaysia ETF",
@@ -17279,13 +17128,13 @@
        "ord": 27.0,
        "rank": "27",
        "lead": "Lead",
-       "hv9": 17.8
+       "hv9": 17.9
       },
       {
-       "price": 30.47,
-       "chg": -1.76,
+       "price": 30.32,
+       "chg": -2.24,
        "mom": 2.69,
-       "avgvol": 37678234,
+       "avgvol": 37876871,
        "symbol": "EWZ",
        "country": "Brazil",
        "name": "iShares MSCI Brazil ETF",
@@ -17293,13 +17142,13 @@
        "ord": 28.0,
        "rank": "28",
        "lead": "Lead",
-       "hv9": 59.2
+       "hv9": 59.8
       },
       {
-       "price": 40.65,
-       "chg": -0.47,
+       "price": 40.59,
+       "chg": -0.61,
        "mom": 2.4,
-       "avgvol": 755779,
+       "avgvol": 761611,
        "symbol": "EWG",
        "country": "Germany",
        "name": "iShares MSCI Germany ETF",
@@ -17307,13 +17156,13 @@
        "ord": 29.0,
        "rank": "29",
        "lead": "Lead",
-       "hv9": 9.1
+       "hv9": 9.4
       },
       {
        "price": 44.1,
        "chg": 0.14,
        "mom": 0.35,
-       "avgvol": 10342,
+       "avgvol": 10344,
        "symbol": "ENZL",
        "country": "New Zealand",
        "name": "iShares MSCI New Zealand ETF",
@@ -17327,7 +17176,7 @@
        "price": 43.01,
        "chg": -0.72,
        "mom": -1.09,
-       "avgvol": 396367,
+       "avgvol": 397186,
        "symbol": "EWQ",
        "country": "France",
        "name": "iShares MSCI France ETF",
@@ -17341,7 +17190,7 @@
        "price": 18.42,
        "chg": 0.22,
        "mom": -2.67,
-       "avgvol": 16882,
+       "avgvol": 17258,
        "symbol": "QAT",
        "country": "Qatar",
        "name": "iShares MSCI Qatar ETF",
@@ -17352,10 +17201,10 @@
        "hv9": 10.1
       },
       {
-       "price": 34.79,
-       "chg": -0.27,
+       "price": 34.59,
+       "chg": -0.86,
        "mom": -4.65,
-       "avgvol": 245208,
+       "avgvol": 246881,
        "symbol": "ECH",
        "country": "Chile",
        "name": "iShares MSCI Chile ETF",
@@ -17363,13 +17212,13 @@
        "ord": 33.0,
        "rank": "33",
        "lead": "Lead",
-       "hv9": 22.0
+       "hv9": 22.8
       },
       {
-       "price": 21.61,
-       "chg": 0.21,
+       "price": 21.64,
+       "chg": 0.31,
        "mom": -4.95,
-       "avgvol": 158877,
+       "avgvol": 159378,
        "symbol": "EPHE",
        "country": "Philippines",
        "name": "iShares MSCI Philippines ETF",
@@ -17380,10 +17229,10 @@
        "hv9": 13.0
       },
       {
-       "price": 28.55,
-       "chg": -0.42,
+       "price": 28.56,
+       "chg": -0.38,
        "mom": -5.75,
-       "avgvol": 213202,
+       "avgvol": 213393,
        "symbol": "TUR",
        "country": "Turkey",
        "name": "iShares MSCI Turkey ETF",
@@ -17394,10 +17243,10 @@
        "hv9": 24.0
       },
       {
-       "price": 53.13,
-       "chg": 0.28,
+       "price": 53.1,
+       "chg": 0.22,
        "mom": -5.88,
-       "avgvol": 5727158,
+       "avgvol": 5766529,
        "symbol": "INDA",
        "country": "India",
        "name": "iShares MSCI India ETF",
@@ -17408,10 +17257,10 @@
        "hv9": 12.1
       },
       {
-       "price": 47.06,
-       "chg": 0.16,
+       "price": 47.01,
+       "chg": 0.03,
        "mom": -16.98,
-       "avgvol": 2525732,
+       "avgvol": 2533286,
        "symbol": "MCHI",
        "country": "China",
        "name": "iShares MSCI China ETF",
@@ -17422,10 +17271,10 @@
        "hv9": 21.6
       },
       {
-       "price": 27.69,
-       "chg": -0.29,
+       "price": 27.68,
+       "chg": -0.32,
        "mom": -6.27,
-       "avgvol": 19385,
+       "avgvol": 19670,
        "symbol": "KBA",
        "country": "China",
        "name": "KraneShares Bosera MSCI China A 50 Connect Index ETF",
@@ -17436,10 +17285,10 @@
        "hv9": 28.4
       },
       {
-       "price": 68.48,
-       "chg": -0.25,
+       "price": 67.72,
+       "chg": -1.35,
        "mom": -20.28,
-       "avgvol": 154779,
+       "avgvol": 155397,
        "symbol": "ARGT",
        "country": "Argentina",
        "name": "Global X MSCI Argentina ETF",
@@ -17447,13 +17296,13 @@
        "ord": 38.0,
        "rank": "38",
        "lead": "Lead",
-       "hv9": 25.9
+       "hv9": 27.4
       },
       {
-       "price": 10.64,
-       "chg": -0.23,
+       "price": 10.62,
+       "chg": -0.33,
        "mom": -59.71,
-       "avgvol": 1661818,
+       "avgvol": 1667627,
        "symbol": "EIDO",
        "country": "Indonesia",
        "name": "iShares MSCI Indonesia ETF",
@@ -17580,7 +17429,7 @@
        "vs_high": 6.82,
        "rank": 1,
        "hv9": 48.7,
-       "avgvol": 5670113
+       "avgvol": 5694648
       },
       {
        "symbol": "PG",
@@ -17591,7 +17440,7 @@
        "vs_high": 0.76,
        "rank": 2,
        "hv9": 8.4,
-       "avgvol": 7869858
+       "avgvol": 7893466
       }
      ]
     },
@@ -17608,8 +17457,8 @@
        "high_ref": 432.33,
        "vs_high": 9.71,
        "rank": 1,
-       "hv9": 81.4,
-       "avgvol": 8446267
+       "hv9": 81.5,
+       "avgvol": 8510382
       },
       {
        "symbol": "IBM",
@@ -17620,7 +17469,7 @@
        "vs_high": 6.82,
        "rank": 2,
        "hv9": 48.7,
-       "avgvol": 5670113
+       "avgvol": 5694648
       },
       {
        "symbol": "UPS",
@@ -17630,8 +17479,8 @@
        "high_ref": 118.42,
        "vs_high": 0.77,
        "rank": 3,
-       "hv9": 22.6,
-       "avgvol": 4692212
+       "hv9": 22.8,
+       "avgvol": 4715933
       },
       {
        "symbol": "PG",
@@ -17642,7 +17491,7 @@
        "vs_high": 0.76,
        "rank": 4,
        "hv9": 8.4,
-       "avgvol": 7869858
+       "avgvol": 7893466
       },
       {
        "symbol": "EMR",
@@ -17652,8 +17501,8 @@
        "high_ref": 172.0,
        "vs_high": 0.17,
        "rank": 5,
-       "hv9": 36.6,
-       "avgvol": 2484136
+       "hv9": 36.7,
+       "avgvol": 2498415
       }
      ]
     },
@@ -17670,8 +17519,8 @@
        "high_ref": 432.33,
        "vs_high": 9.71,
        "rank": 1,
-       "hv9": 81.4,
-       "avgvol": 8446267
+       "hv9": 81.5,
+       "avgvol": 8510382
       },
       {
        "symbol": "CCEP",
@@ -17681,8 +17530,8 @@
        "high_ref": 120.41,
        "vs_high": 0.58,
        "rank": 2,
-       "hv9": 18.9,
-       "avgvol": 1342338
+       "hv9": 18.4,
+       "avgvol": 1347682
       },
       {
        "symbol": "REGN",
@@ -17692,8 +17541,8 @@
        "high_ref": 1013.73,
        "vs_high": 0.5,
        "rank": 3,
-       "hv9": 21.5,
-       "avgvol": 838027
+       "hv9": 21.4,
+       "avgvol": 842783
       },
       {
        "symbol": "XEL",
@@ -17704,7 +17553,7 @@
        "vs_high": 0.05,
        "rank": 4,
        "hv9": 12.7,
-       "avgvol": 6853027
+       "avgvol": 6886831
       },
       {
        "symbol": "ADP",
@@ -17714,8 +17563,8 @@
        "high_ref": 319.92,
        "vs_high": 0.04,
        "rank": 5,
-       "hv9": 18.4,
-       "avgvol": 2020228
+       "hv9": 18.5,
+       "avgvol": 2027079
       }
      ]
     },
@@ -17733,7 +17582,7 @@
        "vs_high": 2.83,
        "rank": 1,
        "hv9": 34.9,
-       "avgvol": 568321
+       "avgvol": 570064
       },
       {
        "symbol": "GIB-A.TO",
@@ -17743,8 +17592,8 @@
        "high_ref": 119.53,
        "vs_high": 1.95,
        "rank": 2,
-       "hv9": 14.2,
-       "avgvol": 583535
+       "hv9": 13.6,
+       "avgvol": 584836
       },
       {
        "symbol": "QSR.TO",
@@ -17754,8 +17603,8 @@
        "high_ref": 113.1,
        "vs_high": 1.68,
        "rank": 3,
-       "hv9": 25.7,
-       "avgvol": 970474
+       "hv9": 24.5,
+       "avgvol": 975051
       },
       {
        "symbol": "FNV.TO",
@@ -17765,8 +17614,8 @@
        "high_ref": 379.36,
        "vs_high": 0.81,
        "rank": 4,
-       "hv9": 27.4,
-       "avgvol": 323125
+       "hv9": 28.1,
+       "avgvol": 324428
       },
       {
        "symbol": "BAM.TO",
@@ -17777,7 +17626,7 @@
        "vs_high": 0.5,
        "rank": 5,
        "hv9": 27.6,
-       "avgvol": 2302823
+       "avgvol": 2309730
       },
       {
        "symbol": "PPL.TO",
@@ -17787,8 +17636,8 @@
        "high_ref": 73.89,
        "vs_high": 0.32,
        "rank": 6,
-       "hv9": 14.5,
-       "avgvol": 2002897
+       "hv9": 14.7,
+       "avgvol": 2005718
       }
      ]
     }
@@ -17857,6 +17706,1000 @@
     ]
    },
    "foot": "Yahoo Finance daily prices as of 2026-12-04 (unadjusted for dividends; the latest bar may be intraday). Not imported to any watchlist."
+  },
+  {
+   "name": "Donchian 100D Thematic ETFs",
+   "rows": [],
+   "sections": [
+    {
+     "title": "US thematic ETFs",
+     "currency": "USD",
+     "universe": 333,
+     "note": "6 of 333 screened (361 in the universe)",
+     "rows": [
+      {
+       "symbol": "BUG",
+       "name": "Global X Cybersecurity ETF",
+       "category": "Technology",
+       "aum": 3239522800,
+       "price": 58.17,
+       "chg": 4.83,
+       "high_ref": 58.19,
+       "vs_high": 0.89,
+       "avgvol": 5968672,
+       "rank": 1,
+       "hv9": 67.2
+      },
+      {
+       "symbol": "WCBR",
+       "name": "WisdomTree Cybersecurity Fund",
+       "category": "Technology",
+       "aum": 311397800,
+       "price": 55.385,
+       "chg": 5.31,
+       "high_ref": 55.19,
+       "vs_high": 0.62,
+       "avgvol": 210802,
+       "rank": 2,
+       "hv9": 67.4
+      },
+      {
+       "symbol": "PEJ",
+       "name": "Invesco Dynamic Leisure and Entertainment ETF",
+       "category": "Consumer Cyclical",
+       "aum": 397036800,
+       "price": 69.52,
+       "chg": 0.04,
+       "high_ref": 69.86,
+       "vs_high": 0.53,
+       "avgvol": 43234,
+       "rank": 3,
+       "hv9": 6.1
+      },
+      {
+       "symbol": "IHAK",
+       "name": "iShares Cybersecurity and Tech ETF",
+       "category": "Technology",
+       "aum": 1443836900,
+       "price": 86.11,
+       "chg": 3.76,
+       "high_ref": 86.0,
+       "vs_high": 0.35,
+       "avgvol": 408466,
+       "rank": 4,
+       "hv9": 52.0
+      },
+      {
+       "symbol": "HACK",
+       "name": "Amplify Cybersecurity ETF",
+       "category": "Technology",
+       "aum": 4226843400,
+       "price": 144.08,
+       "chg": 3.96,
+       "high_ref": 143.84,
+       "vs_high": 0.17,
+       "avgvol": 644366,
+       "rank": 5,
+       "hv9": 56.5
+      },
+      {
+       "symbol": "FTXH",
+       "name": "First Trust Nasdaq Pharmaceuticals ETF",
+       "category": "Health",
+       "aum": 1130641800,
+       "price": 44.89,
+       "chg": 0.25,
+       "high_ref": 45.165,
+       "vs_high": 0.03,
+       "avgvol": 171993,
+       "rank": 6,
+       "hv9": 15.2
+      }
+     ]
+    },
+    {
+     "title": "Canadian thematic ETFs",
+     "currency": "CAD",
+     "universe": 84,
+     "note": "3 of 84 screened (129 in the universe)",
+     "rows": [
+      {
+       "symbol": "CYBR.TO",
+       "name": "Evolve Cyber Security Index Fund",
+       "category": "Theme",
+       "aum": 266450660,
+       "price": 97.94,
+       "chg": 5.6,
+       "high_ref": 97.18,
+       "vs_high": 0.78,
+       "avgvol": 11592,
+       "rank": 1,
+       "hv9": 65.8
+      },
+      {
+       "symbol": "XUT.TO",
+       "name": "iShares S&P/TSX Capped Utilities Index ETF",
+       "category": "Utilities",
+       "aum": 753073860,
+       "price": 39.85,
+       "chg": -0.3,
+       "high_ref": 39.92,
+       "vs_high": 0.48,
+       "avgvol": 643996,
+       "rank": 2,
+       "hv9": 14.0
+      },
+      {
+       "symbol": "ZUT.TO",
+       "name": "BMO Equal Weight Utilities Index ETF",
+       "category": "Utilities",
+       "aum": 745123900,
+       "price": 32.77,
+       "chg": -0.36,
+       "high_ref": 32.95,
+       "vs_high": 0.27,
+       "avgvol": 61499,
+       "rank": 3,
+       "hv9": 17.0
+      }
+     ]
+    }
+   ],
+   "count": 9,
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "symbol",
+     "t": "Symbol",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "name",
+     "t": "Name",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "category",
+     "t": "Category",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "aum",
+     "t": "AUM",
+     "type": "money"
+    },
+    {
+     "k": "price",
+     "t": "Close",
+     "type": "price"
+    },
+    {
+     "k": "chg",
+     "t": "% chg",
+     "type": "pct2"
+    },
+    {
+     "k": "hv9",
+     "t": "HV 9D",
+     "type": "plain"
+    },
+    {
+     "k": "avgvol",
+     "t": "Avg vol 10D",
+     "type": "vol"
+    },
+    {
+     "k": "high_ref",
+     "t": "100D high",
+     "type": "price"
+    },
+    {
+     "k": "vs_high",
+     "t": "Close vs 100D high",
+     "type": "pct2"
+    }
+   ],
+   "defaultSort": "vs_high",
+   "defaultDir": -1,
+   "sub": "Thematic, sector and industry equity ETFs in the US and Canada where the higher of the latest close and yesterday's High is above the highest daily High of the 100 sessions ending the day before yesterday (a 100-day Donchian breakout). Only breakouts are listed. Same tab as in Mega Trend.",
+   "method": {
+    "title": "How names are selected",
+    "logic": [
+     "A fund qualifies when the higher of (1) the latest close and (2) yesterday's High (T-1) is above the highest daily High of the 100 sessions ending the day before yesterday (T-2). A fund that pushed through the channel yesterday therefore stays on the list if today's close slips back, instead of being wiped out intraday. The Close vs high column measures that higher level against the channel high; Close is the latest close. Sorted by how far that level sits above the channel high.",
+     "Universe: sector, industry and concept equity ETFs listed in the US and Canada (technology, health, industrials, financials, energy, resources, real estate, consumer, infrastructure, utilities, precious metals, crypto-equity, plus the Global X Canada thematic lineup), AUM of at least $100M / C$100M, no leveraged, inverse or single-stock funds, 10D average volume of at least 6,500. Categories on the hedge fund tabs are left out."
+    ]
+   },
+   "foot": "Yahoo Finance daily prices as of 2026-12-08 (unadjusted for dividends; the latest bar may be intraday). Not imported to any watchlist."
+  },
+  {
+   "name": "Mean reversion ETFs",
+   "rows": [],
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "symbol",
+     "t": "Symbol",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "name",
+     "t": "Fund",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "category",
+     "t": "Category",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "price",
+     "t": "Close (local)",
+     "type": "price"
+    },
+    {
+     "k": "chg",
+     "t": "% chg",
+     "type": "pct2"
+    },
+    {
+     "k": "hv9",
+     "t": "HV 9D",
+     "type": "plain"
+    },
+    {
+     "k": "avgvol",
+     "t": "Avg vol 10D",
+     "type": "vol"
+    },
+    {
+     "k": "aumf",
+     "t": "AUM (local)",
+     "type": "text"
+    },
+    {
+     "k": "vs_avg",
+     "t": "vs average",
+     "type": "pct"
+    },
+    {
+     "k": "z",
+     "t": "Z-score",
+     "type": "z"
+    },
+    {
+     "k": "high_ref",
+     "t": "Reference high (T-1 less 22)",
+     "type": "price"
+    },
+    {
+     "k": "vs_high",
+     "t": "Level vs that high",
+     "type": "pct"
+    }
+   ],
+   "filters": [
+    {
+     "k": "all",
+     "t": "All"
+    },
+    {
+     "k": "US",
+     "t": "US"
+    },
+    {
+     "k": "CA",
+     "t": "Canada"
+    }
+   ],
+   "sections": [
+    {
+     "title": "US ETFs",
+     "currency": "USD",
+     "universe": 2097,
+     "rows": [
+      {
+       "symbol": "IDX",
+       "name": "VanEck Indonesia Index ETF",
+       "category": "Focused Region",
+       "aum": 32155724,
+       "price": 9.19,
+       "chg": -0.22,
+       "vs_avg": -26.3,
+       "z": -1.26,
+       "high_ref": 8.78,
+       "vs_high": 5.13,
+       "rank": 1,
+       "hv9": 23.1,
+       "avgvol": 48876,
+       "aumf": "$32M"
+      },
+      {
+       "symbol": "EIDO",
+       "name": "iShares MSCI Indonesia ETF",
+       "category": "Focused Region",
+       "aum": 491575840,
+       "price": 10.635,
+       "chg": -0.23,
+       "vs_avg": -24.44,
+       "z": -1.2,
+       "high_ref": 9.88,
+       "vs_high": 8.0,
+       "rank": 2,
+       "hv9": 24.1,
+       "avgvol": 1667627,
+       "aumf": "$492M"
+      },
+      {
+       "symbol": "BRF",
+       "name": "VanEck Brazil Small-Cap ETF",
+       "category": "Focused Region",
+       "aum": 18918340,
+       "price": 12.898,
+       "chg": -2.07,
+       "vs_avg": -23.91,
+       "z": -2.08,
+       "high_ref": 13.27,
+       "vs_high": 3.39,
+       "rank": 3,
+       "hv9": 75.4,
+       "avgvol": 13334,
+       "aumf": "$19M"
+      },
+      {
+       "symbol": "EWZS",
+       "name": "iShares MSCI Brazil Small-Cap ETF",
+       "category": "Focused Region",
+       "aum": 298305820,
+       "price": 10.71,
+       "chg": -3.43,
+       "vs_avg": -21.43,
+       "z": -1.9,
+       "high_ref": 10.76,
+       "vs_high": 6.97,
+       "rank": 4,
+       "hv9": 81.7,
+       "avgvol": 1029243,
+       "aumf": "$298M"
+      },
+      {
+       "symbol": "VIXY",
+       "name": "ProShares VIX Short-Term Futures ETF",
+       "category": "Trading--Miscellaneous",
+       "aum": 117637870,
+       "price": 20.08,
+       "chg": -2.71,
+       "vs_avg": -14.88,
+       "z": -0.68,
+       "high_ref": 17.08,
+       "vs_high": 24.12,
+       "rank": 5,
+       "hv9": 90.0,
+       "avgvol": 3066973,
+       "aumf": "$118M"
+      },
+      {
+       "symbol": "VXX",
+       "name": "iPath Series B S&P 500 VIX Short-Term Futures ETN",
+       "category": "Trading--Miscellaneous",
+       "aum": 283908100,
+       "price": 20.96,
+       "chg": -2.92,
+       "vs_avg": -14.32,
+       "z": -0.66,
+       "high_ref": 17.825,
+       "vs_high": 24.42,
+       "rank": 6,
+       "hv9": 89.2,
+       "avgvol": 12632107,
+       "aumf": "$284M"
+      },
+      {
+       "symbol": "KSTR",
+       "name": "KraneShares China Technology & Semiconductor STAR 50 Index ETF",
+       "category": "Greater China Region",
+       "aum": 286114620,
+       "price": 19.2415,
+       "chg": 2.57,
+       "vs_avg": -12.42,
+       "z": -0.84,
+       "high_ref": 18.335,
+       "vs_high": 4.94,
+       "rank": 7,
+       "hv9": 82.6,
+       "avgvol": 1127268,
+       "aumf": "$286M"
+      },
+      {
+       "symbol": "MISL",
+       "name": "First Trust Indxx Aerospace & Defense ETF",
+       "category": "Industrials",
+       "aum": 482518500,
+       "price": 41.54,
+       "chg": -0.26,
+       "vs_avg": -7.54,
+       "z": -1.19,
+       "high_ref": 42.13,
+       "vs_high": 0.24,
+       "rank": 8,
+       "hv9": 24.1,
+       "avgvol": 153351,
+       "aumf": "$483M"
+      },
+      {
+       "symbol": "IDEF",
+       "name": "iShares Defense Industrials and Tech Active ETF",
+       "category": "Industrials",
+       "aum": 1963339800,
+       "price": 30.32,
+       "chg": 0.63,
+       "vs_avg": -7.11,
+       "z": -1.12,
+       "high_ref": 30.3,
+       "vs_high": 0.79,
+       "rank": 9,
+       "hv9": 27.7,
+       "avgvol": 694820,
+       "aumf": "$1.96B"
+      },
+      {
+       "symbol": "EIS",
+       "name": "iShares MSCI Israel ETF",
+       "category": "Focused Region",
+       "aum": 808775700,
+       "price": 113.245,
+       "chg": 2.11,
+       "vs_avg": -6.31,
+       "z": -1.14,
+       "high_ref": 113.0,
+       "vs_high": 0.22,
+       "rank": 10,
+       "hv9": 34.8,
+       "avgvol": 49140,
+       "aumf": "$809M"
+      },
+      {
+       "symbol": "KSA",
+       "name": "iShares MSCI Saudi Arabia ETF",
+       "category": "Focused Region",
+       "aum": 563514430,
+       "price": 35.425,
+       "chg": -0.38,
+       "vs_avg": -5.73,
+       "z": -1.45,
+       "high_ref": 35.15,
+       "vs_high": 1.45,
+       "rank": 11,
+       "hv9": 9.3,
+       "avgvol": 632363,
+       "aumf": "$564M"
+      },
+      {
+       "symbol": "SHLD",
+       "name": "Global X Defense Tech ETF",
+       "category": "Industrials",
+       "aum": 5121502700,
+       "price": 62.805,
+       "chg": 0.39,
+       "vs_avg": -5.71,
+       "z": -0.65,
+       "high_ref": 62.65,
+       "vs_high": 1.1,
+       "rank": 12,
+       "hv9": 20.1,
+       "avgvol": 872266,
+       "aumf": "$5.12B"
+      },
+      {
+       "symbol": "XTL",
+       "name": "State Street SPDR S&P Telecom ETF",
+       "category": "Communications",
+       "aum": 360470400,
+       "price": 186.21,
+       "chg": 0.69,
+       "vs_avg": -5.68,
+       "z": -0.47,
+       "high_ref": 187.91,
+       "vs_high": 0.26,
+       "rank": 13,
+       "hv9": 25.7,
+       "avgvol": 33269,
+       "aumf": "$360M"
+      },
+      {
+       "symbol": "IXP",
+       "name": "iShares Global Comm Services ETF",
+       "category": "Communications",
+       "aum": 500107680,
+       "price": 111.64,
+       "chg": 0.68,
+       "vs_avg": -5.45,
+       "z": -1.4,
+       "high_ref": 111.41,
+       "vs_high": 0.21,
+       "rank": 14,
+       "hv9": 16.4,
+       "avgvol": 37699,
+       "aumf": "$500M"
+      },
+      {
+       "symbol": "ITA",
+       "name": "iShares U.S. Aerospace & Defense ETF",
+       "category": "Industrials",
+       "aum": 12025736000,
+       "price": 71.6,
+       "chg": -0.47,
+       "vs_avg": -5.07,
+       "z": -0.86,
+       "high_ref": 72.4367,
+       "vs_high": 0.5,
+       "rank": 15,
+       "hv9": 20.2,
+       "avgvol": 1505524,
+       "aumf": "$12.03B"
+      },
+      {
+       "symbol": "PPA",
+       "name": "Invesco Aerospace & Defense ETF",
+       "category": "Industrials",
+       "aum": 7573755000,
+       "price": 159.87,
+       "chg": -0.21,
+       "vs_avg": -5.03,
+       "z": -0.92,
+       "high_ref": 161.49,
+       "vs_high": 0.3,
+       "rank": 16,
+       "hv9": 20.3,
+       "avgvol": 174963,
+       "aumf": "$7.57B"
+      },
+      {
+       "symbol": "IZRL",
+       "name": "ARK Israel Innovative Technology ETF",
+       "category": "Focused Region",
+       "aum": 127206800,
+       "price": 28.03,
+       "chg": 2.94,
+       "vs_avg": -3.75,
+       "z": -0.67,
+       "high_ref": 26.58,
+       "vs_high": 5.46,
+       "rank": 17,
+       "hv9": 43.9,
+       "avgvol": 7656,
+       "aumf": "$127M"
+      },
+      {
+       "symbol": "UTES",
+       "name": "Virtus Reaves Utilities ETF",
+       "category": "Utilities",
+       "aum": 1106522100,
+       "price": 75.98,
+       "chg": -0.81,
+       "vs_avg": -3.37,
+       "z": -0.77,
+       "high_ref": 75.533,
+       "vs_high": 2.06,
+       "rank": 18,
+       "hv9": 17.5,
+       "avgvol": 163521,
+       "aumf": "$1.11B"
+      },
+      {
+       "symbol": "TPZ",
+       "name": "Tortoise Electrification Infrastructure ETF",
+       "category": "Equity Energy",
+       "aum": 114687660,
+       "price": 20.7217,
+       "chg": 0.01,
+       "vs_avg": -3.24,
+       "z": -0.85,
+       "high_ref": 20.63,
+       "vs_high": 1.41,
+       "rank": 19,
+       "hv9": 22.8,
+       "avgvol": 6627,
+       "aumf": "$115M"
+      },
+      {
+       "symbol": "ZAP",
+       "name": "Global X U.S. Electrification ETF",
+       "category": "Utilities",
+       "aum": 490543070,
+       "price": 31.34,
+       "chg": -0.85,
+       "vs_avg": -2.38,
+       "z": -0.53,
+       "high_ref": 31.76,
+       "vs_high": 0.69,
+       "rank": 20,
+       "hv9": 19.6,
+       "avgvol": 234843,
+       "aumf": "$491M"
+      },
+      {
+       "symbol": "BKGI",
+       "name": "Bny Mellon Global Infrastructure Income ETF",
+       "category": "Infrastructure",
+       "aum": 1960316800,
+       "price": 42.8115,
+       "chg": -0.84,
+       "vs_avg": -2.08,
+       "z": -0.52,
+       "high_ref": 43.25,
+       "vs_high": 0.21,
+       "rank": 21,
+       "hv9": 10.2,
+       "avgvol": 197002,
+       "aumf": "$1.96B"
+      },
+      {
+       "symbol": "IFRA",
+       "name": "iShares U.S. Infrastructure ETF",
+       "category": "Infrastructure",
+       "aum": 4169459700,
+       "price": 57.6847,
+       "chg": -0.87,
+       "vs_avg": -1.66,
+       "z": -0.36,
+       "high_ref": 58.61,
+       "vs_high": 0.51,
+       "rank": 22,
+       "hv9": 17.3,
+       "avgvol": 245355,
+       "aumf": "$4.17B"
+      },
+      {
+       "symbol": "XLC",
+       "name": "State Street Communication Services Select Sector SPDR ETF",
+       "category": "Communications",
+       "aum": 22346980000,
+       "price": 111.16,
+       "chg": 1.14,
+       "vs_avg": -1.31,
+       "z": -0.35,
+       "high_ref": 105.88,
+       "vs_high": 4.99,
+       "rank": 23,
+       "hv9": 20.2,
+       "avgvol": 5200757,
+       "aumf": "$22.35B"
+      },
+      {
+       "symbol": "IMVP",
+       "name": "Invesco India ETF",
+       "category": "India Equity",
+       "aum": 90372540,
+       "price": 20.88,
+       "chg": 0.48,
+       "vs_avg": -1.25,
+       "z": -0.14,
+       "high_ref": 19.9,
+       "vs_high": 4.92,
+       "rank": 24,
+       "hv9": 13.1,
+       "avgvol": 18170,
+       "aumf": "$90M"
+      },
+      {
+       "symbol": "FCOM",
+       "name": "Fidelity MSCI Communication Services Index ETF",
+       "category": "Communications",
+       "aum": 1577059800,
+       "price": 70.65,
+       "chg": 0.94,
+       "vs_avg": -1.03,
+       "z": -0.31,
+       "high_ref": 68.04,
+       "vs_high": 3.84,
+       "rank": 25,
+       "hv9": 19.1,
+       "avgvol": 168278,
+       "aumf": "$1.58B"
+      },
+      {
+       "symbol": "VOX",
+       "name": "Vanguard Communication Services Index Fund ETF Shares",
+       "category": "Communications",
+       "aum": 5808065000,
+       "price": 187.135,
+       "chg": 0.97,
+       "vs_avg": -0.93,
+       "z": -0.28,
+       "high_ref": 180.31,
+       "vs_high": 3.79,
+       "rank": 26,
+       "hv9": 19.3,
+       "avgvol": 195847,
+       "aumf": "$5.81B"
+      },
+      {
+       "symbol": "FUTY",
+       "name": "Fidelity MSCI Utilities Index ETF",
+       "category": "Utilities",
+       "aum": 2098063900,
+       "price": 56.43,
+       "chg": -0.77,
+       "vs_avg": -0.89,
+       "z": -0.22,
+       "high_ref": 56.45,
+       "vs_high": 1.35,
+       "rank": 27,
+       "hv9": 11.4,
+       "avgvol": 277995,
+       "aumf": "$2.10B"
+      },
+      {
+       "symbol": "VPU",
+       "name": "Vanguard Utilities Index Fund ETF Shares",
+       "category": "Utilities",
+       "aum": 8340610600,
+       "price": 189.1515,
+       "chg": -0.65,
+       "vs_avg": -0.87,
+       "z": -0.22,
+       "high_ref": 189.13,
+       "vs_high": 1.46,
+       "rank": 28,
+       "hv9": 11.2,
+       "avgvol": 194080,
+       "aumf": "$8.34B"
+      },
+      {
+       "symbol": "FXG",
+       "name": "First Trust Consumer Staples AlphaDEX Fund",
+       "category": "Consumer Defensive",
+       "aum": 229639870,
+       "price": 62.91,
+       "chg": -0.35,
+       "vs_avg": -0.65,
+       "z": -0.18,
+       "high_ref": 63.7,
+       "vs_high": 0.49,
+       "rank": 29,
+       "hv9": 15.6,
+       "avgvol": 15021,
+       "aumf": "$230M"
+      },
+      {
+       "symbol": "XLU",
+       "name": "State Street Utilities Select Sector SPDR ETF",
+       "category": "Utilities",
+       "aum": 24022198000,
+       "price": 43.865,
+       "chg": -0.67,
+       "vs_avg": -0.52,
+       "z": -0.13,
+       "high_ref": 43.79,
+       "vs_high": 1.53,
+       "rank": 30,
+       "hv9": 11.5,
+       "avgvol": 17910162,
+       "aumf": "$24.02B"
+      },
+      {
+       "symbol": "QALT",
+       "name": "SEI DBi Multi-Strategy Alternative ETF",
+       "category": "Multistrategy",
+       "aum": 197828480,
+       "price": 25.83,
+       "chg": 0.03,
+       "vs_avg": -0.41,
+       "z": -0.24,
+       "high_ref": 25.76,
+       "vs_high": 0.5,
+       "rank": 31,
+       "hv9": 5.9,
+       "avgvol": 14140,
+       "aumf": "$198M"
+      },
+      {
+       "symbol": "MDST",
+       "name": "Westwood Salient Enhanced Midstream Income ETF",
+       "category": "Energy Limited Partnership",
+       "aum": 301193470,
+       "price": 28.4393,
+       "chg": -0.11,
+       "vs_avg": -0.18,
+       "z": -0.05,
+       "high_ref": 28.62,
+       "vs_high": 0.77,
+       "rank": 32,
+       "hv9": 13.6,
+       "avgvol": 41298,
+       "aumf": "$301M"
+      },
+      {
+       "symbol": "RSPU",
+       "name": "Invesco S&P 500 Equal Weight Utilities ETF",
+       "category": "Utilities",
+       "aum": 566473000,
+       "price": 78.01,
+       "chg": -0.73,
+       "vs_avg": -0.12,
+       "z": -0.03,
+       "high_ref": 77.6,
+       "vs_high": 1.93,
+       "rank": 33,
+       "hv9": 9.8,
+       "avgvol": 56171,
+       "aumf": "$566M"
+      }
+     ],
+     "tag": "US"
+    },
+    {
+     "title": "Canada ETFs",
+     "currency": "CAD",
+     "universe": 531,
+     "rows": [
+      {
+       "symbol": "YTSL.NE",
+       "name": "Tesla (TSLA) Yield Shares Purpose ETF",
+       "category": "Consumer Discretionary",
+       "aum": 434367040,
+       "price": 15.41,
+       "chg": -13.96,
+       "vs_avg": -20.6,
+       "z": -1.14,
+       "high_ref": 16.85,
+       "vs_high": 6.47,
+       "rank": 1,
+       "hv9": 91.1,
+       "avgvol": 229652,
+       "aumf": "C$434M"
+      },
+      {
+       "symbol": "RMAX.TO",
+       "name": "Hamilton REITs YIELD MAXIMIZER ETF",
+       "category": "Real Estate",
+       "aum": 171659980,
+       "price": 15.595,
+       "chg": -0.61,
+       "vs_avg": -4.11,
+       "z": -1.12,
+       "high_ref": 15.55,
+       "vs_high": 0.96,
+       "rank": 2,
+       "hv9": 13.5,
+       "avgvol": 9811,
+       "aumf": "C$172M"
+      },
+      {
+       "symbol": "XGD.TO",
+       "name": "iShares S&P/TSX Global Gold Index ETF",
+       "category": "Materials",
+       "aum": 4367885300,
+       "price": 52.84,
+       "chg": -0.84,
+       "vs_avg": -4.0,
+       "z": -0.41,
+       "high_ref": 53.17,
+       "vs_high": 0.92,
+       "rank": 3,
+       "hv9": 26.6,
+       "avgvol": 388535,
+       "aumf": "C$4.37B"
+      },
+      {
+       "symbol": "SHLD.TO",
+       "name": "Global X Defence Tech Index ETF",
+       "category": "Industrials",
+       "aum": 196764560,
+       "price": 25.66,
+       "chg": -1.0,
+       "vs_avg": -3.74,
+       "z": -0.48,
+       "high_ref": 24.95,
+       "vs_high": 4.61,
+       "rank": 4,
+       "hv9": 18.6,
+       "avgvol": 31199,
+       "aumf": "C$197M"
+      },
+      {
+       "symbol": "RING.TO",
+       "name": "Global X Equal Weight Canadian Telecommunications Index ETF",
+       "category": "Communication Services",
+       "aum": 669814340,
+       "price": 16.61,
+       "chg": -0.18,
+       "vs_avg": -3.16,
+       "z": -0.37,
+       "high_ref": 15.47,
+       "vs_high": 8.21,
+       "rank": 5,
+       "hv9": 26.9,
+       "avgvol": 859335,
+       "aumf": "C$670M"
+      },
+      {
+       "symbol": "ZRE.TO",
+       "name": "BMO Equal Weight REITs Index ETF",
+       "category": "Real Estate",
+       "aum": 584599900,
+       "price": 22.51,
+       "chg": -1.05,
+       "vs_avg": -2.7,
+       "z": -0.69,
+       "high_ref": 22.42,
+       "vs_high": 1.56,
+       "rank": 6,
+       "hv9": 10.4,
+       "avgvol": 14452,
+       "aumf": "C$585M"
+      },
+      {
+       "symbol": "MREL.TO",
+       "name": "Middlefield Real Estate Dividend ETF",
+       "category": "Real Estate",
+       "aum": 157640380,
+       "price": 13.01,
+       "chg": -1.06,
+       "vs_avg": -1.09,
+       "z": -0.3,
+       "high_ref": 12.87,
+       "vs_high": 2.18,
+       "rank": 7,
+       "hv9": 12.6,
+       "avgvol": 12540,
+       "aumf": "C$158M"
+      },
+      {
+       "symbol": "XRE.TO",
+       "name": "iShares S&P/TSX Capped REIT Index ETF",
+       "category": "Real Estate",
+       "aum": 1050803840,
+       "price": 16.09,
+       "chg": -0.92,
+       "vs_avg": -0.61,
+       "z": -0.16,
+       "high_ref": 15.87,
+       "vs_high": 2.58,
+       "rank": 8,
+       "hv9": 9.5,
+       "avgvol": 276456,
+       "aumf": "C$1.05B"
+      }
+     ],
+     "tag": "CA"
+    }
+   ],
+   "count": 41,
+   "defaultSort": "vs_avg",
+   "defaultDir": 1,
+   "method": {
+    "title": "How funds are selected",
+    "logic": [
+     "A fund qualifies when all three hold on the latest close: (1) the close is below the N-day average, the mean of the last N daily closes; (2) its z-score against that same window is below 0 (it follows from the first test and shows how stretched the fund is); (3) the higher of the latest close and yesterday's High is above the daily High of the bar 22 sessions before yesterday (yesterday's High keeps a name that pushed through yesterday on the list if today's close slips back). N = 250, LAG = 22.",
+     "Universe: the 2097 US-exchange ETFs with at least $100M of assets (country funds and the Trending Hedge Fund Strategies and RBC lists are included at any size), long-only (no leveraged, inverse, single-stock or single-commodity funds) and 10-day average volume of at least 6,500. Bond funds are left out (699 excluded: any fund Barchart classes as fixed income, or whose name says bond, treasury, T-bill, TIPS, debenture, money market or aggregate). Each table is sorted by how far the close sits below the average.",
+     "Canada: the same universe rules with C$100M of assets, TSX / NEO / CSE listings. The two lists are screened separately and shown as one table each."
+    ]
+   },
+   "sub": "US-listed and Canada-listed equity-type ETFs (no bond funds) that sit below their 250-day average but have got through the High they set 22 sessions before yesterday. One table per market.",
+   "foot": "Yahoo Finance daily prices as of 2026-12-08 (unadjusted for distributions). Distribution-paying funds drop on ex-dates, which can pull them below their average without a price move in the holdings."
   }
  ],
  "title": "Trending"
