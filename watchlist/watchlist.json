@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-08 10:08",
- "fear_greed": 30.0,
- "stock_cap": 30,
- "count": 276,
- "stocks": 97,
+ "generated": "2026-12-08 11:07",
+ "fear_greed": 29.0,
+ "stock_cap": 29,
+ "count": 274,
+ "stocks": 95,
  "etfs": 179,
  "by_source": {
   "country": 12,
   "pinned": 104,
-  "short-list": 65,
-  "spmo": 23,
-  "theme": 18,
+  "short-list": 66,
+  "spmo": 19,
+  "theme": 20,
   "top20-etf": 39,
   "trending-etf": 5,
-  "trending-stock": 15,
+  "trending-stock": 16,
   "ytd50": 30
  },
  "rows": [
@@ -61,7 +61,8 @@
    "symbol": "AIBF",
    "type": "etf",
    "sources": [
-    "theme"
+    "theme",
+    "top20-etf"
    ],
    "name": ""
   },
@@ -114,14 +115,6 @@
    "name": ""
   },
   {
-   "symbol": "BAH",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "BB.TO",
    "type": "stock",
    "sources": [
@@ -135,14 +128,6 @@
    "sources": [
     "top20-etf",
     "ytd50"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "BCE.TO",
-   "type": "stock",
-   "sources": [
-    "short-list"
    ],
    "name": ""
   },
@@ -226,6 +211,14 @@
    "type": "stock",
    "sources": [
     "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "CAE.TO",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -402,6 +395,14 @@
    "name": ""
   },
   {
+   "symbol": "CQLU.NE",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": "CIBC Qx U.S. Low Volatility Dividend ETF"
+  },
+  {
    "symbol": "CRAK",
    "type": "etf",
    "sources": [
@@ -460,6 +461,14 @@
    "name": "iShares US Dividend Growers Index ETF (CAD-Hedged)"
   },
   {
+   "symbol": "CVE.TO",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "CYBR.TO",
    "type": "etf",
    "sources": [
@@ -486,6 +495,14 @@
    "name": ""
   },
   {
+   "symbol": "DECK",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "DIS",
    "type": "stock",
    "sources": [
@@ -494,18 +511,18 @@
    "name": ""
   },
   {
-   "symbol": "DRLL",
-   "type": "etf",
+   "symbol": "DOL.TO",
+   "type": "stock",
    "sources": [
-    "ytd50"
+    "trending-stock"
    ],
    "name": ""
   },
   {
-   "symbol": "DTOL.TO",
-   "type": "stock",
+   "symbol": "DRLL",
+   "type": "etf",
    "sources": [
-    "trending-stock"
+    "ytd50"
    ],
    "name": ""
   },
@@ -554,14 +571,6 @@
    "type": "etf",
    "sources": [
     "country"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "ETOR",
-   "type": "stock",
-   "sources": [
-    "short-list"
    ],
    "name": ""
   },
@@ -644,22 +653,6 @@
     "pinned"
    ],
    "name": "Fidelity U.S. Value ETF"
-  },
-  {
-   "symbol": "FDR.VN",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "FDX",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
   },
   {
    "symbol": "FFBC",
@@ -981,6 +974,14 @@
    "name": ""
   },
   {
+   "symbol": "HSUV-U.TO",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "HTA.TO",
    "type": "etf",
    "sources": [
@@ -1021,10 +1022,10 @@
    "name": ""
   },
   {
-   "symbol": "IBB",
-   "type": "etf",
+   "symbol": "IBRX",
+   "type": "stock",
    "sources": [
-    "top20-etf"
+    "short-list"
    ],
    "name": ""
   },
@@ -1120,6 +1121,14 @@
    "name": ""
   },
   {
+   "symbol": "KFR.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "KMLM",
    "type": "etf",
    "sources": [
@@ -1140,6 +1149,14 @@
    "type": "etf",
    "sources": [
     "theme"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "LKFN",
+   "type": "stock",
+   "sources": [
+    "short-list"
    ],
    "name": ""
   },
@@ -1185,14 +1202,6 @@
   },
   {
    "symbol": "MNST",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "MPC",
    "type": "stock",
    "sources": [
     "spmo"
@@ -1345,20 +1354,20 @@
    "name": ""
   },
   {
+   "symbol": "PCU.VN",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "PFAE.TO",
    "type": "etf",
    "sources": [
     "pinned"
    ],
    "name": "PICTON Long Short Equity (130/30) Alternative Fund"
-  },
-  {
-   "symbol": "PFG",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
   },
   {
    "symbol": "PFLS.TO",
@@ -1373,7 +1382,8 @@
    "symbol": "PFMN.TO",
    "type": "etf",
    "sources": [
-    "pinned"
+    "pinned",
+    "theme"
    ],
    "name": ""
   },
@@ -1451,18 +1461,18 @@
    "name": ""
   },
   {
-   "symbol": "RF",
+   "symbol": "RBLX",
    "type": "stock",
    "sources": [
-    "short-list"
+    "trending-stock"
    ],
    "name": ""
   },
   {
-   "symbol": "ROP",
+   "symbol": "RF",
    "type": "stock",
    "sources": [
-    "trending-stock"
+    "short-list"
    ],
    "name": ""
   },
@@ -1515,14 +1525,6 @@
    "name": ""
   },
   {
-   "symbol": "SLM",
-   "type": "stock",
-   "sources": [
-    "short-list"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "SMVP-U.TO",
    "type": "etf",
    "sources": [
@@ -1548,12 +1550,12 @@
    "name": "iShares Silver Bullion ETF"
   },
   {
-   "symbol": "T",
-   "type": "stock",
+   "symbol": "TCLV.TO",
+   "type": "etf",
    "sources": [
-    "short-list"
+    "top20-etf"
    ],
-   "name": ""
+   "name": "TD Q Canadian Low Volatility ETF"
   },
   {
    "symbol": "TDOC.TO",
@@ -1686,7 +1688,7 @@
    "name": ""
   },
   {
-   "symbol": "UBIQ",
+   "symbol": "USDU",
    "type": "etf",
    "sources": [
     "top20-etf"
@@ -1732,14 +1734,6 @@
     "pinned"
    ],
    "name": "Vanguard FTSE Developed All Cap Ex North America Index ETF"
-  },
-  {
-   "symbol": "VLO",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
   },
   {
    "symbol": "VSP.TO",
@@ -1812,6 +1806,14 @@
    "type": "etf",
    "sources": [
     "theme"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "WFC",
+   "type": "stock",
+   "sources": [
+    "short-list"
    ],
    "name": ""
   },
@@ -2059,14 +2061,6 @@
    "name": ""
   },
   {
-   "symbol": "XMW.TO",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": "iShares MSCI Min Vol Global Index ETF"
-  },
-  {
    "symbol": "XQQ.TO",
    "type": "etf",
    "sources": [
@@ -2172,6 +2166,14 @@
    "name": "BMO Equal Weight Banks Index ETF"
   },
   {
+   "symbol": "ZEO.TO",
+   "type": "etf",
+   "sources": [
+    "theme"
+   ],
+   "name": "BMO Equal Weight Oil & Gas Index ETF"
+  },
+  {
    "symbol": "ZGIN.NE",
    "type": "etf",
    "sources": [
@@ -2195,22 +2197,6 @@
     "top20-etf"
    ],
    "name": "BMO Low Volatility Canadian Equity Fund"
-  },
-  {
-   "symbol": "ZLH.TO",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": "BMO Low Volatility US Equity Hedged to CAD ETF"
-  },
-  {
-   "symbol": "ZLI.TO",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": "BMO Low Volatility International Equity Fund"
   },
   {
    "symbol": "ZLU.TO",
@@ -2431,14 +2417,7 @@
    ]
   },
   {
-   "symbol": "TCBK",
-   "reason": "pending acquisition",
-   "sources": [
-    "short-list"
-   ]
-  },
-  {
-   "symbol": "WAFD",
+   "symbol": "TRMK",
    "reason": "pending acquisition",
    "sources": [
     "short-list"
@@ -2452,7 +2431,7 @@
    ]
   },
   {
-   "symbol": "TRMK",
+   "symbol": "WAFD",
    "reason": "pending acquisition",
    "sources": [
     "short-list"
@@ -2460,201 +2439,229 @@
   },
   {
    "symbol": "LRCX",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "TER",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "CAT",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "AMAT",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "STX",
-   "reason": "stock cap 30 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "CIEN",
-   "reason": "stock cap 30 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "FIX",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "WDC",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "MRVL",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "CIEN",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "FIX",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "ROST",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "KLAC",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "GOOG",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "MU",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "GOOGL",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "DELL",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "BE",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "COHR",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "AMD",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "KEYS",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "HPE",
-   "reason": "stock cap 30 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "STT",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "JBHT",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "STT",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "STLD",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "CNC",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "HWM",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "BNY",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "PFG",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "FDX",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "VLO",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "MPC",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   }
  ],
  "notes": [
-  "fear_greed=30.0 stock_cap=30",
-  "trending-stock: 15",
+  "fear_greed=29.0 stock_cap=29",
+  "trending-stock: 16",
   "trending-etf: 6",
   "ytd50: 49",
   "short-list: 68",
   "country: 5",
   "country: 10",
-  "theme: 18",
+  "theme: 20",
   "spmo: 50",
   "top20-etf: 20",
   "top20-etf: 20",
   "pinned: 104",
-  "stock cap 30: kept 30, trimmed 26",
+  "stock cap 29: kept 29, trimmed 30",
   "holder-etf: 0"
  ]
 }
