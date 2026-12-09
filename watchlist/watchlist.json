@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-09 10:44",
- "fear_greed": 30.0,
- "stock_cap": 30,
- "count": 261,
- "stocks": 78,
+ "generated": "2026-12-09 11:16",
+ "fear_greed": 29.0,
+ "stock_cap": 29,
+ "count": 260,
+ "stocks": 77,
  "etfs": 183,
  "by_source": {
   "country": 12,
   "pinned": 104,
   "short-list": 46,
   "spmo": 25,
-  "theme": 21,
+  "theme": 22,
   "top20-etf": 40,
   "trending-etf": 6,
-  "trending-stock": 11,
-  "ytd50": 31
+  "trending-stock": 10,
+  "ytd50": 32
  },
  "rows": [
   {
@@ -38,14 +38,6 @@
    "type": "etf",
    "sources": [
     "pinned"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "AHR.VN",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
    ],
    "name": ""
   },
@@ -249,7 +241,8 @@
    "symbol": "CDZ.TO",
    "type": "etf",
    "sources": [
-    "pinned"
+    "pinned",
+    "top20-etf"
    ],
    "name": "iShares S&P/TSX Canadian Dividend Aristocrats Index ETF"
   },
@@ -358,6 +351,14 @@
    "type": "etf",
    "sources": [
     "pinned"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "COWS",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
    ],
    "name": ""
   },
@@ -827,14 +828,6 @@
    "name": ""
   },
   {
-   "symbol": "HHLE.TO",
-   "type": "etf",
-   "sources": [
-    "theme"
-   ],
-   "name": "Harvest Healthcare Leaders Enhanced Income ETF"
-  },
-  {
    "symbol": "HST",
    "type": "stock",
    "sources": [
@@ -884,14 +877,6 @@
   },
   {
    "symbol": "IBB",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "IBBQ",
    "type": "etf",
    "sources": [
     "top20-etf"
@@ -1122,6 +1107,7 @@
    "symbol": "NNRG.TO",
    "type": "etf",
    "sources": [
+    "theme",
     "ytd50"
    ],
    "name": "Ninepoint Energy Fund"
@@ -1460,6 +1446,14 @@
    "name": "TD Global Technology Leaders CAD Hedged Index ETF"
   },
   {
+   "symbol": "TERP.TO",
+   "type": "etf",
+   "sources": [
+    "ytd50"
+   ],
+   "name": "Trux Exogenous Risk Pool"
+  },
+  {
    "symbol": "TFC",
    "type": "stock",
    "sources": [
@@ -1621,6 +1615,14 @@
    "name": ""
   },
   {
+   "symbol": "VNT",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "VSP.TO",
    "type": "etf",
    "sources": [
@@ -1681,7 +1683,6 @@
    "type": "etf",
    "sources": [
     "theme",
-    "top20-etf",
     "ytd50"
    ],
    "name": ""
@@ -1699,14 +1700,6 @@
    "type": "stock",
    "sources": [
     "short-list"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "WPM.TO",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
    ],
    "name": ""
   },
@@ -1762,7 +1755,8 @@
    "symbol": "XBOX",
    "type": "etf",
    "sources": [
-    "pinned"
+    "pinned",
+    "top20-etf"
    ],
    "name": "Roundhill Box Spread ETF"
   },
@@ -1843,6 +1837,7 @@
    "type": "etf",
    "sources": [
     "pinned",
+    "theme",
     "ytd50"
    ],
    "name": "iShares S&P/TSX Capped Energy Index ETF"
@@ -1900,8 +1895,7 @@
    "symbol": "XHC.TO",
    "type": "etf",
    "sources": [
-    "theme",
-    "top20-etf"
+    "theme"
    ],
    "name": "iShares Global Healthcare Index ETF (CAD-Hedged)"
   },
@@ -2234,14 +2228,14 @@
    ]
   },
   {
-   "symbol": "SPAM",
+   "symbol": "SKYY.TO",
    "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
    "sources": [
-    "ytd50"
+    "trending-etf"
    ]
   },
   {
-   "symbol": "TERP.TO",
+   "symbol": "SPAM",
    "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
    "sources": [
     "ytd50"
@@ -2305,187 +2299,194 @@
   },
   {
    "symbol": "LRCX",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "TER",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "CAT",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "AMAT",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "CIEN",
-   "reason": "stock cap 30 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "STX",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "FIX",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "STX",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "MRVL",
-   "reason": "stock cap 30 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "GOOG",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "ROST",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "GOOG",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "KLAC",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "WDC",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "GOOGL",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "BE",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "DELL",
-   "reason": "stock cap 30 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "MU",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "COHR",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "MU",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "AMD",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "KEYS",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "STT",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "STLD",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "JBHT",
-   "reason": "stock cap 30 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
-   "symbol": "HPE",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
    "symbol": "CNC",
-   "reason": "stock cap 30 (Fear & Greed)",
+   "reason": "stock cap 29 (Fear & Greed)",
    "sources": [
     "spmo"
+   ]
+  },
+  {
+   "symbol": "HPE",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "AHR.VN",
+   "reason": "stock cap 29 (Fear & Greed)",
+   "sources": [
+    "trending-stock"
    ]
   }
  ],
  "notes": [
-  "fear_greed=30.0 stock_cap=30",
+  "fear_greed=29.0 stock_cap=29",
   "trending-stock: 11",
-  "trending-etf: 6",
+  "trending-etf: 7",
   "ytd50: 49",
   "short-list: 47",
   "country: 5",
   "country: 10",
-  "theme: 21",
+  "theme: 22",
   "spmo: 50",
   "top20-etf: 20",
   "top20-etf: 20",
   "pinned: 104",
-  "stock cap 30: kept 30, trimmed 24",
+  "stock cap 29: kept 29, trimmed 25",
   "holder-etf: 0"
  ]
 }
