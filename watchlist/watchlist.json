@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-15 11:17",
+ "generated": "2026-12-15 14:47",
  "fear_greed": 23.0,
  "stock_cap": 23,
- "count": 280,
- "stocks": 67,
- "etfs": 213,
+ "count": 283,
+ "stocks": 65,
+ "etfs": 218,
  "by_source": {
   "country": 11,
   "pinned": 104,
   "short-list": 43,
-  "spmo": 21,
-  "theme": 49,
+  "spmo": 17,
+  "theme": 51,
   "top20-etf": 38,
   "trending-etf": 8,
-  "trending-stock": 7,
+  "trending-stock": 10,
   "ytd50": 34
  },
  "rows": [
@@ -22,6 +22,22 @@
    "type": "stock",
    "sources": [
     "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "ADM",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "ADP",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -58,6 +74,14 @@
    "name": ""
   },
   {
+   "symbol": "APO",
+   "type": "stock",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "APTV",
    "type": "stock",
    "sources": [
@@ -75,27 +99,10 @@
    "name": ""
   },
   {
-   "symbol": "AWK",
-   "type": "stock",
-   "sources": [
-    "trending-stock"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "BAC",
-   "type": "stock",
-   "sources": [
-    "short-list"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "BBH",
    "type": "etf",
    "sources": [
     "theme",
-    "top20-etf",
     "ytd50"
    ],
    "name": ""
@@ -158,6 +165,14 @@
    "name": ""
   },
   {
+   "symbol": "BNED",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "BNS.TO",
    "type": "stock",
    "sources": [
@@ -178,6 +193,14 @@
    "type": "etf",
    "sources": [
     "top20-etf"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "BRBR",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -411,14 +434,6 @@
    "name": ""
   },
   {
-   "symbol": "CSX",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "CTA",
    "type": "etf",
    "sources": [
@@ -493,6 +508,14 @@
    "name": ""
   },
   {
+   "symbol": "DIA",
+   "type": "etf",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "DIS",
    "type": "stock",
    "sources": [
@@ -521,6 +544,14 @@
    "type": "etf",
    "sources": [
     "country"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "DXT.TO",
+   "type": "stock",
+   "sources": [
+    "trending-stock"
    ],
    "name": ""
   },
@@ -869,12 +900,36 @@
    "name": ""
   },
   {
+   "symbol": "HBB.TO",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "HBGD.TO",
    "type": "etf",
    "sources": [
     "pinned"
    ],
    "name": ""
+  },
+  {
+   "symbol": "HHL.TO",
+   "type": "etf",
+   "sources": [
+    "theme"
+   ],
+   "name": "Harvest Healthcare Leaders Income ETF"
+  },
+  {
+   "symbol": "HHLE.TO",
+   "type": "etf",
+   "sources": [
+    "theme"
+   ],
+   "name": "Harvest Healthcare Leaders Enhanced Income ETF"
   },
   {
    "symbol": "HST",
@@ -991,14 +1046,6 @@
    "name": ""
   },
   {
-   "symbol": "IJR",
-   "type": "etf",
-   "sources": [
-    "short-list"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "ILMN",
    "type": "stock",
    "sources": [
@@ -1055,6 +1102,14 @@
    "name": ""
   },
   {
+   "symbol": "INQQ",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
+   ],
+   "name": ""
+  },
+  {
    "symbol": "IXJ",
    "type": "etf",
    "sources": [
@@ -1087,14 +1142,6 @@
    "name": ""
   },
   {
-   "symbol": "KEYS",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "KMLM",
    "type": "etf",
    "sources": [
@@ -1111,7 +1158,7 @@
    "name": ""
   },
   {
-   "symbol": "KOD",
+   "symbol": "KRYS",
    "type": "stock",
    "sources": [
     "trending-stock"
@@ -1120,14 +1167,6 @@
   },
   {
    "symbol": "LAC.TO",
-   "type": "stock",
-   "sources": [
-    "short-list"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "LEN",
    "type": "stock",
    "sources": [
     "short-list"
@@ -1157,14 +1196,6 @@
     "theme"
    ],
    "name": "Hamilton Healthcare Yield Maximizer ETF"
-  },
-  {
-   "symbol": "LULU",
-   "type": "stock",
-   "sources": [
-    "short-list"
-   ],
-   "name": ""
   },
   {
    "symbol": "LYB",
@@ -1244,14 +1275,6 @@
    "type": "stock",
    "sources": [
     "short-list"
-   ],
-   "name": ""
-  },
-  {
-   "symbol": "MU",
-   "type": "stock",
-   "sources": [
-    "spmo"
    ],
    "name": ""
   },
@@ -1355,8 +1378,7 @@
    "symbol": "PFMN.TO",
    "type": "etf",
    "sources": [
-    "pinned",
-    "top20-etf"
+    "pinned"
    ],
    "name": ""
   },
@@ -1405,8 +1427,7 @@
    "symbol": "PSCH",
    "type": "etf",
    "sources": [
-    "theme",
-    "top20-etf"
+    "theme"
    ],
    "name": ""
   },
@@ -1660,14 +1681,6 @@
    "name": "TD Canadian Equity Index ETF"
   },
   {
-   "symbol": "TUSB.TO",
-   "type": "etf",
-   "sources": [
-    "top20-etf"
-   ],
-   "name": "TD Select U.S. Short Term Corporate Bond Ladder ETF"
-  },
-  {
    "symbol": "TXF.TO",
    "type": "etf",
    "sources": [
@@ -1741,14 +1754,6 @@
    "name": ""
   },
   {
-   "symbol": "VLO",
-   "type": "stock",
-   "sources": [
-    "spmo"
-   ],
-   "name": ""
-  },
-  {
    "symbol": "VSP.TO",
    "type": "etf",
    "sources": [
@@ -1787,6 +1792,14 @@
     "pinned"
    ],
    "name": "CI Morningstar International Value Index ETF"
+  },
+  {
+   "symbol": "VYM",
+   "type": "etf",
+   "sources": [
+    "short-list"
+   ],
+   "name": ""
   },
   {
    "symbol": "VZ",
@@ -1834,6 +1847,14 @@
    "type": "etf",
    "sources": [
     "pinned"
+   ],
+   "name": ""
+  },
+  {
+   "symbol": "XA",
+   "type": "etf",
+   "sources": [
+    "top20-etf"
    ],
    "name": ""
   },
@@ -2231,7 +2252,8 @@
    "symbol": "ZLB.TO",
    "type": "etf",
    "sources": [
-    "pinned"
+    "pinned",
+    "top20-etf"
    ],
    "name": "BMO Low Volatility Canadian Equity Fund"
   },
@@ -2294,6 +2316,13 @@
   }
  ],
  "removed": [
+  {
+   "symbol": "AMGN.TO",
+   "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
+   "sources": [
+    "trending-stock"
+   ]
+  },
   {
    "symbol": "BITI",
    "reason": "thin volume (<6,500 10D avg) or single-stock / leveraged ETF",
@@ -2541,13 +2570,6 @@
    ]
   },
   {
-   "symbol": "KLAC",
-   "reason": "stock cap 23 (Fear & Greed)",
-   "sources": [
-    "spmo"
-   ]
-  },
-  {
    "symbol": "STX",
    "reason": "stock cap 23 (Fear & Greed)",
    "sources": [
@@ -2556,6 +2578,13 @@
   },
   {
    "symbol": "PFG",
+   "reason": "stock cap 23 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "KLAC",
    "reason": "stock cap 23 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2604,14 +2633,14 @@
    ]
   },
   {
-   "symbol": "STLD",
+   "symbol": "BNY",
    "reason": "stock cap 23 (Fear & Greed)",
    "sources": [
     "spmo"
    ]
   },
   {
-   "symbol": "BNY",
+   "symbol": "STLD",
    "reason": "stock cap 23 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2632,7 +2661,7 @@
    ]
   },
   {
-   "symbol": "MPC",
+   "symbol": "CNC",
    "reason": "stock cap 23 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2646,6 +2675,20 @@
    ]
   },
   {
+   "symbol": "MU",
+   "reason": "stock cap 23 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "MPC",
+   "reason": "stock cap 23 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
    "symbol": "COHR",
    "reason": "stock cap 23 (Fear & Greed)",
    "sources": [
@@ -2653,7 +2696,21 @@
    ]
   },
   {
-   "symbol": "CNC",
+   "symbol": "VLO",
+   "reason": "stock cap 23 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "KEYS",
+   "reason": "stock cap 23 (Fear & Greed)",
+   "sources": [
+    "spmo"
+   ]
+  },
+  {
+   "symbol": "CSX",
    "reason": "stock cap 23 (Fear & Greed)",
    "sources": [
     "spmo"
@@ -2662,18 +2719,18 @@
  ],
  "notes": [
   "fear_greed=23.0 stock_cap=23",
-  "trending-stock: 7",
+  "trending-stock: 11",
   "trending-etf: 8",
   "ytd50: 50",
   "short-list: 43",
   "country: 5",
   "country: 10",
-  "theme: 51",
+  "theme: 53",
   "spmo: 50",
   "top20-etf: 20",
   "top20-etf: 20",
   "pinned: 104",
-  "stock cap 23: kept 23, trimmed 28",
+  "stock cap 23: kept 23, trimmed 32",
   "holder-etf: 0"
  ]
 }
