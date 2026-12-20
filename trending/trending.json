@@ -25578,6 +25578,129 @@
    "foot": "Yahoo Finance daily prices as of 2026-12-18 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
   },
   {
+   "name": "Donchian 100D (Commodities)",
+   "rows": [],
+   "sections": [
+    {
+     "title": "100-day breakout",
+     "currency": "USD / CAD",
+     "universe": 15,
+     "rows": []
+    }
+   ],
+   "count": 0,
+   "cols": [
+    {
+     "k": "rank",
+     "t": "#",
+     "type": "text",
+     "cls": "rk"
+    },
+    {
+     "k": "commodity",
+     "t": "Commodity",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "symbol",
+     "t": "Symbol",
+     "type": "text",
+     "cls": "sym",
+     "l": 1
+    },
+    {
+     "k": "name",
+     "t": "Fund",
+     "type": "text",
+     "cls": "nm",
+     "l": 1
+    },
+    {
+     "k": "price",
+     "t": "Close (local)",
+     "type": "price"
+    },
+    {
+     "k": "chg",
+     "t": "% chg",
+     "type": "pct2"
+    },
+    {
+     "k": "hv9",
+     "t": "HV 9D",
+     "type": "plain"
+    },
+    {
+     "k": "atr",
+     "t": "ATR 14D",
+     "type": "price"
+    },
+    {
+     "k": "atrp",
+     "t": "ATR % close",
+     "type": "plain"
+    },
+    {
+     "k": "beta12",
+     "t": "Beta 12M",
+     "type": "price"
+    },
+    {
+     "k": "rsi7",
+     "t": "RSI 7D",
+     "type": "dec"
+    },
+    {
+     "k": "rsi30",
+     "t": "RSI 30D",
+     "type": "dec"
+    },
+    {
+     "k": "avgvol",
+     "t": "Avg vol 10D",
+     "type": "vol"
+    },
+    {
+     "k": "aumf",
+     "t": "AUM (local)",
+     "type": "text"
+    },
+    {
+     "k": "high_today",
+     "t": "High of T-1",
+     "type": "price"
+    },
+    {
+     "k": "high_ref",
+     "t": "100D high",
+     "type": "price"
+    },
+    {
+     "k": "vs_high",
+     "t": "Level vs 100D high",
+     "type": "pct"
+    },
+    {
+     "k": "close_vs_high",
+     "t": "Close vs 100D high",
+     "type": "pct"
+    }
+   ],
+   "defaultSort": "vs_high",
+   "defaultDir": -1,
+   "sub": "The 15 commodity funds on the Trending Commodities tab where the average of the latest close and the High of T-1 is above the highest daily high of the 100 sessions ending the day before yesterday. An empty table means no fund is above its 100-day high.",
+   "method": {
+    "title": "How funds are selected",
+    "logic": [
+     "A fund qualifies when the average of (1) the latest close and (2) the High of T-1 (T-1) is above the highest daily High of the 100 sessions ending the day before yesterday (T-2). This is the same rule as every other Donchian 100D tab. Sorted by how far that level sits above the channel high.",
+     "Universe: the 15 commodity funds on the Trending Commodities tab (15 have a current Yahoo price and enough bars). No AUM, volume or bond filter applies to the hardcoded list; edit CUSTOM com list in .tools/trending_etf_top.py to change it."
+    ]
+   },
+   "foot": "Yahoo Finance daily prices as of 2026-12-18 (unadjusted for distributions; the latest bar may be intraday). Not imported to any watchlist."
+  },
+  {
    "name": "Donchian 100D (Hedge Fund Strategies)",
    "rows": [],
    "sections": [
